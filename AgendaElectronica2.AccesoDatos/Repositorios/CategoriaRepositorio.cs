@@ -188,6 +188,38 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
             }
         }
 
+        public void AsignarAContacto(
+    int idContacto,
+    int idCategoria)
+        {
+            using (SqlConnection conexion =
+                proveedorConexion.CrearConexion())
+            {
+                using (SqlCommand comando =
+                    new SqlCommand(
+                        "dbo.sp_ContactoCategoria_Asignar",
+                        conexion))
+                {
+                    comando.CommandType =
+                        CommandType.StoredProcedure;
+
+                    comando.Parameters.Add(
+                        "@IdContacto",
+                        SqlDbType.Int).Value =
+                        idContacto;
+
+                    comando.Parameters.Add(
+                        "@IdCategoria",
+                        SqlDbType.Int).Value =
+                        idCategoria;
+
+                    conexion.Open();
+
+                    comando.ExecuteNonQuery();
+                }
+            }
+        }
+
         private object ObtenerValorCadena(
             string valor)
         {
