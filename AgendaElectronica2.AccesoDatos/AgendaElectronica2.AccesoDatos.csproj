@@ -48,6 +48,7 @@
     <Compile Include="Mapeadores\ConversorTipoCorreo.cs" />
     <Compile Include="Mapeadores\ConversorTipoTelefono.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Repositorios\ContactoRepositorio.cs" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\AgendaElectronica2.Comun\AgendaElectronica2.Comun.csproj">
@@ -63,8 +64,6 @@
       <Name>AgendaElectronica2.Servicios</Name>
     </ProjectReference>
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="Repositorios\" />
-  </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

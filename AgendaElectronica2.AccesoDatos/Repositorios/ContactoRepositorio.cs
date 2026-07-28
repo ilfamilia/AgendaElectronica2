@@ -1,0 +1,119 @@
+﻿using System;
+using System.Data;
+using System.Data.SqlClient;
+using AgendaElectronica2.AccesoDatos.Conexion;
+using AgendaElectronica2.Entidades.Entidades;
+
+namespace AgendaElectronica2.AccesoDatos.Repositorios
+{
+    public class ContactoRepositorio
+    {
+        private readonly ProveedorConexion proveedorConexion;
+
+        public ContactoRepositorio()
+            : this(new ProveedorConexion())
+        {
+        }
+
+        public ContactoRepositorio(ProveedorConexion proveedorConexion)
+        {
+            if (proveedorConexion == null)
+            {
+                throw new ArgumentNullException(nameof(proveedorConexion));
+            }
+
+            this.proveedorConexion = proveedorConexion;
+        }
+
+        public int Insertar(Contacto contacto)
+        {
+            if (contacto == null)
+            {
+                throw new ArgumentNullException(nameof(contacto));
+            }
+
+            using (SqlConnection conexion =
+                proveedorConexion.CrearConexion())
+            {
+                using (SqlCommand comando = new SqlCommand(
+                    "dbo.sp_Contacto_Insertar",
+                    conexion))
+                {
+                    comando.CommandType = CommandType.StoredProcedure;
+
+                    AgregarParametrosContacto(comando, contacto);
+
+                    SqlParameter parametroIdContacto =
+                        new SqlParameter(
+                            "@IdContacto",
+                            SqlDbType.Int);
+
+                    parametroIdContacto.Direction =
+                        ParameterDirection.Output;
+
+                    comando.Parameters.Add(parametroIdContacto);
+
+                    conexion.Open();
+                    comando.ExecuteNonQuery();
+
+                    return Convert.ToInt32(
+                        parametroIdContacto.Value);
+                }
+            }
+        }
+
+        private static void AgregarParametrosContacto(
+            SqlCommand comando,
+            Contacto contacto)
+        {
+            comando.Parameters.Add(
+                "@Nombres",
+                SqlDbType.NVarChar,
+                80).Value = ObtenerValorCadena(contacto.Nombres);
+
+            comando.Parameters.Add(
+                "@Apellidos",
+                SqlDbType.NVarChar,
+                80).Value = ObtenerValorCadena(contacto.Apellidos);
+
+            comando.Parameters.Add(
+                "@FechaNacimiento",
+                SqlDbType.Date).Value =
+                contacto.FechaNacimiento.HasValue
+                    ? (object)contacto.FechaNacimiento.Value.Date
+                    : DBNull.Value;
+
+            comando.Parameters.Add(
+                "@Empresa",
+                SqlDbType.NVarChar,
+                100).Value = ObtenerValorCadena(contacto.Empresa);
+
+            comando.Parameters.Add(
+                "@Cargo",
+                SqlDbType.NVarChar,
+                100).Value = ObtenerValorCadena(contacto.Cargo);
+
+            comando.Parameters.Add(
+                "@Direccion",
+                SqlDbType.NVarChar,
+                250).Value = ObtenerValorCadena(contacto.Direccion);
+
+            comando.Parameters.Add(
+                "@EsFavorito",
+                SqlDbType.Bit).Value = contacto.EsFavorito;
+
+            comando.Parameters.Add(
+                "@RutaFotografia",
+                SqlDbType.NVarChar,
+                500).Value =
+                ObtenerValorCadena(contacto.RutaFotografia);
+        }
+
+        private static object ObtenerValorCadena(string valor)
+        {
+            return string.IsNullOrWhiteSpace(valor)
+                ? (object)DBNull.Value
+                : valor.Trim();
+        }
+    }
+}
