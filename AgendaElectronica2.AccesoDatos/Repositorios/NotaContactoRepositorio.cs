@@ -1,7 +1,9 @@
 ﻿using System;
+using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
 using AgendaElectronica2.AccesoDatos.Conexion;
+using AgendaElectronica2.AccesoDatos.Mapeadores;
 using AgendaElectronica2.Entidades.Entidades;
 
 namespace AgendaElectronica2.AccesoDatos.Repositorios
@@ -116,7 +118,7 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
         }
 
         public void Eliminar(
-    int idNotaContacto)
+            int idNotaContacto)
         {
             using (SqlConnection conexion =
                 proveedorConexion.CrearConexion())
@@ -137,6 +139,46 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
                     conexion.Open();
 
                     comando.ExecuteNonQuery();
+                }
+            }
+        }
+
+        public List<NotaContacto> ListarPorContacto(
+    int idContacto)
+        {
+            using (SqlConnection conexion =
+                proveedorConexion.CrearConexion())
+            {
+                using (SqlCommand comando =
+                    new SqlCommand(
+                        "dbo.sp_NotaContacto_ListarPorContacto",
+                        conexion))
+                {
+                    comando.CommandType =
+                        CommandType.StoredProcedure;
+
+                    comando.Parameters.Add(
+                        "@IdContacto",
+                        SqlDbType.Int).Value =
+                        idContacto;
+
+                    conexion.Open();
+
+                    using (SqlDataReader lector =
+                        comando.ExecuteReader())
+                    {
+                        List<NotaContacto> notas =
+                            new List<NotaContacto>();
+
+                        while (lector.Read())
+                        {
+                            notas.Add(
+                                NotaContactoMapeador.Mapear(
+                                    lector));
+                        }
+
+                        return notas;
+                    }
                 }
             }
         }
