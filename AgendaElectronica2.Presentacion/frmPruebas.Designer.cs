@@ -37,7 +37,7 @@
             this.btnPrueba.Name = "btnPrueba";
             this.btnPrueba.Size = new System.Drawing.Size(366, 155);
             this.btnPrueba.TabIndex = 0;
-            this.btnPrueba.Text = "Actualizar";
+            this.btnPrueba.Text = "Probar Detalle";
             this.btnPrueba.UseVisualStyleBackColor = true;
             this.btnPrueba.Click += new System.EventHandler(this.btnPrueba_Click);
             // 

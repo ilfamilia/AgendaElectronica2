@@ -1,4 +1,5 @@
 ﻿using AgendaElectronica2.AccesoDatos.Repositorios;
+using AgendaElectronica2.Entidades.DTOs;
 using AgendaElectronica2.Entidades.Entidades;
 using System;
 using System.Collections.Generic;
@@ -21,25 +22,25 @@ namespace AgendaElectronica2.Presentacion
 
         private void btnPrueba_Click(object sender, EventArgs e)
         {
-            Contacto contacto = new Contacto
+            ContactoRepositorio repositorio = new ContactoRepositorio();
+
+            ContactoDetalleDto detalle = repositorio.ObtenerDetalle(1);
+
+            if (detalle != null)
             {
-                IdContacto = 1,
-                Nombres = "Israel",
-                Apellidos = "Liranzo",
-                FechaNacimiento = new DateTime(2000, 5, 15),
-                Empresa = "Empresa actualizada",
-                Cargo = "Desarrollador",
-                Direccion = "Santo Domingo",
-                EsFavorito = true,
-                RutaFotografia = null
-            };
+                string mensaje =
+                    $"Nombre: {detalle.Contacto.Nombres} {detalle.Contacto.Apellidos}\n" +
+                    $"Teléfonos: {detalle.Telefonos.Count}\n" +
+                    $"Correos: {detalle.Correos.Count}\n" +
+                    $"Categorías: {detalle.Categorias.Count}\n" +
+                    $"Notas: {detalle.Notas.Count}";
 
-            ContactoRepositorio repositorio =
-                new ContactoRepositorio();
-
-            repositorio.Actualizar(contacto);
-
-            MessageBox.Show($"Actualizado");
+                MessageBox.Show(mensaje);
+            }
+            else
+            {
+                MessageBox.Show("No se encontró el contacto.");
+            }
         }
     }
 }

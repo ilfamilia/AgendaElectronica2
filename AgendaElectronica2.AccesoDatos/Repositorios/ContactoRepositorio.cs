@@ -2,6 +2,8 @@
 using System.Data;
 using System.Data.SqlClient;
 using AgendaElectronica2.AccesoDatos.Conexion;
+using AgendaElectronica2.AccesoDatos.Mapeadores;
+using AgendaElectronica2.Entidades.DTOs;
 using AgendaElectronica2.Entidades.Entidades;
 
 namespace AgendaElectronica2.AccesoDatos.Repositorios
@@ -120,6 +122,87 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
 
                     conexion.Open();
                     comando.ExecuteNonQuery();
+                }
+            }
+        }
+
+        public ContactoDetalleDto ObtenerDetalle(int idContacto)
+        {
+            using (SqlConnection conexion =
+                proveedorConexion.CrearConexion())
+            {
+                using (SqlCommand comando = new SqlCommand(
+                    "dbo.sp_Contacto_ObtenerDetalle",
+                    conexion))
+                {
+                    comando.CommandType =
+                        CommandType.StoredProcedure;
+
+                    comando.Parameters.Add(
+                        "@IdContacto",
+                        SqlDbType.Int).Value = idContacto;
+
+                    conexion.Open();
+
+                    using (SqlDataReader lector =
+                        comando.ExecuteReader())
+                    {
+                        ContactoDetalleDto detalle =
+                            new ContactoDetalleDto();
+
+                        if (lector.Read())
+                        {
+                            detalle.Contacto =
+                                ContactoMapeador.MapearContacto(
+                                    lector);
+                        }
+                        else
+                        {
+                            return null;
+                        }
+
+                        if (lector.NextResult())
+                        {
+                            while (lector.Read())
+                            {
+                                detalle.Telefonos.Add(
+                                    TelefonoContactoMapeador.Mapear(
+                                        lector));
+                            }
+                        }
+
+                        if (lector.NextResult())
+                        {
+                            while (lector.Read())
+                            {
+                                detalle.Correos.Add(
+                                    CorreoContactoMapeador.Mapear(
+                                        lector));
+                            }
+                        }
+
+                        if (lector.NextResult())
+                        {
+                            while (lector.Read())
+                            {
+                                detalle.Categorias.Add(
+                                    CategoriaAsignadaMapeador.Mapear(
+                                        lector));
+                            }
+                        }
+
+                        if (lector.NextResult())
+                        {
+                            while (lector.Read())
+                            {
+                                detalle.Notas.Add(
+                                    NotaContactoMapeador.Mapear(
+                                        lector));
+                            }
+                        }
+
+                        return detalle;
+                    }
                 }
             }
         }
