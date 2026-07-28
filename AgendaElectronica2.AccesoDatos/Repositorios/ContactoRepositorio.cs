@@ -209,9 +209,9 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
         }
 
         public List<ContactoResumenDto> Listar(
-    int? idCategoria = null,
-    bool? soloFavoritos = null,
-    string criterioOrden = "NombreAscendente")
+            int? idCategoria = null,
+            bool? soloFavoritos = null,
+            string criterioOrden = "NombreAscendente")
         {
             using (SqlConnection conexion =
                 proveedorConexion.CrearConexion())
@@ -251,10 +251,10 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
         }
 
         public List<ContactoResumenDto> Buscar(
-    string textoBusqueda,
-    int? idCategoria = null,
-    bool? soloFavoritos = null,
-    string criterioOrden = "NombreAscendente")
+            string textoBusqueda,
+            int? idCategoria = null,
+            bool? soloFavoritos = null,
+            string criterioOrden = "NombreAscendente")
         {
             using (SqlConnection conexion =
                 proveedorConexion.CrearConexion())
@@ -298,11 +298,43 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
                 }
             }
         }
+
+        public void CambiarFavorito(
+            int idContacto,
+            bool esFavorito)
+        {
+            using (SqlConnection conexion =
+                proveedorConexion.CrearConexion())
+            {
+                using (SqlCommand comando = new SqlCommand(
+                    "dbo.sp_Contacto_CambiarFavorito",
+                    conexion))
+                {
+                    comando.CommandType =
+                        CommandType.StoredProcedure;
+
+                    comando.Parameters.Add(
+                        "@IdContacto",
+                        SqlDbType.Int).Value =
+                        idContacto;
+
+                    comando.Parameters.Add(
+                        "@EsFavorito",
+                        SqlDbType.Bit).Value =
+                        esFavorito;
+
+                    conexion.Open();
+
+                    comando.ExecuteNonQuery();
+                }
+            }
+        }
+
         private static void AgregarParametrosListado(
-    SqlCommand comando,
-    int? idCategoria,
-    bool? soloFavoritos,
-    string criterioOrden)
+            SqlCommand comando,
+            int? idCategoria,
+            bool? soloFavoritos,
+            string criterioOrden)
         {
             comando.Parameters.Add(
                 "@IdCategoria",
