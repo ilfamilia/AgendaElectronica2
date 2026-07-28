@@ -75,5 +75,54 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
                 }
             }
         }
+
+        public void Actualizar(
+            TelefonoContacto telefonoContacto)
+        {
+            if (telefonoContacto == null)
+            {
+                throw new ArgumentNullException(
+                    nameof(telefonoContacto));
+            }
+
+            using (SqlConnection conexion =
+                proveedorConexion.CrearConexion())
+            {
+                using (SqlCommand comando = new SqlCommand(
+                    "dbo.sp_TelefonoContacto_Actualizar",
+                    conexion))
+                {
+                    comando.CommandType =
+                        CommandType.StoredProcedure;
+
+                    comando.Parameters.Add(
+                        "@IdTelefonoContacto",
+                        SqlDbType.Int).Value =
+                        telefonoContacto.IdTelefonoContacto;
+
+                    comando.Parameters.Add(
+                        "@Numero",
+                        SqlDbType.NVarChar,
+                        25).Value =
+                        telefonoContacto.Numero;
+
+                    comando.Parameters.Add(
+                        "@TipoTelefono",
+                        SqlDbType.NVarChar,
+                        30).Value =
+                        ConversorTipoTelefono.ConvertirATexto(
+                            telefonoContacto.TipoTelefono);
+
+                    comando.Parameters.Add(
+                        "@EsPrincipal",
+                        SqlDbType.Bit).Value =
+                        telefonoContacto.EsPrincipal;
+
+                    conexion.Open();
+
+                    comando.ExecuteNonQuery();
+                }
+            }
+        }
     }
 }
