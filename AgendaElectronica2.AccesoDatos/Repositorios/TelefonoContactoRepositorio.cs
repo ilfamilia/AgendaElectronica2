@@ -1,0 +1,79 @@
+﻿using System;
+using System.Data;
+using System.Data.SqlClient;
+using AgendaElectronica2.AccesoDatos.Conexion;
+using AgendaElectronica2.AccesoDatos.Mapeadores;
+using AgendaElectronica2.Entidades.Entidades;
+
+namespace AgendaElectronica2.AccesoDatos.Repositorios
+{
+    public class TelefonoContactoRepositorio
+    {
+        private readonly ProveedorConexion proveedorConexion;
+
+        public TelefonoContactoRepositorio()
+        {
+            proveedorConexion = new ProveedorConexion();
+        }
+
+        public int Insertar(
+            TelefonoContacto telefonoContacto)
+        {
+            if (telefonoContacto == null)
+            {
+                throw new ArgumentNullException(
+                    nameof(telefonoContacto));
+            }
+
+            using (SqlConnection conexion =
+                proveedorConexion.CrearConexion())
+            {
+                using (SqlCommand comando = new SqlCommand(
+                    "dbo.sp_TelefonoContacto_Insertar",
+                    conexion))
+                {
+                    comando.CommandType =
+                        CommandType.StoredProcedure;
+
+                    comando.Parameters.Add(
+                        "@IdContacto",
+                        SqlDbType.Int).Value =
+                        telefonoContacto.IdContacto;
+
+                    comando.Parameters.Add(
+                        "@Numero",
+                        SqlDbType.NVarChar,
+                        25).Value =
+                        telefonoContacto.Numero;
+
+                    comando.Parameters.Add(
+                        "@TipoTelefono",
+                        SqlDbType.NVarChar,
+                        30).Value =
+                        ConversorTipoTelefono.ConvertirATexto(
+                            telefonoContacto.TipoTelefono);
+
+                    comando.Parameters.Add(
+                        "@EsPrincipal",
+                        SqlDbType.Bit).Value =
+                        telefonoContacto.EsPrincipal;
+
+                    SqlParameter parametroId =
+                        comando.Parameters.Add(
+                            "@IdTelefonoContacto",
+                            SqlDbType.Int);
+
+                    parametroId.Direction =
+                        ParameterDirection.Output;
+
+                    conexion.Open();
+
+                    comando.ExecuteNonQuery();
+
+                    return Convert.ToInt32(
+                        parametroId.Value);
+                }
+            }
+        }
+    }
+}
