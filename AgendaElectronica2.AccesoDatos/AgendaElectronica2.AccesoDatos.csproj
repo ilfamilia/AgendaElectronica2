@@ -49,6 +49,7 @@
     <Compile Include="Mapeadores\ConversorTipoCorreo.cs" />
     <Compile Include="Mapeadores\ConversorTipoTelefono.cs" />
     <Compile Include="Mapeadores\CorreoContactoMapeador.cs" />
+    <Compile Include="Mapeadores\NotaContactoMapeador.cs" />
     <Compile Include="Mapeadores\TelefonoContactoMapeador.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Repositorios\ContactoRepositorio.cs" />
