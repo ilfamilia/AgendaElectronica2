@@ -125,5 +125,29 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
                 }
             }
         }
+
+        public void Eliminar(int idCorreoContacto)
+        {
+            using (SqlConnection conexion =
+                proveedorConexion.CrearConexion())
+            {
+                using (SqlCommand comando = new SqlCommand(
+                    "dbo.sp_CorreoContacto_Eliminar",
+                    conexion))
+                {
+                    comando.CommandType =
+                        CommandType.StoredProcedure;
+
+                    comando.Parameters.Add(
+                        "@IdCorreoContacto",
+                        SqlDbType.Int).Value =
+                        idCorreoContacto;
+
+                    conexion.Open();
+
+                    comando.ExecuteNonQuery();
+                }
+            }
+        }
     }
 }
