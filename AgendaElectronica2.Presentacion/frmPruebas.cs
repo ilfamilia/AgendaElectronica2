@@ -24,23 +24,30 @@ namespace AgendaElectronica2.Presentacion
         {
             ContactoRepositorio repositorio = new ContactoRepositorio();
 
-            ContactoDetalleDto detalle = repositorio.ObtenerDetalle(1);
+            List<ContactoResumenDto> contactos = repositorio.Listar(
+                    idCategoria: 1,
+                    soloFavoritos: true,
+                    criterioOrden: "MasRecientes"
+                );
 
-            if (detalle != null)
+            if (contactos.Count == 0)
             {
-                string mensaje =
-                    $"Nombre: {detalle.Contacto.Nombres} {detalle.Contacto.Apellidos}\n" +
-                    $"Teléfonos: {detalle.Telefonos.Count}\n" +
-                    $"Correos: {detalle.Correos.Count}\n" +
-                    $"Categorías: {detalle.Categorias.Count}\n" +
-                    $"Notas: {detalle.Notas.Count}";
+                MessageBox.Show("No hay contactos.");
+                return;
+            }
 
-                MessageBox.Show(mensaje);
-            }
-            else
+            string mensaje = "";
+
+            foreach (ContactoResumenDto contacto in contactos)
             {
-                MessageBox.Show("No se encontró el contacto.");
+                mensaje +=
+                    $"ID: {contacto.IdContacto}\n" +
+                    $"Nombre: {contacto.NombreCompleto}\n" +
+                    $"Empresa: {contacto.Empresa}\n" +
+                    $"Favorito: {contacto.EsFavorito}\n\n";
             }
+
+            MessageBox.Show(mensaje);
         }
     }
 }

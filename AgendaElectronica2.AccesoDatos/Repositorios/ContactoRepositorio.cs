@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
 using AgendaElectronica2.AccesoDatos.Conexion;
@@ -205,6 +206,75 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
                     }
                 }
             }
+        }
+
+        public List<ContactoResumenDto> Listar(
+    int? idCategoria = null,
+    bool? soloFavoritos = null,
+    string criterioOrden = "NombreAscendente")
+        {
+            using (SqlConnection conexion =
+                proveedorConexion.CrearConexion())
+            {
+                using (SqlCommand comando = new SqlCommand(
+                    "dbo.sp_Contacto_Listar",
+                    conexion))
+                {
+                    comando.CommandType =
+                        CommandType.StoredProcedure;
+
+                    AgregarParametrosListado(
+                        comando,
+                        idCategoria,
+                        soloFavoritos,
+                        criterioOrden);
+
+                    conexion.Open();
+
+                    using (SqlDataReader lector =
+                        comando.ExecuteReader())
+                    {
+                        List<ContactoResumenDto> contactos =
+                            new List<ContactoResumenDto>();
+
+                        while (lector.Read())
+                        {
+                            contactos.Add(
+                                ContactoMapeador.MapearResumen(
+                                    lector));
+                        }
+
+                        return contactos;
+                    }
+                }
+            }
+        }
+
+        private static void AgregarParametrosListado(
+    SqlCommand comando,
+    int? idCategoria,
+    bool? soloFavoritos,
+    string criterioOrden)
+        {
+            comando.Parameters.Add(
+                "@IdCategoria",
+                SqlDbType.Int).Value =
+                idCategoria.HasValue
+                    ? (object)idCategoria.Value
+                    : DBNull.Value;
+
+            comando.Parameters.Add(
+                "@SoloFavoritos",
+                SqlDbType.Bit).Value =
+                soloFavoritos.HasValue
+                    ? (object)soloFavoritos.Value
+                    : DBNull.Value;
+
+            comando.Parameters.Add(
+                "@CriterioOrden",
+                SqlDbType.NVarChar,
+                30).Value =
+                ObtenerValorCadena(criterioOrden);
         }
 
         private static void AgregarParametrosContacto(
