@@ -74,6 +74,58 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
             }
         }
 
+        public void Actualizar(
+    Categoria categoria)
+        {
+            if (categoria == null)
+            {
+                throw new ArgumentNullException(
+                    nameof(categoria));
+            }
+
+            using (SqlConnection conexion =
+                proveedorConexion.CrearConexion())
+            {
+                using (SqlCommand comando =
+                    new SqlCommand(
+                        "dbo.sp_Categoria_Actualizar",
+                        conexion))
+                {
+                    comando.CommandType =
+                        CommandType.StoredProcedure;
+
+                    comando.Parameters.Add(
+                        "@IdCategoria",
+                        SqlDbType.Int).Value =
+                        categoria.IdCategoria;
+
+                    comando.Parameters.Add(
+                        "@Nombre",
+                        SqlDbType.NVarChar,
+                        80).Value =
+                        categoria.Nombre;
+
+                    comando.Parameters.Add(
+                        "@Descripcion",
+                        SqlDbType.NVarChar,
+                        250).Value =
+                        ObtenerValorCadena(
+                            categoria.Descripcion);
+
+                    comando.Parameters.Add(
+                        "@ColorHexadecimal",
+                        SqlDbType.NVarChar,
+                        7).Value =
+                        ObtenerValorCadena(
+                            categoria.ColorHexadecimal);
+
+                    conexion.Open();
+
+                    comando.ExecuteNonQuery();
+                }
+            }
+        }
+
         private object ObtenerValorCadena(
             string valor)
         {
