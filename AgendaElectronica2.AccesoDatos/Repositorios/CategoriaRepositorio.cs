@@ -189,8 +189,8 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
         }
 
         public void AsignarAContacto(
-    int idContacto,
-    int idCategoria)
+            int idContacto,
+            int idCategoria)
         {
             using (SqlConnection conexion =
                 proveedorConexion.CrearConexion())
@@ -221,8 +221,8 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
         }
 
         public void QuitarDeContacto(
-    int idContacto,
-    int idCategoria)
+            int idContacto,
+            int idCategoria)
         {
             using (SqlConnection conexion =
                 proveedorConexion.CrearConexion())
@@ -248,6 +248,46 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
                     conexion.Open();
 
                     comando.ExecuteNonQuery();
+                }
+            }
+        }
+
+        public List<CategoriaAsignadaDto> ListarPorContacto(
+            int idContacto)
+        {
+            using (SqlConnection conexion =
+                proveedorConexion.CrearConexion())
+            {
+                using (SqlCommand comando =
+                    new SqlCommand(
+                        "dbo.sp_ContactoCategoria_ListarPorContacto",
+                        conexion))
+                {
+                    comando.CommandType =
+                        CommandType.StoredProcedure;
+
+                    comando.Parameters.Add(
+                        "@IdContacto",
+                        SqlDbType.Int).Value =
+                        idContacto;
+
+                    conexion.Open();
+
+                    using (SqlDataReader lector =
+                        comando.ExecuteReader())
+                    {
+                        List<CategoriaAsignadaDto> categorias =
+                            new List<CategoriaAsignadaDto>();
+
+                        while (lector.Read())
+                        {
+                            categorias.Add(
+                                CategoriaAsignadaMapeador.Mapear(
+                                    lector));
+                        }
+
+                        return categorias;
+                    }
                 }
             }
         }
