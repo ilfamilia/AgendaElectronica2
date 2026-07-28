@@ -1,7 +1,9 @@
 ﻿using System;
+using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
 using AgendaElectronica2.AccesoDatos.Conexion;
+using AgendaElectronica2.AccesoDatos.Mapeadores;
 using AgendaElectronica2.Entidades.Entidades;
 
 namespace AgendaElectronica2.AccesoDatos.Repositorios
@@ -147,6 +149,40 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
                     conexion.Open();
 
                     comando.ExecuteNonQuery();
+                }
+            }
+        }
+
+        public List<Categoria> Listar()
+        {
+            using (SqlConnection conexion =
+                proveedorConexion.CrearConexion())
+            {
+                using (SqlCommand comando =
+                    new SqlCommand(
+                        "dbo.sp_Categoria_Listar",
+                        conexion))
+                {
+                    comando.CommandType =
+                        CommandType.StoredProcedure;
+
+                    conexion.Open();
+
+                    using (SqlDataReader lector =
+                        comando.ExecuteReader())
+                    {
+                        List<Categoria> categorias =
+                            new List<Categoria>();
+
+                        while (lector.Read())
+                        {
+                            categorias.Add(
+                                CategoriaMapeador.Mapear(
+                                    lector));
+                        }
+
+                        return categorias;
+                    }
                 }
             }
         }
