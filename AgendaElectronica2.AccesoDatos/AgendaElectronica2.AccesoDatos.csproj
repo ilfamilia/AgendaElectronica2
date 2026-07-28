@@ -44,6 +44,8 @@
   <ItemGroup>
     <Compile Include="Conexion\ProveedorConexion.cs" />
     <Compile Include="Configuracion\ConfiguracionConexion.cs" />
+    <Compile Include="Mapeadores\ConversorTipoCorreo.cs" />
+    <Compile Include="Mapeadores\ConversorTipoTelefono.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
