@@ -110,5 +110,34 @@ namespace AgendaElectronica2.AccesoDatos.Mapeadores
                     : Convert.ToString(lector["RutaFotografia"])
             };
         }
+
+        public static ContadoresContactoDto MapearContadores(
+            SqlDataReader lector)
+        {
+            if (lector == null)
+            {
+                throw new ArgumentNullException(
+                    nameof(lector));
+            }
+
+            return new ContadoresContactoDto
+            {
+                TotalContactos = Convert.ToInt64(
+                    lector["TotalContactos"]),
+
+                TotalFavoritos = Convert.ToInt64(
+                    lector["TotalFavoritos"]),
+
+                TotalCategorias = Convert.ToInt64(
+                    lector["TotalCategorias"]),
+
+                CumpleanosProximos = Convert.ToInt64(
+                    lector["CumpleanosProximos"]),
+
+                ContactosCreadosMesActual =
+                    Convert.ToInt64(
+                        lector["ContactosCreadosMesActual"])
+            };
+        }
     }
 }
