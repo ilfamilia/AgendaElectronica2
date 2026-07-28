@@ -330,6 +330,46 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
             }
         }
 
+        public List<ProximoCumpleanosDto> ListarCumpleanosProximos(
+            int cantidadDias = 30)
+        {
+            using (SqlConnection conexion =
+                proveedorConexion.CrearConexion())
+            {
+                using (SqlCommand comando = new SqlCommand(
+                    "dbo.sp_Contacto_ListarCumpleanosProximos",
+                    conexion))
+                {
+                    comando.CommandType =
+                        CommandType.StoredProcedure;
+
+                    comando.Parameters.Add(
+                        "@CantidadDias",
+                        SqlDbType.Int).Value =
+                        cantidadDias;
+
+                    conexion.Open();
+
+                    using (SqlDataReader lector =
+                        comando.ExecuteReader())
+                    {
+                        List<ProximoCumpleanosDto> contactos =
+                            new List<ProximoCumpleanosDto>();
+
+                        while (lector.Read())
+                        {
+                            contactos.Add(
+                                ContactoMapeador
+                                    .MapearProximoCumpleanos(
+                                        lector));
+                        }
+
+                        return contactos;
+                    }
+                }
+            }
+        }
+
         private static void AgregarParametrosListado(
             SqlCommand comando,
             int? idCategoria,
