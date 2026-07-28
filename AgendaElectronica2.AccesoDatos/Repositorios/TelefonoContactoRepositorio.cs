@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
 using AgendaElectronica2.AccesoDatos.Conexion;
@@ -145,6 +146,45 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
                     conexion.Open();
 
                     comando.ExecuteNonQuery();
+                }
+            }
+        }
+
+        public List<TelefonoContacto> ListarPorContacto(
+            int idContacto)
+        {
+            using (SqlConnection conexion =
+                proveedorConexion.CrearConexion())
+            {
+                using (SqlCommand comando = new SqlCommand(
+                    "dbo.sp_TelefonoContacto_ListarPorContacto",
+                    conexion))
+                {
+                    comando.CommandType =
+                        CommandType.StoredProcedure;
+
+                    comando.Parameters.Add(
+                        "@IdContacto",
+                        SqlDbType.Int).Value =
+                        idContacto;
+
+                    conexion.Open();
+
+                    using (SqlDataReader lector =
+                        comando.ExecuteReader())
+                    {
+                        List<TelefonoContacto> telefonos =
+                            new List<TelefonoContacto>();
+
+                        while (lector.Read())
+                        {
+                            telefonos.Add(
+                                TelefonoContactoMapeador.Mapear(
+                                    lector));
+                        }
+
+                        return telefonos;
+                    }
                 }
             }
         }
