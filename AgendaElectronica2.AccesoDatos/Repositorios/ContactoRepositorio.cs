@@ -370,6 +370,35 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
             }
         }
 
+        public ContadoresContactoDto ObtenerContadores()
+        {
+            using (SqlConnection conexion =
+                proveedorConexion.CrearConexion())
+            {
+                using (SqlCommand comando = new SqlCommand(
+                    "dbo.sp_Contacto_ObtenerContadores",
+                    conexion))
+                {
+                    comando.CommandType =
+                        CommandType.StoredProcedure;
+
+                    conexion.Open();
+
+                    using (SqlDataReader lector =
+                        comando.ExecuteReader())
+                    {
+                        if (lector.Read())
+                        {
+                            return ContactoMapeador
+                                .MapearContadores(lector);
+                        }
+
+                        return new ContadoresContactoDto();
+                    }
+                }
+            }
+        }
+
         private static void AgregarParametrosListado(
             SqlCommand comando,
             int? idCategoria,
