@@ -250,6 +250,54 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
             }
         }
 
+        public List<ContactoResumenDto> Buscar(
+    string textoBusqueda,
+    int? idCategoria = null,
+    bool? soloFavoritos = null,
+    string criterioOrden = "NombreAscendente")
+        {
+            using (SqlConnection conexion =
+                proveedorConexion.CrearConexion())
+            {
+                using (SqlCommand comando = new SqlCommand(
+                    "dbo.sp_Contacto_Buscar",
+                    conexion))
+                {
+                    comando.CommandType =
+                        CommandType.StoredProcedure;
+
+                    comando.Parameters.Add(
+                        "@TextoBusqueda",
+                        SqlDbType.NVarChar,
+                        150).Value =
+                        textoBusqueda ?? string.Empty;
+
+                    AgregarParametrosListado(
+                        comando,
+                        idCategoria,
+                        soloFavoritos,
+                        criterioOrden);
+
+                    conexion.Open();
+
+                    using (SqlDataReader lector =
+                        comando.ExecuteReader())
+                    {
+                        List<ContactoResumenDto> contactos =
+                            new List<ContactoResumenDto>();
+
+                        while (lector.Read())
+                        {
+                            contactos.Add(
+                                ContactoMapeador.MapearResumen(
+                                    lector));
+                        }
+
+                        return contactos;
+                    }
+                }
+            }
+        }
         private static void AgregarParametrosListado(
     SqlCommand comando,
     int? idCategoria,
