@@ -76,5 +76,54 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
                 }
             }
         }
+
+        public void Actualizar(
+            CorreoContacto correoContacto)
+        {
+            if (correoContacto == null)
+            {
+                throw new ArgumentNullException(
+                    nameof(correoContacto));
+            }
+
+            using (SqlConnection conexion =
+                proveedorConexion.CrearConexion())
+            {
+                using (SqlCommand comando = new SqlCommand(
+                    "dbo.sp_CorreoContacto_Actualizar",
+                    conexion))
+                {
+                    comando.CommandType =
+                        CommandType.StoredProcedure;
+
+                    comando.Parameters.Add(
+                        "@IdCorreoContacto",
+                        SqlDbType.Int).Value =
+                        correoContacto.IdCorreoContacto;
+
+                    comando.Parameters.Add(
+                        "@Correo",
+                        SqlDbType.NVarChar,
+                        150).Value =
+                        correoContacto.CorreoElectronico;
+
+                    comando.Parameters.Add(
+                        "@TipoCorreo",
+                        SqlDbType.NVarChar,
+                        30).Value =
+                        ConversorTipoCorreo.ConvertirATexto(
+                            correoContacto.TipoCorreo);
+
+                    comando.Parameters.Add(
+                        "@EsPrincipal",
+                        SqlDbType.Bit).Value =
+                        correoContacto.EsPrincipal;
+
+                    conexion.Open();
+
+                    comando.ExecuteNonQuery();
+                }
+            }
+        }
     }
 }
