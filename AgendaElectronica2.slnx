@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="AgendaElectronica2.AccesoDatos/AgendaElectronica2.AccesoDatos.csproj" />
+  <Project Path="AgendaElectronica2.Comun/AgendaElectronica2.Comun.csproj" />
+  <Project Path="AgendaElectronica2.Controladores/AgendaElectronica2.Controladores.csproj" />
+  <Project Path="AgendaElectronica2.Entidades/AgendaElectronica2.Entidades.csproj" />
+  <Project Path="AgendaElectronica2.Presentacion/AgendaElectronica2.Presentacion.csproj" />
+  <Project Path="AgendaElectronica2.Servicios/AgendaElectronica2.Servicios.csproj" />
+</Solution>
