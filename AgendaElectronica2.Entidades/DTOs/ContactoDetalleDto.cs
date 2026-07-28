@@ -11,7 +11,7 @@ namespace AgendaElectronica2.Entidades.DTOs
 
         public List<CorreoContacto> Correos { get; set; }
 
-        public List<Categoria> Categorias { get; set; }
+        public List<CategoriaAsignadaDto> Categorias { get; set; }
 
         public List<NotaContacto> Notas { get; set; }
 
@@ -19,7 +19,7 @@ namespace AgendaElectronica2.Entidades.DTOs
         {
             Telefonos = new List<TelefonoContacto>();
             Correos = new List<CorreoContacto>();
-            Categorias = new List<Categoria>();
+            Categorias = new List<CategoriaAsignadaDto>();
             Notas = new List<NotaContacto>();
         }
     }
