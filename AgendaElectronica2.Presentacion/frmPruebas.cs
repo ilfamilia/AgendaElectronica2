@@ -23,21 +23,19 @@ namespace AgendaElectronica2.Presentacion
 
         private void btnPrueba_Click(object sender, EventArgs e)
         {
-            TelefonoContactoRepositorio repositorio =
-                new TelefonoContactoRepositorio();
+            NotaContacto nota =
+            new NotaContacto
+            {
+                IdContacto = 1,
+                Titulo = "Seguimiento",
+                Contenido = "Llamar nuevamente la próxima semana."
+            };
 
-            TelefonoContacto telefono =
-                new TelefonoContacto
-                {
-                    IdContacto = 1,
-                    Numero = "809-555-1234",
-                    TipoTelefono =
-                        TipoTelefono.Movil,
-                    EsPrincipal = false
-                };
+            NotaContactoRepositorio repositorio =
+                new NotaContactoRepositorio();
 
-            int idTelefono =
-                repositorio.Insertar(telefono);
+            int idNotaContacto =
+                repositorio.Insertar(nota);
         }
     }
 }

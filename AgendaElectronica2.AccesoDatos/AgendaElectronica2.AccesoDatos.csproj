@@ -56,6 +56,7 @@
     <Compile Include="Repositorios\CategoriaRepositorio.cs" />
     <Compile Include="Repositorios\ContactoRepositorio.cs" />
     <Compile Include="Repositorios\CorreoContactoRepositorio.cs" />
+    <Compile Include="Repositorios\NotaContactoRepositorio.cs" />
     <Compile Include="Repositorios\TelefonoContactoRepositorio.cs" />
   </ItemGroup>
   <ItemGroup>
