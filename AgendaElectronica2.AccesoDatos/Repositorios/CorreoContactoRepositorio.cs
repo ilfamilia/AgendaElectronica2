@@ -189,5 +189,30 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
                 }
             }
         }
+
+        public void EstablecerPrincipal(
+            int idCorreoContacto)
+        {
+            using (SqlConnection conexion =
+                proveedorConexion.CrearConexion())
+            {
+                using (SqlCommand comando = new SqlCommand(
+                    "dbo.sp_CorreoContacto_EstablecerPrincipal",
+                    conexion))
+                {
+                    comando.CommandType =
+                        CommandType.StoredProcedure;
+
+                    comando.Parameters.Add(
+                        "@IdCorreoContacto",
+                        SqlDbType.Int).Value =
+                        idCorreoContacto;
+
+                    conexion.Open();
+
+                    comando.ExecuteNonQuery();
+                }
+            }
+        }
     }
 }
