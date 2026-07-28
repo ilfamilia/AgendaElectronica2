@@ -1,0 +1,80 @@
+﻿using System;
+using System.Data;
+using System.Data.SqlClient;
+using AgendaElectronica2.AccesoDatos.Conexion;
+using AgendaElectronica2.AccesoDatos.Mapeadores;
+using AgendaElectronica2.Entidades.Entidades;
+
+namespace AgendaElectronica2.AccesoDatos.Repositorios
+{
+    public class CorreoContactoRepositorio
+    {
+        private readonly ProveedorConexion proveedorConexion;
+
+        public CorreoContactoRepositorio()
+        {
+            proveedorConexion =
+                new ProveedorConexion();
+        }
+
+        public int Insertar(
+            CorreoContacto correoContacto)
+        {
+            if (correoContacto == null)
+            {
+                throw new ArgumentNullException(
+                    nameof(correoContacto));
+            }
+
+            using (SqlConnection conexion =
+                proveedorConexion.CrearConexion())
+            {
+                using (SqlCommand comando = new SqlCommand(
+                    "dbo.sp_CorreoContacto_Insertar",
+                    conexion))
+                {
+                    comando.CommandType =
+                        CommandType.StoredProcedure;
+
+                    comando.Parameters.Add(
+                        "@IdContacto",
+                        SqlDbType.Int).Value =
+                        correoContacto.IdContacto;
+
+                    comando.Parameters.Add(
+                        "@Correo",
+                        SqlDbType.NVarChar,
+                        150).Value =
+                        correoContacto.CorreoElectronico;
+
+                    comando.Parameters.Add(
+                        "@TipoCorreo",
+                        SqlDbType.NVarChar,
+                        30).Value =
+                        ConversorTipoCorreo.ConvertirATexto(
+                            correoContacto.TipoCorreo);
+
+                    comando.Parameters.Add(
+                        "@EsPrincipal",
+                        SqlDbType.Bit).Value =
+                        correoContacto.EsPrincipal;
+
+                    SqlParameter parametroId =
+                        comando.Parameters.Add(
+                            "@IdCorreoContacto",
+                            SqlDbType.Int);
+
+                    parametroId.Direction =
+                        ParameterDirection.Output;
+
+                    conexion.Open();
+
+                    comando.ExecuteNonQuery();
+
+                    return Convert.ToInt32(
+                        parametroId.Value);
+                }
+            }
+        }
+    }
+}

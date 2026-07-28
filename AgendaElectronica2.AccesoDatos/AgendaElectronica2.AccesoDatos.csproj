@@ -53,6 +53,7 @@
     <Compile Include="Mapeadores\TelefonoContactoMapeador.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Repositorios\ContactoRepositorio.cs" />
+    <Compile Include="Repositorios\CorreoContactoRepositorio.cs" />
     <Compile Include="Repositorios\TelefonoContactoRepositorio.cs" />
   </ItemGroup>
   <ItemGroup>
