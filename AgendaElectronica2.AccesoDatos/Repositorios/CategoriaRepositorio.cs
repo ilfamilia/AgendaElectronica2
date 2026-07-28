@@ -75,7 +75,7 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
         }
 
         public void Actualizar(
-    Categoria categoria)
+            Categoria categoria)
         {
             if (categoria == null)
             {
@@ -118,6 +118,31 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
                         7).Value =
                         ObtenerValorCadena(
                             categoria.ColorHexadecimal);
+
+                    conexion.Open();
+
+                    comando.ExecuteNonQuery();
+                }
+            }
+        }
+
+        public void Eliminar(int idCategoria)
+        {
+            using (SqlConnection conexion =
+                proveedorConexion.CrearConexion())
+            {
+                using (SqlCommand comando =
+                    new SqlCommand(
+                        "dbo.sp_Categoria_Eliminar",
+                        conexion))
+                {
+                    comando.CommandType =
+                        CommandType.StoredProcedure;
+
+                    comando.Parameters.Add(
+                        "@IdCategoria",
+                        SqlDbType.Int).Value =
+                        idCategoria;
 
                     conexion.Open();
 
