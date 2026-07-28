@@ -45,6 +45,7 @@
     <Compile Include="Conexion\ProveedorConexion.cs" />
     <Compile Include="Configuracion\ConfiguracionConexion.cs" />
     <Compile Include="Mapeadores\CategoriaAsignadaMapeador.cs" />
+    <Compile Include="Mapeadores\CategoriaMapeador.cs" />
     <Compile Include="Mapeadores\ContactoMapeador.cs" />
     <Compile Include="Mapeadores\ConversorTipoCorreo.cs" />
     <Compile Include="Mapeadores\ConversorTipoTelefono.cs" />
