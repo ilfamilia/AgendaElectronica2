@@ -60,17 +60,9 @@
     <Compile Include="Repositorios\TelefonoContactoRepositorio.cs" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\AgendaElectronica2.Comun\AgendaElectronica2.Comun.csproj">
-      <Project>{b2f7abb9-46f6-4012-b8fc-9aa7a76b5f2c}</Project>
-      <Name>AgendaElectronica2.Comun</Name>
-    </ProjectReference>
     <ProjectReference Include="..\AgendaElectronica2.Entidades\AgendaElectronica2.Entidades.csproj">
       <Project>{b863f532-f78a-44dd-8c9d-ba825f6b8525}</Project>
       <Name>AgendaElectronica2.Entidades</Name>
-    </ProjectReference>
-    <ProjectReference Include="..\AgendaElectronica2.Servicios\AgendaElectronica2.Servicios.csproj">
-      <Project>{f33e66db-5a2b-4295-b306-d6809d243edd}</Project>
-      <Name>AgendaElectronica2.Servicios</Name>
     </ProjectReference>
   </ItemGroup>
   <ItemGroup />

@@ -44,17 +44,15 @@
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\AgendaElectronica2.Comun\AgendaElectronica2.Comun.csproj">
-      <Project>{b2f7abb9-46f6-4012-b8fc-9aa7a76b5f2c}</Project>
-      <Name>AgendaElectronica2.Comun</Name>
+    <ProjectReference Include="..\AgendaElectronica2.AccesoDatos\AgendaElectronica2.AccesoDatos.csproj">
+      <Project>{3232cf96-44f8-48ef-9fb1-4b24f0481e1b}</Project>
+      <Name>AgendaElectronica2.AccesoDatos</Name>
     </ProjectReference>
     <ProjectReference Include="..\AgendaElectronica2.Entidades\AgendaElectronica2.Entidades.csproj">
       <Project>{b863f532-f78a-44dd-8c9d-ba825f6b8525}</Project>
       <Name>AgendaElectronica2.Entidades</Name>
     </ProjectReference>
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="Contratos\" />
-  </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

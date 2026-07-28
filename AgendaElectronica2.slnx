@@ -1,8 +1,7 @@
 <Solution>
   <Project Path="AgendaElectronica2.AccesoDatos/AgendaElectronica2.AccesoDatos.csproj" Id="3232cf96-44f8-48ef-9fb1-4b24f0481e1b" />
-  <Project Path="AgendaElectronica2.Comun/AgendaElectronica2.Comun.csproj" Id="b2f7abb9-46f6-4012-b8fc-9aa7a76b5f2c" />
   <Project Path="AgendaElectronica2.Controladores/AgendaElectronica2.Controladores.csproj" Id="321dcc0d-192e-45f2-8d84-73e62f239e3d" />
   <Project Path="AgendaElectronica2.Entidades/AgendaElectronica2.Entidades.csproj" Id="b863f532-f78a-44dd-8c9d-ba825f6b8525" />
   <Project Path="AgendaElectronica2.Presentacion/AgendaElectronica2.Presentacion.csproj" Id="10362b09-9167-43b3-9a8c-ea429c78d7d0" />
-  <Project Path="AgendaElectronica2.Servicios/AgendaElectronica2.Servicios.csproj" Id="f33e66db-5a2b-4295-b306-d6809d243edd" />
+  <Project Path="AgendaElectronica2.Servicios/AgendaElectronica2.LogicaNegocio.csproj" Id="f33e66db-5a2b-4295-b306-d6809d243edd" />
 </Solution>
