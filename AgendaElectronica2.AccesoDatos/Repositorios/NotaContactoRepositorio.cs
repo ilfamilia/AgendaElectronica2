@@ -70,5 +70,49 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
                 }
             }
         }
+
+        public void Actualizar(
+    NotaContacto notaContacto)
+        {
+            if (notaContacto == null)
+            {
+                throw new ArgumentNullException(
+                    nameof(notaContacto));
+            }
+
+            using (SqlConnection conexion =
+                proveedorConexion.CrearConexion())
+            {
+                using (SqlCommand comando =
+                    new SqlCommand(
+                        "dbo.sp_NotaContacto_Actualizar",
+                        conexion))
+                {
+                    comando.CommandType =
+                        CommandType.StoredProcedure;
+
+                    comando.Parameters.Add(
+                        "@IdNotaContacto",
+                        SqlDbType.Int).Value =
+                        notaContacto.IdNotaContacto;
+
+                    comando.Parameters.Add(
+                        "@Titulo",
+                        SqlDbType.NVarChar,
+                        100).Value =
+                        notaContacto.Titulo;
+
+                    comando.Parameters.Add(
+                        "@Contenido",
+                        SqlDbType.NVarChar,
+                        -1).Value =
+                        notaContacto.Contenido;
+
+                    conexion.Open();
+
+                    comando.ExecuteNonQuery();
+                }
+            }
+        }
     }
 }
