@@ -23,19 +23,113 @@ namespace AgendaElectronica2.Presentacion
 
         private void btnPrueba_Click(object sender, EventArgs e)
         {
-            NotaContacto nota =
-            new NotaContacto
-            {
-                IdContacto = 1,
-                Titulo = "Seguimiento",
-                Contenido = "Llamar nuevamente la próxima semana."
-            };
-
             NotaContactoRepositorio repositorio =
-                new NotaContactoRepositorio();
+        new NotaContactoRepositorio();
 
+            NotaContacto nota =
+                new NotaContacto
+                {
+                    IdContacto = 1,
+                    Titulo = "Prueba integral",
+                    Contenido = "Contenido original de la nota."
+                };
+
+            // 1. Insertar
             int idNotaContacto =
                 repositorio.Insertar(nota);
+
+            // 2. Listar y comprobar inserción
+            List<NotaContacto> notas =
+                repositorio.ListarPorContacto(
+                    nota.IdContacto);
+
+            NotaContacto notaInsertada =
+                notas.Find(
+                    elemento =>
+                        elemento.IdNotaContacto ==
+                        idNotaContacto);
+
+            if (notaInsertada == null)
+            {
+                MessageBox.Show(
+                    "La nota no fue encontrada después de insertarla.");
+
+                return;
+            }
+
+            // 3. Actualizar
+            notaInsertada.Titulo =
+                "Prueba integral actualizada";
+
+            notaInsertada.Contenido =
+                "Contenido actualizado de la nota.";
+
+            repositorio.Actualizar(
+                notaInsertada);
+
+            // 4. Comprobar actualización
+            notas =
+                repositorio.ListarPorContacto(
+                    nota.IdContacto);
+
+            NotaContacto notaActualizada =
+                notas.Find(
+                    elemento =>
+                        elemento.IdNotaContacto ==
+                        idNotaContacto);
+
+            if (notaActualizada == null)
+            {
+                MessageBox.Show(
+                    "La nota no fue encontrada después de actualizarla.");
+
+                return;
+            }
+
+            bool actualizacionCorrecta =
+                notaActualizada.Titulo ==
+                    "Prueba integral actualizada"
+                &&
+                notaActualizada.Contenido ==
+                    "Contenido actualizado de la nota.";
+
+            if (!actualizacionCorrecta)
+            {
+                MessageBox.Show(
+                    "La nota fue encontrada, pero los datos no se actualizaron correctamente.");
+
+                return;
+            }
+
+            // 5. Eliminar
+            repositorio.Eliminar(
+                idNotaContacto);
+
+            // 6. Comprobar eliminación
+            notas =
+                repositorio.ListarPorContacto(
+                    nota.IdContacto);
+
+            NotaContacto notaEliminada =
+                notas.Find(
+                    elemento =>
+                        elemento.IdNotaContacto ==
+                        idNotaContacto);
+
+            if (notaEliminada != null)
+            {
+                MessageBox.Show(
+                    "La nota todavía existe después de eliminarla.");
+
+                return;
+            }
+
+            MessageBox.Show(
+                "Prueba completada correctamente.\n\n" +
+                "Insertar: correcto\n" +
+                "Listar: correcto\n" +
+                "Actualizar: correcto\n" +
+                "Eliminar: correcto");
         }
     }
 }
