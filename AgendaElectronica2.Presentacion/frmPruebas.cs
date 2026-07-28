@@ -23,21 +23,23 @@ namespace AgendaElectronica2.Presentacion
         {
             Contacto contacto = new Contacto
             {
-                Nombres = "Contacto",
-                Apellidos = "De prueba",
+                IdContacto = 1,
+                Nombres = "Israel",
+                Apellidos = "Liranzo",
                 FechaNacimiento = new DateTime(2000, 5, 15),
-                Empresa = "Empresa de prueba",
-                Cargo = "Programador",
+                Empresa = "Empresa actualizada",
+                Cargo = "Desarrollador",
                 Direccion = "Santo Domingo",
-                EsFavorito = false,
+                EsFavorito = true,
                 RutaFotografia = null
             };
 
-            ContactoRepositorio repositorio = new ContactoRepositorio();
+            ContactoRepositorio repositorio =
+                new ContactoRepositorio();
 
-            int idContacto = repositorio.Insertar(contacto);
+            repositorio.Actualizar(contacto);
 
-            MessageBox.Show($"ID generado: {idContacto}");
+            MessageBox.Show($"Actualizado");
         }
     }
 }
