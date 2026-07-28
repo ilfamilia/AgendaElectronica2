@@ -42,6 +42,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="DTOs\CategoriaAsignadaDto.cs" />
+    <Compile Include="DTOs\CategoriaResumenDto.cs" />
     <Compile Include="DTOs\ContactoDetalleDto.cs" />
     <Compile Include="DTOs\ContactoResumenDto.cs" />
     <Compile Include="DTOs\ContadoresContactoDto.cs" />

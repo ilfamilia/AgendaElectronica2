@@ -4,6 +4,7 @@ using System.Data;
 using System.Data.SqlClient;
 using AgendaElectronica2.AccesoDatos.Conexion;
 using AgendaElectronica2.AccesoDatos.Mapeadores;
+using AgendaElectronica2.Entidades.DTOs;
 using AgendaElectronica2.Entidades.Entidades;
 
 namespace AgendaElectronica2.AccesoDatos.Repositorios
@@ -153,7 +154,7 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
             }
         }
 
-        public List<Categoria> Listar()
+        public List<CategoriaResumenDto> Listar()
         {
             using (SqlConnection conexion =
                 proveedorConexion.CrearConexion())
@@ -171,13 +172,13 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
                     using (SqlDataReader lector =
                         comando.ExecuteReader())
                     {
-                        List<Categoria> categorias =
-                            new List<Categoria>();
+                        List<CategoriaResumenDto> categorias =
+                            new List<CategoriaResumenDto>();
 
                         while (lector.Read())
                         {
                             categorias.Add(
-                                CategoriaMapeador.Mapear(
+                                CategoriaMapeador.MapearResumen(
                                     lector));
                         }
 
