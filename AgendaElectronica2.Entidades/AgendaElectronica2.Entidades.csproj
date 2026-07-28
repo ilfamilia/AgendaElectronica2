@@ -44,6 +44,7 @@
     <Compile Include="Entidades\Categoria.cs" />
     <Compile Include="Entidades\Contacto.cs" />
     <Compile Include="Entidades\CorreoContacto.cs" />
+    <Compile Include="Entidades\NotaContacto.cs" />
     <Compile Include="Entidades\TelefonoContacto.cs" />
     <Compile Include="Enums\TipoCorreo.cs" />
     <Compile Include="Enums\TipoTelefono.cs" />
