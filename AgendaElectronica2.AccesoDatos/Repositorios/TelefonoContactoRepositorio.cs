@@ -188,5 +188,30 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
                 }
             }
         }
+
+        public void EstablecerPrincipal(
+            int idTelefonoContacto)
+        {
+            using (SqlConnection conexion =
+                proveedorConexion.CrearConexion())
+            {
+                using (SqlCommand comando = new SqlCommand(
+                    "dbo.sp_TelefonoContacto_EstablecerPrincipal",
+                    conexion))
+                {
+                    comando.CommandType =
+                        CommandType.StoredProcedure;
+
+                    comando.Parameters.Add(
+                        "@IdTelefonoContacto",
+                        SqlDbType.Int).Value =
+                        idTelefonoContacto;
+
+                    conexion.Open();
+
+                    comando.ExecuteNonQuery();
+                }
+            }
+        }
     }
 }
