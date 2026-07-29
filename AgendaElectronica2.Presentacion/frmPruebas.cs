@@ -28,28 +28,22 @@ namespace AgendaElectronica2.Presentacion
         new ContactoRepositorio();
 
             ContactoServicio servicio =
-                new ContactoServicio(contactoRepositorio);
+                new ContactoServicio(
+                    contactoRepositorio);
 
             Contacto contacto = new Contacto
             {
-                IdContacto = 1,
-                Nombres = "  Nombre actualizado  ",
-                Apellidos = "  Apellido actualizado  ",
-                FechaNacimiento = new DateTime(1998, 8, 20),
-                Empresa = "Empresa actualizada",
-                Cargo = "Analista",
-                Direccion = "Santo Domingo",
-                EsFavorito = true,
-                RutaFotografia = null
+                Nombres = "Contacto para eliminar",
+                Apellidos = "Prueba"
             };
 
-            servicio.Actualizar(contacto);
+            int idContacto =
+                servicio.Insertar(contacto);
+
+            servicio.Eliminar(idContacto);
 
             MessageBox.Show(
-                "Contacto actualizado correctamente.\n" +
-                "Nombre normalizado: '" +
-                contacto.Nombres +
-                "'");
+                "El contacto de prueba fue insertado y eliminado correctamente.");
         }
     }
 }

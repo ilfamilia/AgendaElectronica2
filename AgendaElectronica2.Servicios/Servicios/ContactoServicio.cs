@@ -39,5 +39,14 @@ namespace AgendaElectronica2.LogicaNegocio.Servicios
             contactoRepositorio.Actualizar(
                 contacto);
         }
+
+        public void Eliminar(int idContacto)
+        {
+            ContactoValidador.ValidarIdContacto(
+                idContacto);
+
+            contactoRepositorio.Eliminar(
+                idContacto);
+        }
     }
 }

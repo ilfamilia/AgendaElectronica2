@@ -18,15 +18,19 @@ namespace AgendaElectronica2.LogicaNegocio.Validaciones
             Contacto contacto)
         {
             ValidarObjeto(contacto);
+            ValidarIdContacto(contacto.IdContacto);
+            NormalizarTextos(contacto);
+            ValidarDatosComunes(contacto);
+        }
 
-            if (contacto.IdContacto <= 0)
+        public static void ValidarIdContacto(
+            int idContacto)
+        {
+            if (idContacto <= 0)
             {
                 throw new ExcepcionNegocio(
                     "El identificador del contacto debe ser mayor que cero.");
             }
-
-            NormalizarTextos(contacto);
-            ValidarDatosComunes(contacto);
         }
 
         private static void ValidarObjeto(
