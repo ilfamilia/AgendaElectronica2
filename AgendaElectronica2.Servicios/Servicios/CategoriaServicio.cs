@@ -58,5 +58,45 @@ namespace AgendaElectronica2.LogicaNegocio.Servicios
         {
             return categoriaRepositorio.Listar();
         }
+
+        public void AsignarAContacto(
+            int idContacto,
+            int idCategoria)
+        {
+            ContactoValidador.ValidarIdContacto(
+                idContacto);
+
+            CategoriaValidador.ValidarIdCategoria(
+                idCategoria);
+
+            categoriaRepositorio.AsignarAContacto(
+                idContacto,
+                idCategoria);
+        }
+
+        public void QuitarDeContacto(
+            int idContacto,
+            int idCategoria)
+        {
+            ContactoValidador.ValidarIdContacto(
+                idContacto);
+
+            CategoriaValidador.ValidarIdCategoria(
+                idCategoria);
+
+            categoriaRepositorio.QuitarDeContacto(
+                idContacto,
+                idCategoria);
+        }
+
+        public List<CategoriaAsignadaDto> ListarPorContacto(
+            int idContacto)
+        {
+            ContactoValidador.ValidarIdContacto(
+                idContacto);
+
+            return categoriaRepositorio.ListarPorContacto(
+                idContacto);
+        }
     }
 }
