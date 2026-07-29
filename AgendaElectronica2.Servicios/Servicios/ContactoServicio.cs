@@ -1,5 +1,6 @@
 ﻿using System;
 using AgendaElectronica2.AccesoDatos.Repositorios;
+using AgendaElectronica2.Entidades.DTOs;
 using AgendaElectronica2.Entidades.Entidades;
 using AgendaElectronica2.LogicaNegocio.Validaciones;
 
@@ -46,6 +47,16 @@ namespace AgendaElectronica2.LogicaNegocio.Servicios
                 idContacto);
 
             contactoRepositorio.Eliminar(
+                idContacto);
+        }
+
+        public ContactoDetalleDto ObtenerDetalle(
+            int idContacto)
+        {
+            ContactoValidador.ValidarIdContacto(
+                idContacto);
+
+            return contactoRepositorio.ObtenerDetalle(
                 idContacto);
         }
     }

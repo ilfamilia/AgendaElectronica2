@@ -25,25 +25,24 @@ namespace AgendaElectronica2.Presentacion
         private void btnPrueba_Click(object sender, EventArgs e)
         {
             ContactoRepositorio contactoRepositorio =
-        new ContactoRepositorio();
+       new ContactoRepositorio();
 
             ContactoServicio servicio =
                 new ContactoServicio(
                     contactoRepositorio);
 
-            Contacto contacto = new Contacto
+            ContactoDetalleDto detalle =
+                servicio.ObtenerDetalle(1);
+
+            if (detalle == null)
             {
-                Nombres = "Contacto para eliminar",
-                Apellidos = "Prueba"
-            };
-
-            int idContacto =
-                servicio.Insertar(contacto);
-
-            servicio.Eliminar(idContacto);
+                MessageBox.Show(
+                    "No se encontró el contacto.");
+                return;
+            }
 
             MessageBox.Show(
-                "El contacto de prueba fue insertado y eliminado correctamente.");
-        }
+                "Contacto encontrado correctamente.");
+    }
     }
 }
