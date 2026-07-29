@@ -46,6 +46,7 @@
     <Compile Include="Servicios\CategoriaServicio.cs" />
     <Compile Include="Servicios\ContactoServicio.cs" />
     <Compile Include="Servicios\CorreoContactoServicio.cs" />
+    <Compile Include="Servicios\NotaContactoServicio.cs" />
     <Compile Include="Servicios\TelefonoContactoServicio.cs" />
     <Compile Include="Validaciones\CategoriaValidador.cs" />
     <Compile Include="Validaciones\ContactoValidador.cs" />
