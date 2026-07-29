@@ -43,7 +43,7 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
                         correoContacto.IdContacto;
 
                     comando.Parameters.Add(
-                        "@Correo",
+                        "@CorreoElectronico",
                         SqlDbType.NVarChar,
                         150).Value =
                         correoContacto.CorreoElectronico;
@@ -103,7 +103,7 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
                         correoContacto.IdCorreoContacto;
 
                     comando.Parameters.Add(
-                        "@Correo",
+                        "@CorreoElectronico",
                         SqlDbType.NVarChar,
                         150).Value =
                         correoContacto.CorreoElectronico;
