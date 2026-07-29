@@ -96,5 +96,17 @@ namespace AgendaElectronica2.LogicaNegocio.Servicios
                 soloFavoritos,
                 criterioValidado);
         }
+
+        public void CambiarFavorito(
+            int idContacto,
+            bool esFavorito)
+        {
+            ContactoValidador.ValidarIdContacto(
+                idContacto);
+
+            contactoRepositorio.CambiarFavorito(
+                idContacto,
+                esFavorito);
+        }
     }
 }

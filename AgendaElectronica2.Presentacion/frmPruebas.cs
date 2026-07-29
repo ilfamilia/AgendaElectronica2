@@ -31,14 +31,14 @@ namespace AgendaElectronica2.Presentacion
                 new ContactoServicio(
                     contactoRepositorio);
 
-            List<ContactoResumenDto> contactos =
-                servicio.Buscar(
-                    "  Nombre  ",
-                    criterioOrden: "NombreAscendente");
+            int idContacto = 1;
+
+            servicio.CambiarFavorito(
+                idContacto,
+                true);
 
             MessageBox.Show(
-                "Cantidad de coincidencias: " +
-                contactos.Count);
+                "El contacto fue marcado como favorito.");
         }
     }
 }
