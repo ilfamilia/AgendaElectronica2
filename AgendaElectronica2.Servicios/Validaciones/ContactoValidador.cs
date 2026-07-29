@@ -92,13 +92,20 @@ namespace AgendaElectronica2.LogicaNegocio.Validaciones
         }
 
         private static void ValidarDatosComunes(
-            Contacto contacto)
+    Contacto contacto)
         {
             if (string.IsNullOrWhiteSpace(
                 contacto.Nombres))
             {
                 throw new ExcepcionNegocio(
                     "Los nombres del contacto son obligatorios.");
+            }
+
+            if (string.IsNullOrWhiteSpace(
+                contacto.Apellidos))
+            {
+                throw new ExcepcionNegocio(
+                    "Los apellidos del contacto son obligatorios.");
             }
 
             ValidarLongitud(
@@ -137,6 +144,14 @@ namespace AgendaElectronica2.LogicaNegocio.Validaciones
             {
                 throw new ExcepcionNegocio(
                     "La fecha de nacimiento no puede ser posterior a la fecha actual.");
+            }
+
+            if (contacto.FechaNacimiento.HasValue &&
+                contacto.FechaNacimiento.Value.Date <
+                DateTime.Today.AddYears(-120))
+            {
+                throw new ExcepcionNegocio(
+                    "La fecha de nacimiento no puede representar una edad mayor de 120 años.");
             }
         }
 
