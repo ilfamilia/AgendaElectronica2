@@ -24,32 +24,30 @@ namespace AgendaElectronica2.Presentacion
 
         private void btnPrueba_Click(object sender, EventArgs e)
         {
-            ContactoRepositorio repositorio =
-    new ContactoRepositorio();
+            ContactoRepositorio contactoRepositorio =
+        new ContactoRepositorio();
 
             ContactoServicio servicio =
-                new ContactoServicio(repositorio);
+                new ContactoServicio(contactoRepositorio);
 
             Contacto contacto = new Contacto
             {
-                Nombres = "  Contacto de prueba  ",
-                Apellidos = "  Lógica de negocio  ",
-                FechaNacimiento = new DateTime(2000, 5, 15),
-                Empresa = "  Empresa de prueba  ",
-                Cargo = "Desarrollador",
+                IdContacto = 1,
+                Nombres = "  Nombre actualizado  ",
+                Apellidos = "  Apellido actualizado  ",
+                FechaNacimiento = new DateTime(1998, 8, 20),
+                Empresa = "Empresa actualizada",
+                Cargo = "Analista",
                 Direccion = "Santo Domingo",
-                EsFavorito = false,
+                EsFavorito = true,
                 RutaFotografia = null
             };
 
-            int idContacto = servicio.Insertar(contacto);
+            servicio.Actualizar(contacto);
 
-            Console.WriteLine(
-                "Contacto insertado con el identificador: " +
-                idContacto);
-
-            Console.WriteLine(
-                "Nombres normalizados: '" +
+            MessageBox.Show(
+                "Contacto actualizado correctamente.\n" +
+                "Nombre normalizado: '" +
                 contacto.Nombres +
                 "'");
         }

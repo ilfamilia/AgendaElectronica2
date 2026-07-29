@@ -30,5 +30,14 @@ namespace AgendaElectronica2.LogicaNegocio.Servicios
             return contactoRepositorio.Insertar(
                 contacto);
         }
+
+        public void Actualizar(Contacto contacto)
+        {
+            ContactoValidador.ValidarParaActualizar(
+                contacto);
+
+            contactoRepositorio.Actualizar(
+                contacto);
+        }
     }
 }
