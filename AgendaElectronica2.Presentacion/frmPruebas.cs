@@ -31,13 +31,11 @@ namespace AgendaElectronica2.Presentacion
                 new ContactoServicio(
                     contactoRepositorio);
 
-            List<ProximoCumpleanosDto> cumpleanos =
-                servicio.ListarCumpleanosProximos(
-                    30);
+            ContadoresContactoDto contadores =
+                servicio.ObtenerContadores();
 
             MessageBox.Show(
-                "Cumpleaños encontrados: " +
-                cumpleanos.Count);
+                "Los contadores fueron obtenidos correctamente.");
         }
     }
 }

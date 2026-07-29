@@ -120,5 +120,10 @@ namespace AgendaElectronica2.LogicaNegocio.Servicios
                 .ListarCumpleanosProximos(
                     cantidadDias);
         }
+
+        public ContadoresContactoDto ObtenerContadores()
+        {
+            return contactoRepositorio.ObtenerContadores();
+        }
     }
 }
