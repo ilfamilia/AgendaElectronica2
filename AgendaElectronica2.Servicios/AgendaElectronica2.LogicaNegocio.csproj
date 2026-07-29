@@ -48,6 +48,7 @@
     <Compile Include="Servicios\TelefonoContactoServicio.cs" />
     <Compile Include="Validaciones\CategoriaValidador.cs" />
     <Compile Include="Validaciones\ContactoValidador.cs" />
+    <Compile Include="Validaciones\CorreoContactoValidador.cs" />
     <Compile Include="Validaciones\TelefonoContactoValidador.cs" />
   </ItemGroup>
   <ItemGroup>

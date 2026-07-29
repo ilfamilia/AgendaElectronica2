@@ -24,21 +24,17 @@ namespace AgendaElectronica2.Presentacion
 
         private void btnPrueba_Click(object sender, EventArgs e)
         {
-            CategoriaRepositorio categoriaRepositorio =
-        new CategoriaRepositorio();
+            TelefonoContactoRepositorio repositorio =
+        new TelefonoContactoRepositorio();
 
-            CategoriaServicio categoriaServicio =
-                new CategoriaServicio(
-                    categoriaRepositorio);
+            TelefonoContactoServicio servicio =
+                new TelefonoContactoServicio(
+                    repositorio);
 
-            int idContacto = 1;
-            categoriaServicio.QuitarDeContacto(
-    idContacto,
-    2);
+            servicio.Eliminar(1);
 
             MessageBox.Show(
-                "Categorías asignadas: "
-                );
+                "Teléfono eliminado correctamente.");
         }
     }
 }
