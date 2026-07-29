@@ -1,5 +1,7 @@
 ﻿using System;
 using AgendaElectronica2.AccesoDatos.Repositorios;
+using AgendaElectronica2.Entidades.Entidades;
+using AgendaElectronica2.LogicaNegocio.Validaciones;
 
 namespace AgendaElectronica2.LogicaNegocio.Servicios
 {
@@ -18,6 +20,15 @@ namespace AgendaElectronica2.LogicaNegocio.Servicios
 
             this.contactoRepositorio =
                 contactoRepositorio;
+        }
+
+        public int Insertar(Contacto contacto)
+        {
+            ContactoValidador.ValidarParaInsertar(
+                contacto);
+
+            return contactoRepositorio.Insertar(
+                contacto);
         }
     }
 }
