@@ -1,7 +1,9 @@
 ﻿using AgendaElectronica2.AccesoDatos.Repositorios;
+using AgendaElectronica2.Controladores;
 using AgendaElectronica2.Entidades.DTOs;
 using AgendaElectronica2.Entidades.Entidades;
 using AgendaElectronica2.Entidades.Enums;
+using AgendaElectronica2.LogicaNegocio.Servicios;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -11,7 +13,6 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using AgendaElectronica2.LogicaNegocio.Servicios;
 
 namespace AgendaElectronica2.Presentacion
 {
@@ -24,17 +25,35 @@ namespace AgendaElectronica2.Presentacion
 
         private void btnPrueba_Click(object sender, EventArgs e)
         {
-            CorreoContactoRepositorio repositorio =
-        new CorreoContactoRepositorio();
+            ContactoRepositorio repositorio =
+        new ContactoRepositorio();
 
-            CorreoContactoServicio servicio =
-                new CorreoContactoServicio(
+            ContactoServicio servicio =
+                new ContactoServicio(
                     repositorio);
 
-            servicio.Eliminar(1);
+            ContactoControlador controlador =
+                new ContactoControlador(
+                    servicio);
+
+            Contacto contacto =
+                new Contacto
+                {
+                    Nombres = "Juan",
+                    Apellidos = "Pérez",
+                    FechaNacimiento = new DateTime(1998, 5, 10),
+                    Empresa = "ITLA",
+                    Cargo = "Estudiante",
+                    Direccion = "Santo Domingo",
+                    EsFavorito = false,
+                    RutaFotografia = null
+                };
+
+            int idContacto =
+                controlador.Insertar(contacto);
 
             MessageBox.Show(
-                "Correo eliminado correctamente.");
+                $"Contacto insertado correctamente.\n\nId: {idContacto}");
         }
     }
 }
