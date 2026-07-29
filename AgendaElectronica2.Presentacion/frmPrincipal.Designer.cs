@@ -28,7 +28,34 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.pnlBarraSuperior = new System.Windows.Forms.Panel();
+            this.pnlMenuLateral = new System.Windows.Forms.Panel();
+            this.pnlContenido = new System.Windows.Forms.Panel();
             this.SuspendLayout();
+            // 
+            // pnlBarraSuperior
+            // 
+            this.pnlBarraSuperior.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlBarraSuperior.Location = new System.Drawing.Point(0, 0);
+            this.pnlBarraSuperior.Name = "pnlBarraSuperior";
+            this.pnlBarraSuperior.Size = new System.Drawing.Size(1389, 45);
+            this.pnlBarraSuperior.TabIndex = 0;
+            // 
+            // pnlMenuLateral
+            // 
+            this.pnlMenuLateral.Dock = System.Windows.Forms.DockStyle.Left;
+            this.pnlMenuLateral.Location = new System.Drawing.Point(0, 45);
+            this.pnlMenuLateral.Name = "pnlMenuLateral";
+            this.pnlMenuLateral.Size = new System.Drawing.Size(220, 967);
+            this.pnlMenuLateral.TabIndex = 1;
+            // 
+            // pnlContenido
+            // 
+            this.pnlContenido.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlContenido.Location = new System.Drawing.Point(220, 45);
+            this.pnlContenido.Name = "pnlContenido";
+            this.pnlContenido.Size = new System.Drawing.Size(1169, 967);
+            this.pnlContenido.TabIndex = 2;
             // 
             // frmPrincipal
             // 
@@ -36,6 +63,9 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(1389, 1012);
+            this.Controls.Add(this.pnlContenido);
+            this.Controls.Add(this.pnlMenuLateral);
+            this.Controls.Add(this.pnlBarraSuperior);
             this.Font = new System.Drawing.Font("Segoe UI", 9.75F);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
@@ -50,6 +80,10 @@
         }
 
         #endregion
+
+        private System.Windows.Forms.Panel pnlBarraSuperior;
+        private System.Windows.Forms.Panel pnlMenuLateral;
+        private System.Windows.Forms.Panel pnlContenido;
     }
 }
 
