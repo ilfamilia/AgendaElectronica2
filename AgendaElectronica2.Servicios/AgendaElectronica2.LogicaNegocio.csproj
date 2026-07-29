@@ -50,6 +50,7 @@
     <Compile Include="Validaciones\CategoriaValidador.cs" />
     <Compile Include="Validaciones\ContactoValidador.cs" />
     <Compile Include="Validaciones\CorreoContactoValidador.cs" />
+    <Compile Include="Validaciones\NotaContactoValidador.cs" />
     <Compile Include="Validaciones\TelefonoContactoValidador.cs" />
   </ItemGroup>
   <ItemGroup>
