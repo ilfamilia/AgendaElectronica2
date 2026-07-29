@@ -47,6 +47,7 @@
     <Compile Include="Servicios\ContactoServicio.cs" />
     <Compile Include="Validaciones\CategoriaValidador.cs" />
     <Compile Include="Validaciones\ContactoValidador.cs" />
+    <Compile Include="Validaciones\TelefonoContactoValidador.cs" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\AgendaElectronica2.AccesoDatos\AgendaElectronica2.AccesoDatos.csproj">
