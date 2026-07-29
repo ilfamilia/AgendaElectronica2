@@ -24,18 +24,21 @@ namespace AgendaElectronica2.Presentacion
 
         private void btnPrueba_Click(object sender, EventArgs e)
         {
-            ContactoRepositorio contactoRepositorio =
-        new ContactoRepositorio();
+            CategoriaRepositorio categoriaRepositorio =
+        new CategoriaRepositorio();
 
-            ContactoServicio servicio =
-                new ContactoServicio(
-                    contactoRepositorio);
+            CategoriaServicio categoriaServicio =
+                new CategoriaServicio(
+                    categoriaRepositorio);
 
-            ContadoresContactoDto contadores =
-                servicio.ObtenerContadores();
+            int idContacto = 1;
+            categoriaServicio.QuitarDeContacto(
+    idContacto,
+    2);
 
             MessageBox.Show(
-                "Los contadores fueron obtenidos correctamente.");
+                "Categorías asignadas: "
+                );
         }
     }
 }

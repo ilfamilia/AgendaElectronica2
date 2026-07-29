@@ -229,7 +229,7 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
             {
                 using (SqlCommand comando =
                     new SqlCommand(
-                        "dbo.sp_ContactoCategoria_Quitar",
+                        "dbo.sp_ContactoCategoria_Eliminar",
                         conexion))
                 {
                     comando.CommandType =
