@@ -31,14 +31,13 @@ namespace AgendaElectronica2.Presentacion
                 new ContactoServicio(
                     contactoRepositorio);
 
-            int idContacto = 1;
-
-            servicio.CambiarFavorito(
-                idContacto,
-                true);
+            List<ProximoCumpleanosDto> cumpleanos =
+                servicio.ListarCumpleanosProximos(
+                    30);
 
             MessageBox.Show(
-                "El contacto fue marcado como favorito.");
+                "Cumpleaños encontrados: " +
+                cumpleanos.Count);
         }
     }
 }

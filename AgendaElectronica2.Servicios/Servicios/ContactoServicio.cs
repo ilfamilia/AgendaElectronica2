@@ -108,5 +108,17 @@ namespace AgendaElectronica2.LogicaNegocio.Servicios
                 idContacto,
                 esFavorito);
         }
+
+        public List<ProximoCumpleanosDto> ListarCumpleanosProximos(
+            int cantidadDias = 30)
+        {
+            ContactoValidador
+                .ValidarCantidadDiasCumpleanos(
+                    cantidadDias);
+
+            return contactoRepositorio
+                .ListarCumpleanosProximos(
+                    cantidadDias);
+        }
     }
 }

@@ -81,6 +81,17 @@ namespace AgendaElectronica2.LogicaNegocio.Validaciones
             return textoNormalizado;
         }
 
+        public static void ValidarCantidadDiasCumpleanos(
+            int cantidadDias)
+        {
+            if (cantidadDias < 0 ||
+                cantidadDias > 366)
+            {
+                throw new ExcepcionNegocio(
+                    "La cantidad de días debe estar entre 0 y 366.");
+            }
+        }
+
         private static void ValidarObjeto(
             Contacto contacto)
         {
