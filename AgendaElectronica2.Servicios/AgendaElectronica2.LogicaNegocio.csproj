@@ -7,7 +7,7 @@
     <ProjectGuid>{F33E66DB-5A2B-4295-B306-D6809D243EDD}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
-    <RootNamespace>AgendaElectronica2.Servicios</RootNamespace>
+    <RootNamespace>AgendaElectronica2.LogicaNegocio</RootNamespace>
     <AssemblyName>AgendaElectronica2.Servicios</AssemblyName>
     <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
@@ -41,6 +41,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Excepciones\ExcepcionNegocio.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
