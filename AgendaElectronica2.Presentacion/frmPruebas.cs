@@ -25,24 +25,19 @@ namespace AgendaElectronica2.Presentacion
         private void btnPrueba_Click(object sender, EventArgs e)
         {
             ContactoRepositorio contactoRepositorio =
-       new ContactoRepositorio();
+        new ContactoRepositorio();
 
             ContactoServicio servicio =
                 new ContactoServicio(
                     contactoRepositorio);
 
-            ContactoDetalleDto detalle =
-                servicio.ObtenerDetalle(1);
-
-            if (detalle == null)
-            {
-                MessageBox.Show(
-                    "No se encontró el contacto.");
-                return;
-            }
+            List<ContactoResumenDto> contactos =
+                servicio.Listar(
+                    criterioOrden: "NombreAscendente");
 
             MessageBox.Show(
-                "Contacto encontrado correctamente.");
-    }
+                "Cantidad de contactos encontrados: " +
+                contactos.Count);
+        }
     }
 }

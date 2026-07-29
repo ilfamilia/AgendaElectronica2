@@ -33,6 +33,33 @@ namespace AgendaElectronica2.LogicaNegocio.Validaciones
             }
         }
 
+        public static string ValidarCriterioOrden(
+            string criterioOrden)
+        {
+            if (string.IsNullOrWhiteSpace(
+                criterioOrden))
+            {
+                return "NombreAscendente";
+            }
+
+            string criterioNormalizado =
+                criterioOrden.Trim();
+
+            switch (criterioNormalizado)
+            {
+                case "NombreAscendente":
+                case "NombreDescendente":
+                case "MasRecientes":
+                case "MasAntiguos":
+                case "Cumpleanos":
+                    return criterioNormalizado;
+
+                default:
+                    throw new ExcepcionNegocio(
+                        "El criterio de ordenamiento no es válido.");
+            }
+        }
+
         private static void ValidarObjeto(
             Contacto contacto)
         {

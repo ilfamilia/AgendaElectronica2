@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections.Generic;
 using AgendaElectronica2.AccesoDatos.Repositorios;
 using AgendaElectronica2.Entidades.DTOs;
 using AgendaElectronica2.Entidades.Entidades;
@@ -58,6 +59,21 @@ namespace AgendaElectronica2.LogicaNegocio.Servicios
 
             return contactoRepositorio.ObtenerDetalle(
                 idContacto);
+        }
+
+        public List<ContactoResumenDto> Listar(
+            int? idCategoria = null,
+            bool? soloFavoritos = null,
+            string criterioOrden = "NombreAscendente")
+        {
+            string criterioValidado =
+                ContactoValidador.ValidarCriterioOrden(
+                    criterioOrden);
+
+            return contactoRepositorio.Listar(
+                idCategoria,
+                soloFavoritos,
+                criterioValidado);
         }
     }
 }
