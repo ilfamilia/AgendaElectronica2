@@ -75,5 +75,26 @@ namespace AgendaElectronica2.LogicaNegocio.Servicios
                 soloFavoritos,
                 criterioValidado);
         }
+
+        public List<ContactoResumenDto> Buscar(
+            string textoBusqueda,
+            int? idCategoria = null,
+            bool? soloFavoritos = null,
+            string criterioOrden = "NombreAscendente")
+        {
+            string textoValidado =
+                ContactoValidador.ValidarTextoBusqueda(
+                    textoBusqueda);
+
+            string criterioValidado =
+                ContactoValidador.ValidarCriterioOrden(
+                    criterioOrden);
+
+            return contactoRepositorio.Buscar(
+                textoValidado,
+                idCategoria,
+                soloFavoritos,
+                criterioValidado);
+        }
     }
 }

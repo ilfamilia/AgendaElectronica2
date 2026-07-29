@@ -60,6 +60,27 @@ namespace AgendaElectronica2.LogicaNegocio.Validaciones
             }
         }
 
+        public static string ValidarTextoBusqueda(
+            string textoBusqueda)
+        {
+            if (string.IsNullOrWhiteSpace(
+                textoBusqueda))
+            {
+                return string.Empty;
+            }
+
+            string textoNormalizado =
+                textoBusqueda.Trim();
+
+            if (textoNormalizado.Length > 150)
+            {
+                throw new ExcepcionNegocio(
+                    "El texto de búsqueda no puede exceder los 150 caracteres.");
+            }
+
+            return textoNormalizado;
+        }
+
         private static void ValidarObjeto(
             Contacto contacto)
         {

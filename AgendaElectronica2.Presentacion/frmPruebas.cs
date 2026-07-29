@@ -32,11 +32,12 @@ namespace AgendaElectronica2.Presentacion
                     contactoRepositorio);
 
             List<ContactoResumenDto> contactos =
-                servicio.Listar(
+                servicio.Buscar(
+                    "  Nombre  ",
                     criterioOrden: "NombreAscendente");
 
             MessageBox.Show(
-                "Cantidad de contactos encontrados: " +
+                "Cantidad de coincidencias: " +
                 contactos.Count);
         }
     }
