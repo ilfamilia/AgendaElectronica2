@@ -907,7 +907,7 @@
             this.btnBusquedaRapida.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnBusquedaRapida.Location = new System.Drawing.Point(335, 38);
             this.btnBusquedaRapida.Name = "btnBusquedaRapida";
-            this.btnBusquedaRapida.Size = new System.Drawing.Size(110, 35);
+            this.btnBusquedaRapida.Size = new System.Drawing.Size(120, 35);
             this.btnBusquedaRapida.TabIndex = 2;
             this.btnBusquedaRapida.Text = "Buscar";
             this.btnBusquedaRapida.UseVisualStyleBackColor = true;
