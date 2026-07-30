@@ -117,7 +117,7 @@ namespace AgendaElectronica2.Presentacion.Estilos
             get
             {
                 return Properties.Resources
-                    .iconoInicioHome;
+                    .iconoInicioHomeBlanco;
             }
         }
 
