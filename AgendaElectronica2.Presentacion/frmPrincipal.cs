@@ -229,6 +229,22 @@ namespace AgendaElectronica2.Presentacion
                 PaletaColores.TurquesaOscuro;
         }
 
+        private void pnlOpcionFavoritos_MouseEnter(
+            object sender,
+            EventArgs e)
+        {
+            pnlOpcionFavoritos.BackColor =
+                PaletaColores.TurquesaClaro;
+        }
+
+        private void pnlOpcionFavoritos_MouseLeave(
+            object sender,
+            EventArgs e)
+        {
+            pnlOpcionFavoritos.BackColor =
+                PaletaColores.TurquesaOscuro;
+        }
+
         private void AplicarEstilos()
         {
             BackColor =
@@ -263,6 +279,9 @@ namespace AgendaElectronica2.Presentacion
 
             picContactos.Image =
                 Iconos.Contacto;
+
+            picFavoritos.Image =
+                Iconos.Favorito;
         }
 
         private void ActualizarIconoMaximizar()

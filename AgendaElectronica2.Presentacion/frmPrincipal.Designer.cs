@@ -49,6 +49,9 @@
             this.pnlOpcionContactos = new System.Windows.Forms.Panel();
             this.picContactos = new System.Windows.Forms.PictureBox();
             this.lblContactos = new System.Windows.Forms.Label();
+            this.pnlOpcionFavoritos = new System.Windows.Forms.Panel();
+            this.picFavoritos = new System.Windows.Forms.PictureBox();
+            this.lblFavoritos = new System.Windows.Forms.Label();
             this.pnlBarraSuperior.SuspendLayout();
             this.pnlBotonesVentana.SuspendLayout();
             this.pnlCerrar.SuspendLayout();
@@ -64,6 +67,8 @@
             ((System.ComponentModel.ISupportInitialize)(this.picInicio)).BeginInit();
             this.pnlOpcionContactos.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picContactos)).BeginInit();
+            this.pnlOpcionFavoritos.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picFavoritos)).BeginInit();
             this.SuspendLayout();
             // 
             // pnlBarraSuperior
@@ -189,6 +194,7 @@
             // 
             // pnlMenuLateral
             // 
+            this.pnlMenuLateral.Controls.Add(this.pnlOpcionFavoritos);
             this.pnlMenuLateral.Controls.Add(this.pnlOpcionContactos);
             this.pnlMenuLateral.Controls.Add(this.pnlOpcionInicio);
             this.pnlMenuLateral.Controls.Add(this.pnlEncabezadoMenu);
@@ -324,6 +330,44 @@
             this.lblContactos.MouseEnter += new System.EventHandler(this.pnlOpcionContactos_MouseEnter);
             this.lblContactos.MouseLeave += new System.EventHandler(this.pnlOpcionContactos_MouseLeave);
             // 
+            // pnlOpcionFavoritos
+            // 
+            this.pnlOpcionFavoritos.BackColor = System.Drawing.Color.Transparent;
+            this.pnlOpcionFavoritos.Controls.Add(this.lblFavoritos);
+            this.pnlOpcionFavoritos.Controls.Add(this.picFavoritos);
+            this.pnlOpcionFavoritos.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.pnlOpcionFavoritos.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlOpcionFavoritos.Location = new System.Drawing.Point(0, 200);
+            this.pnlOpcionFavoritos.Name = "pnlOpcionFavoritos";
+            this.pnlOpcionFavoritos.Size = new System.Drawing.Size(220, 55);
+            this.pnlOpcionFavoritos.TabIndex = 3;
+            this.pnlOpcionFavoritos.MouseEnter += new System.EventHandler(this.pnlOpcionFavoritos_MouseEnter);
+            this.pnlOpcionFavoritos.MouseLeave += new System.EventHandler(this.pnlOpcionFavoritos_MouseLeave);
+            // 
+            // picFavoritos
+            // 
+            this.picFavoritos.Location = new System.Drawing.Point(22, 15);
+            this.picFavoritos.Name = "picFavoritos";
+            this.picFavoritos.Size = new System.Drawing.Size(24, 24);
+            this.picFavoritos.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.picFavoritos.TabIndex = 0;
+            this.picFavoritos.TabStop = false;
+            this.picFavoritos.MouseEnter += new System.EventHandler(this.pnlOpcionFavoritos_MouseEnter);
+            this.picFavoritos.MouseLeave += new System.EventHandler(this.pnlOpcionFavoritos_MouseLeave);
+            // 
+            // lblFavoritos
+            // 
+            this.lblFavoritos.AutoSize = true;
+            this.lblFavoritos.Font = new System.Drawing.Font("Segoe UI", 10.5F);
+            this.lblFavoritos.ForeColor = System.Drawing.Color.White;
+            this.lblFavoritos.Location = new System.Drawing.Point(60, 17);
+            this.lblFavoritos.Name = "lblFavoritos";
+            this.lblFavoritos.Size = new System.Drawing.Size(193, 57);
+            this.lblFavoritos.TabIndex = 1;
+            this.lblFavoritos.Text = "Favoritos";
+            this.lblFavoritos.MouseEnter += new System.EventHandler(this.pnlOpcionFavoritos_MouseEnter);
+            this.lblFavoritos.MouseLeave += new System.EventHandler(this.pnlOpcionFavoritos_MouseLeave);
+            // 
             // frmPrincipal
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(22F, 52F);
@@ -362,6 +406,9 @@
             this.pnlOpcionContactos.ResumeLayout(false);
             this.pnlOpcionContactos.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picContactos)).EndInit();
+            this.pnlOpcionFavoritos.ResumeLayout(false);
+            this.pnlOpcionFavoritos.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picFavoritos)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -389,6 +436,9 @@
         private System.Windows.Forms.Panel pnlOpcionContactos;
         private System.Windows.Forms.Label lblContactos;
         private System.Windows.Forms.PictureBox picContactos;
+        private System.Windows.Forms.Panel pnlOpcionFavoritos;
+        private System.Windows.Forms.Label lblFavoritos;
+        private System.Windows.Forms.PictureBox picFavoritos;
     }
 }
 
