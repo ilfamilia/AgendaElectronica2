@@ -197,100 +197,50 @@ namespace AgendaElectronica2.Presentacion
             }
         }
 
-        private void pnlOpcionInicio_MouseEnter(
+        private void opcionMenu_MouseEnter(
             object sender,
             EventArgs e)
         {
-            pnlOpcionInicio.BackColor =
-                PaletaColores.TurquesaClaro;
+            Control control =
+                sender as Control;
+
+            if (control == null)
+            {
+                return;
+            }
+
+            Panel panelOpcion =
+                control as Panel ??
+                control.Parent as Panel;
+
+            if (panelOpcion != null)
+            {
+                panelOpcion.BackColor =
+                    PaletaColores.TurquesaClaro;
+            }
         }
 
-        private void pnlOpcionInicio_MouseLeave(
+        private void opcionMenu_MouseLeave(
             object sender,
             EventArgs e)
         {
-            pnlOpcionInicio.BackColor =
-                PaletaColores.TurquesaOscuro;
-        }
+            Control control =
+                sender as Control;
 
-        private void pnlOpcionContactos_MouseEnter(
-            object sender,
-            EventArgs e)
-        {
-            pnlOpcionContactos.BackColor =
-                PaletaColores.TurquesaClaro;
-        }
+            if (control == null)
+            {
+                return;
+            }
 
-        private void pnlOpcionContactos_MouseLeave(
-            object sender,
-            EventArgs e)
-        {
-            pnlOpcionContactos.BackColor =
-                PaletaColores.TurquesaOscuro;
-        }
+            Panel panelOpcion =
+                control as Panel ??
+                control.Parent as Panel;
 
-        private void pnlOpcionFavoritos_MouseEnter(
-            object sender,
-            EventArgs e)
-        {
-            pnlOpcionFavoritos.BackColor =
-                PaletaColores.TurquesaClaro;
-        }
-
-        private void pnlOpcionFavoritos_MouseLeave(
-            object sender,
-            EventArgs e)
-        {
-            pnlOpcionFavoritos.BackColor =
-                PaletaColores.TurquesaOscuro;
-        }
-
-        private void pnlOpcionCategorias_MouseEnter(
-            object sender,
-            EventArgs e)
-        {
-            pnlOpcionCategorias.BackColor =
-                PaletaColores.TurquesaClaro;
-        }
-
-        private void pnlOpcionCategorias_MouseLeave(
-            object sender,
-            EventArgs e)
-        {
-            pnlOpcionCategorias.BackColor =
-                PaletaColores.TurquesaOscuro;
-        }
-
-        private void pnlOpcionAgregarContacto_MouseEnter(
-            object sender,
-            EventArgs e)
-        {
-            pnlOpcionAgregarContacto.BackColor =
-                PaletaColores.TurquesaClaro;
-        }
-
-        private void pnlOpcionAgregarContacto_MouseLeave(
-            object sender,
-            EventArgs e)
-        {
-            pnlOpcionAgregarContacto.BackColor =
-                PaletaColores.TurquesaOscuro;
-        }
-
-        private void pnlOpcionConfiguracion_MouseEnter(
-            object sender,
-            EventArgs e)
-        {
-            pnlOpcionConfiguracion.BackColor =
-                PaletaColores.TurquesaClaro;
-        }
-
-        private void pnlOpcionConfiguracion_MouseLeave(
-            object sender,
-            EventArgs e)
-        {
-            pnlOpcionConfiguracion.BackColor =
-                PaletaColores.TurquesaOscuro;
+            if (panelOpcion != null)
+            {
+                panelOpcion.BackColor =
+                    PaletaColores.TurquesaOscuro;
+            }
         }
 
         private void AplicarEstilos()

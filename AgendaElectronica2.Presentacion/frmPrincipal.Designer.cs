@@ -283,8 +283,8 @@
             this.pnlOpcionInicio.Name = "pnlOpcionInicio";
             this.pnlOpcionInicio.Size = new System.Drawing.Size(220, 55);
             this.pnlOpcionInicio.TabIndex = 1;
-            this.pnlOpcionInicio.MouseEnter += new System.EventHandler(this.pnlOpcionInicio_MouseEnter);
-            this.pnlOpcionInicio.MouseLeave += new System.EventHandler(this.pnlOpcionInicio_MouseLeave);
+            this.pnlOpcionInicio.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
+            this.pnlOpcionInicio.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
             // picInicio
             // 
@@ -294,8 +294,8 @@
             this.picInicio.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picInicio.TabIndex = 0;
             this.picInicio.TabStop = false;
-            this.picInicio.MouseEnter += new System.EventHandler(this.pnlOpcionInicio_MouseEnter);
-            this.picInicio.MouseLeave += new System.EventHandler(this.pnlOpcionInicio_MouseLeave);
+            this.picInicio.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
+            this.picInicio.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
             // lblInicio
             // 
@@ -307,8 +307,8 @@
             this.lblInicio.Size = new System.Drawing.Size(124, 57);
             this.lblInicio.TabIndex = 1;
             this.lblInicio.Text = "Inicio";
-            this.lblInicio.MouseEnter += new System.EventHandler(this.pnlOpcionInicio_MouseEnter);
-            this.lblInicio.MouseLeave += new System.EventHandler(this.pnlOpcionInicio_MouseLeave);
+            this.lblInicio.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
+            this.lblInicio.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
             // pnlOpcionContactos
             // 
@@ -321,8 +321,8 @@
             this.pnlOpcionContactos.Name = "pnlOpcionContactos";
             this.pnlOpcionContactos.Size = new System.Drawing.Size(220, 55);
             this.pnlOpcionContactos.TabIndex = 2;
-            this.pnlOpcionContactos.MouseEnter += new System.EventHandler(this.pnlOpcionContactos_MouseEnter);
-            this.pnlOpcionContactos.MouseLeave += new System.EventHandler(this.pnlOpcionContactos_MouseLeave);
+            this.pnlOpcionContactos.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
+            this.pnlOpcionContactos.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
             // picContactos
             // 
@@ -332,8 +332,8 @@
             this.picContactos.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picContactos.TabIndex = 0;
             this.picContactos.TabStop = false;
-            this.picContactos.MouseEnter += new System.EventHandler(this.pnlOpcionContactos_MouseEnter);
-            this.picContactos.MouseLeave += new System.EventHandler(this.pnlOpcionContactos_MouseLeave);
+            this.picContactos.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
+            this.picContactos.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
             // lblContactos
             // 
@@ -345,8 +345,8 @@
             this.lblContactos.Size = new System.Drawing.Size(211, 57);
             this.lblContactos.TabIndex = 1;
             this.lblContactos.Text = "Contactos";
-            this.lblContactos.MouseEnter += new System.EventHandler(this.pnlOpcionContactos_MouseEnter);
-            this.lblContactos.MouseLeave += new System.EventHandler(this.pnlOpcionContactos_MouseLeave);
+            this.lblContactos.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
+            this.lblContactos.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
             // pnlOpcionFavoritos
             // 
@@ -359,8 +359,8 @@
             this.pnlOpcionFavoritos.Name = "pnlOpcionFavoritos";
             this.pnlOpcionFavoritos.Size = new System.Drawing.Size(220, 55);
             this.pnlOpcionFavoritos.TabIndex = 3;
-            this.pnlOpcionFavoritos.MouseEnter += new System.EventHandler(this.pnlOpcionFavoritos_MouseEnter);
-            this.pnlOpcionFavoritos.MouseLeave += new System.EventHandler(this.pnlOpcionFavoritos_MouseLeave);
+            this.pnlOpcionFavoritos.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
+            this.pnlOpcionFavoritos.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
             // picFavoritos
             // 
@@ -370,8 +370,8 @@
             this.picFavoritos.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picFavoritos.TabIndex = 0;
             this.picFavoritos.TabStop = false;
-            this.picFavoritos.MouseEnter += new System.EventHandler(this.pnlOpcionFavoritos_MouseEnter);
-            this.picFavoritos.MouseLeave += new System.EventHandler(this.pnlOpcionFavoritos_MouseLeave);
+            this.picFavoritos.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
+            this.picFavoritos.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
             // lblFavoritos
             // 
@@ -383,8 +383,8 @@
             this.lblFavoritos.Size = new System.Drawing.Size(193, 57);
             this.lblFavoritos.TabIndex = 1;
             this.lblFavoritos.Text = "Favoritos";
-            this.lblFavoritos.MouseEnter += new System.EventHandler(this.pnlOpcionFavoritos_MouseEnter);
-            this.lblFavoritos.MouseLeave += new System.EventHandler(this.pnlOpcionFavoritos_MouseLeave);
+            this.lblFavoritos.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
+            this.lblFavoritos.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
             // pnlOpcionCategorias
             // 
@@ -397,8 +397,8 @@
             this.pnlOpcionCategorias.Name = "pnlOpcionCategorias";
             this.pnlOpcionCategorias.Size = new System.Drawing.Size(220, 55);
             this.pnlOpcionCategorias.TabIndex = 4;
-            this.pnlOpcionCategorias.MouseEnter += new System.EventHandler(this.pnlOpcionCategorias_MouseEnter);
-            this.pnlOpcionCategorias.MouseLeave += new System.EventHandler(this.pnlOpcionCategorias_MouseLeave);
+            this.pnlOpcionCategorias.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
+            this.pnlOpcionCategorias.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
             // picCategorias
             // 
@@ -408,8 +408,8 @@
             this.picCategorias.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picCategorias.TabIndex = 0;
             this.picCategorias.TabStop = false;
-            this.picCategorias.MouseEnter += new System.EventHandler(this.pnlOpcionCategorias_MouseEnter);
-            this.picCategorias.MouseLeave += new System.EventHandler(this.pnlOpcionCategorias_MouseLeave);
+            this.picCategorias.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
+            this.picCategorias.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
             // lblCategorias
             // 
@@ -421,8 +421,8 @@
             this.lblCategorias.Size = new System.Drawing.Size(222, 57);
             this.lblCategorias.TabIndex = 1;
             this.lblCategorias.Text = "Categorías";
-            this.lblCategorias.MouseEnter += new System.EventHandler(this.pnlOpcionCategorias_MouseEnter);
-            this.lblCategorias.MouseLeave += new System.EventHandler(this.pnlOpcionCategorias_MouseLeave);
+            this.lblCategorias.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
+            this.lblCategorias.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
             // pnlOpcionAgregarContacto
             // 
@@ -435,8 +435,8 @@
             this.pnlOpcionAgregarContacto.Name = "pnlOpcionAgregarContacto";
             this.pnlOpcionAgregarContacto.Size = new System.Drawing.Size(220, 55);
             this.pnlOpcionAgregarContacto.TabIndex = 5;
-            this.pnlOpcionAgregarContacto.MouseEnter += new System.EventHandler(this.pnlOpcionAgregarContacto_MouseEnter);
-            this.pnlOpcionAgregarContacto.MouseLeave += new System.EventHandler(this.pnlOpcionAgregarContacto_MouseLeave);
+            this.pnlOpcionAgregarContacto.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
+            this.pnlOpcionAgregarContacto.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
             // picAgregarContacto
             // 
@@ -446,8 +446,8 @@
             this.picAgregarContacto.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picAgregarContacto.TabIndex = 0;
             this.picAgregarContacto.TabStop = false;
-            this.picAgregarContacto.MouseEnter += new System.EventHandler(this.pnlOpcionAgregarContacto_MouseEnter);
-            this.picAgregarContacto.MouseLeave += new System.EventHandler(this.pnlOpcionAgregarContacto_MouseLeave);
+            this.picAgregarContacto.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
+            this.picAgregarContacto.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
             // lblAgregarContacto
             // 
@@ -459,8 +459,8 @@
             this.lblAgregarContacto.Size = new System.Drawing.Size(348, 57);
             this.lblAgregarContacto.TabIndex = 1;
             this.lblAgregarContacto.Text = "Agregar contacto";
-            this.lblAgregarContacto.MouseEnter += new System.EventHandler(this.pnlOpcionAgregarContacto_MouseEnter);
-            this.lblAgregarContacto.MouseLeave += new System.EventHandler(this.pnlOpcionAgregarContacto_MouseLeave);
+            this.lblAgregarContacto.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
+            this.lblAgregarContacto.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
             // pnlOpcionConfiguracion
             // 
@@ -473,8 +473,8 @@
             this.pnlOpcionConfiguracion.Name = "pnlOpcionConfiguracion";
             this.pnlOpcionConfiguracion.Size = new System.Drawing.Size(220, 55);
             this.pnlOpcionConfiguracion.TabIndex = 6;
-            this.pnlOpcionConfiguracion.MouseEnter += new System.EventHandler(this.pnlOpcionConfiguracion_MouseEnter);
-            this.pnlOpcionConfiguracion.MouseLeave += new System.EventHandler(this.pnlOpcionConfiguracion_MouseLeave);
+            this.pnlOpcionConfiguracion.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
+            this.pnlOpcionConfiguracion.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
             // picConfiguracion
             // 
@@ -484,8 +484,8 @@
             this.picConfiguracion.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picConfiguracion.TabIndex = 0;
             this.picConfiguracion.TabStop = false;
-            this.picConfiguracion.MouseEnter += new System.EventHandler(this.pnlOpcionConfiguracion_MouseEnter);
-            this.picConfiguracion.MouseLeave += new System.EventHandler(this.pnlOpcionConfiguracion_MouseLeave);
+            this.picConfiguracion.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
+            this.picConfiguracion.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
             // lblConfiguracion
             // 
@@ -497,8 +497,8 @@
             this.lblConfiguracion.Size = new System.Drawing.Size(286, 57);
             this.lblConfiguracion.TabIndex = 1;
             this.lblConfiguracion.Text = "Configuración";
-            this.lblConfiguracion.MouseEnter += new System.EventHandler(this.pnlOpcionConfiguracion_MouseEnter);
-            this.lblConfiguracion.MouseLeave += new System.EventHandler(this.pnlOpcionConfiguracion_MouseLeave);
+            this.lblConfiguracion.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
+            this.lblConfiguracion.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
             // frmPrincipal
             // 
