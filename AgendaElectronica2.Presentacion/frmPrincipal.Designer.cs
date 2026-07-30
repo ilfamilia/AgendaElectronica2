@@ -55,6 +55,12 @@
             this.pnlOpcionCategorias = new System.Windows.Forms.Panel();
             this.picCategorias = new System.Windows.Forms.PictureBox();
             this.lblCategorias = new System.Windows.Forms.Label();
+            this.pnlOpcionAgregarContacto = new System.Windows.Forms.Panel();
+            this.picAgregarContacto = new System.Windows.Forms.PictureBox();
+            this.lblAgregarContacto = new System.Windows.Forms.Label();
+            this.pnlOpcionConfiguracion = new System.Windows.Forms.Panel();
+            this.picConfiguracion = new System.Windows.Forms.PictureBox();
+            this.lblConfiguracion = new System.Windows.Forms.Label();
             this.pnlBarraSuperior.SuspendLayout();
             this.pnlBotonesVentana.SuspendLayout();
             this.pnlCerrar.SuspendLayout();
@@ -74,6 +80,10 @@
             ((System.ComponentModel.ISupportInitialize)(this.picFavoritos)).BeginInit();
             this.pnlOpcionCategorias.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picCategorias)).BeginInit();
+            this.pnlOpcionAgregarContacto.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picAgregarContacto)).BeginInit();
+            this.pnlOpcionConfiguracion.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picConfiguracion)).BeginInit();
             this.SuspendLayout();
             // 
             // pnlBarraSuperior
@@ -199,6 +209,8 @@
             // 
             // pnlMenuLateral
             // 
+            this.pnlMenuLateral.Controls.Add(this.pnlOpcionConfiguracion);
+            this.pnlMenuLateral.Controls.Add(this.pnlOpcionAgregarContacto);
             this.pnlMenuLateral.Controls.Add(this.pnlOpcionCategorias);
             this.pnlMenuLateral.Controls.Add(this.pnlOpcionFavoritos);
             this.pnlMenuLateral.Controls.Add(this.pnlOpcionContactos);
@@ -412,6 +424,82 @@
             this.lblCategorias.MouseEnter += new System.EventHandler(this.pnlOpcionCategorias_MouseEnter);
             this.lblCategorias.MouseLeave += new System.EventHandler(this.pnlOpcionCategorias_MouseLeave);
             // 
+            // pnlOpcionAgregarContacto
+            // 
+            this.pnlOpcionAgregarContacto.BackColor = System.Drawing.Color.Transparent;
+            this.pnlOpcionAgregarContacto.Controls.Add(this.lblAgregarContacto);
+            this.pnlOpcionAgregarContacto.Controls.Add(this.picAgregarContacto);
+            this.pnlOpcionAgregarContacto.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.pnlOpcionAgregarContacto.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlOpcionAgregarContacto.Location = new System.Drawing.Point(0, 310);
+            this.pnlOpcionAgregarContacto.Name = "pnlOpcionAgregarContacto";
+            this.pnlOpcionAgregarContacto.Size = new System.Drawing.Size(220, 55);
+            this.pnlOpcionAgregarContacto.TabIndex = 5;
+            this.pnlOpcionAgregarContacto.MouseEnter += new System.EventHandler(this.pnlOpcionAgregarContacto_MouseEnter);
+            this.pnlOpcionAgregarContacto.MouseLeave += new System.EventHandler(this.pnlOpcionAgregarContacto_MouseLeave);
+            // 
+            // picAgregarContacto
+            // 
+            this.picAgregarContacto.Location = new System.Drawing.Point(22, 15);
+            this.picAgregarContacto.Name = "picAgregarContacto";
+            this.picAgregarContacto.Size = new System.Drawing.Size(24, 24);
+            this.picAgregarContacto.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.picAgregarContacto.TabIndex = 0;
+            this.picAgregarContacto.TabStop = false;
+            this.picAgregarContacto.MouseEnter += new System.EventHandler(this.pnlOpcionAgregarContacto_MouseEnter);
+            this.picAgregarContacto.MouseLeave += new System.EventHandler(this.pnlOpcionAgregarContacto_MouseLeave);
+            // 
+            // lblAgregarContacto
+            // 
+            this.lblAgregarContacto.AutoSize = true;
+            this.lblAgregarContacto.Font = new System.Drawing.Font("Segoe UI", 10.5F);
+            this.lblAgregarContacto.ForeColor = System.Drawing.Color.White;
+            this.lblAgregarContacto.Location = new System.Drawing.Point(60, 17);
+            this.lblAgregarContacto.Name = "lblAgregarContacto";
+            this.lblAgregarContacto.Size = new System.Drawing.Size(348, 57);
+            this.lblAgregarContacto.TabIndex = 1;
+            this.lblAgregarContacto.Text = "Agregar contacto";
+            this.lblAgregarContacto.MouseEnter += new System.EventHandler(this.pnlOpcionAgregarContacto_MouseEnter);
+            this.lblAgregarContacto.MouseLeave += new System.EventHandler(this.pnlOpcionAgregarContacto_MouseLeave);
+            // 
+            // pnlOpcionConfiguracion
+            // 
+            this.pnlOpcionConfiguracion.BackColor = System.Drawing.Color.Transparent;
+            this.pnlOpcionConfiguracion.Controls.Add(this.lblConfiguracion);
+            this.pnlOpcionConfiguracion.Controls.Add(this.picConfiguracion);
+            this.pnlOpcionConfiguracion.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.pnlOpcionConfiguracion.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlOpcionConfiguracion.Location = new System.Drawing.Point(0, 365);
+            this.pnlOpcionConfiguracion.Name = "pnlOpcionConfiguracion";
+            this.pnlOpcionConfiguracion.Size = new System.Drawing.Size(220, 55);
+            this.pnlOpcionConfiguracion.TabIndex = 6;
+            this.pnlOpcionConfiguracion.MouseEnter += new System.EventHandler(this.pnlOpcionConfiguracion_MouseEnter);
+            this.pnlOpcionConfiguracion.MouseLeave += new System.EventHandler(this.pnlOpcionConfiguracion_MouseLeave);
+            // 
+            // picConfiguracion
+            // 
+            this.picConfiguracion.Location = new System.Drawing.Point(22, 15);
+            this.picConfiguracion.Name = "picConfiguracion";
+            this.picConfiguracion.Size = new System.Drawing.Size(24, 24);
+            this.picConfiguracion.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.picConfiguracion.TabIndex = 0;
+            this.picConfiguracion.TabStop = false;
+            this.picConfiguracion.MouseEnter += new System.EventHandler(this.pnlOpcionConfiguracion_MouseEnter);
+            this.picConfiguracion.MouseLeave += new System.EventHandler(this.pnlOpcionConfiguracion_MouseLeave);
+            // 
+            // lblConfiguracion
+            // 
+            this.lblConfiguracion.AutoSize = true;
+            this.lblConfiguracion.Font = new System.Drawing.Font("Segoe UI", 10.5F);
+            this.lblConfiguracion.ForeColor = System.Drawing.Color.White;
+            this.lblConfiguracion.Location = new System.Drawing.Point(60, 17);
+            this.lblConfiguracion.Name = "lblConfiguracion";
+            this.lblConfiguracion.Size = new System.Drawing.Size(286, 57);
+            this.lblConfiguracion.TabIndex = 1;
+            this.lblConfiguracion.Text = "Configuración";
+            this.lblConfiguracion.MouseEnter += new System.EventHandler(this.pnlOpcionConfiguracion_MouseEnter);
+            this.lblConfiguracion.MouseLeave += new System.EventHandler(this.pnlOpcionConfiguracion_MouseLeave);
+            // 
             // frmPrincipal
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(22F, 52F);
@@ -456,6 +544,12 @@
             this.pnlOpcionCategorias.ResumeLayout(false);
             this.pnlOpcionCategorias.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picCategorias)).EndInit();
+            this.pnlOpcionAgregarContacto.ResumeLayout(false);
+            this.pnlOpcionAgregarContacto.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picAgregarContacto)).EndInit();
+            this.pnlOpcionConfiguracion.ResumeLayout(false);
+            this.pnlOpcionConfiguracion.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picConfiguracion)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -489,6 +583,12 @@
         private System.Windows.Forms.Panel pnlOpcionCategorias;
         private System.Windows.Forms.PictureBox picCategorias;
         private System.Windows.Forms.Label lblCategorias;
+        private System.Windows.Forms.Panel pnlOpcionAgregarContacto;
+        private System.Windows.Forms.Label lblAgregarContacto;
+        private System.Windows.Forms.PictureBox picAgregarContacto;
+        private System.Windows.Forms.Panel pnlOpcionConfiguracion;
+        private System.Windows.Forms.Label lblConfiguracion;
+        private System.Windows.Forms.PictureBox picConfiguracion;
     }
 }
 

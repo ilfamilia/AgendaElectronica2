@@ -18,7 +18,7 @@ namespace AgendaElectronica2.Presentacion.Estilos
             get
             {
                 return Properties.Resources
-                    .iconoAgregarContacto;
+                    .iconoAgregarContactoBlanco;
             }
         }
 
@@ -54,7 +54,7 @@ namespace AgendaElectronica2.Presentacion.Estilos
             get
             {
                 return Properties.Resources
-                    .iconoConfiguracion;
+                    .iconoConfiguracionBlanco;
             }
         }
 

@@ -83,6 +83,16 @@ namespace AgendaElectronica2.Presentacion.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap iconoAgregarContactoBlanco {
+            get {
+                object obj = ResourceManager.GetObject("iconoAgregarContactoBlanco", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap iconoBuscar {
             get {
                 object obj = ResourceManager.GetObject("iconoBuscar", resourceCulture);
@@ -176,6 +186,16 @@ namespace AgendaElectronica2.Presentacion.Properties {
         internal static System.Drawing.Bitmap iconoConfiguracion {
             get {
                 object obj = ResourceManager.GetObject("iconoConfiguracion", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap iconoConfiguracionBlanco {
+            get {
+                object obj = ResourceManager.GetObject("iconoConfiguracionBlanco", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

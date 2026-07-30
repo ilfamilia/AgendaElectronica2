@@ -261,6 +261,38 @@ namespace AgendaElectronica2.Presentacion
                 PaletaColores.TurquesaOscuro;
         }
 
+        private void pnlOpcionAgregarContacto_MouseEnter(
+            object sender,
+            EventArgs e)
+        {
+            pnlOpcionAgregarContacto.BackColor =
+                PaletaColores.TurquesaClaro;
+        }
+
+        private void pnlOpcionAgregarContacto_MouseLeave(
+            object sender,
+            EventArgs e)
+        {
+            pnlOpcionAgregarContacto.BackColor =
+                PaletaColores.TurquesaOscuro;
+        }
+
+        private void pnlOpcionConfiguracion_MouseEnter(
+            object sender,
+            EventArgs e)
+        {
+            pnlOpcionConfiguracion.BackColor =
+                PaletaColores.TurquesaClaro;
+        }
+
+        private void pnlOpcionConfiguracion_MouseLeave(
+            object sender,
+            EventArgs e)
+        {
+            pnlOpcionConfiguracion.BackColor =
+                PaletaColores.TurquesaOscuro;
+        }
+
         private void AplicarEstilos()
         {
             BackColor =
@@ -301,6 +333,12 @@ namespace AgendaElectronica2.Presentacion
 
             picCategorias.Image =
                 Iconos.Categoria;
+
+            picAgregarContacto.Image =
+                Iconos.AgregarContacto;
+
+            picConfiguracion.Image =
+                Iconos.Configuracion;
         }
 
         private void ActualizarIconoMaximizar()
