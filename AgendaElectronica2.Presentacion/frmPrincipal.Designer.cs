@@ -29,20 +29,34 @@
         private void InitializeComponent()
         {
             this.pnlBarraSuperior = new System.Windows.Forms.Panel();
+            this.lblTituloAplicacion = new System.Windows.Forms.Label();
             this.pnlMenuLateral = new System.Windows.Forms.Panel();
             this.pnlContenido = new System.Windows.Forms.Panel();
-            this.lblTituloAplicacion = new System.Windows.Forms.Label();
+            this.pnlBotonesVentana = new System.Windows.Forms.Panel();
             this.pnlBarraSuperior.SuspendLayout();
             this.SuspendLayout();
             // 
             // pnlBarraSuperior
             // 
+            this.pnlBarraSuperior.Controls.Add(this.pnlBotonesVentana);
             this.pnlBarraSuperior.Controls.Add(this.lblTituloAplicacion);
             this.pnlBarraSuperior.Dock = System.Windows.Forms.DockStyle.Top;
             this.pnlBarraSuperior.Location = new System.Drawing.Point(0, 0);
             this.pnlBarraSuperior.Name = "pnlBarraSuperior";
             this.pnlBarraSuperior.Size = new System.Drawing.Size(1200, 70);
             this.pnlBarraSuperior.TabIndex = 0;
+            // 
+            // lblTituloAplicacion
+            // 
+            this.lblTituloAplicacion.AutoSize = true;
+            this.lblTituloAplicacion.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTituloAplicacion.ForeColor = System.Drawing.Color.White;
+            this.lblTituloAplicacion.Location = new System.Drawing.Point(18, 11);
+            this.lblTituloAplicacion.Name = "lblTituloAplicacion";
+            this.lblTituloAplicacion.Size = new System.Drawing.Size(464, 65);
+            this.lblTituloAplicacion.TabIndex = 0;
+            this.lblTituloAplicacion.Text = "Agenda Electrónica";
+            this.lblTituloAplicacion.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // pnlMenuLateral
             // 
@@ -60,17 +74,13 @@
             this.pnlContenido.Size = new System.Drawing.Size(980, 650);
             this.pnlContenido.TabIndex = 2;
             // 
-            // lblTituloAplicacion
+            // pnlBotonesVentana
             // 
-            this.lblTituloAplicacion.AutoSize = true;
-            this.lblTituloAplicacion.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTituloAplicacion.ForeColor = System.Drawing.Color.White;
-            this.lblTituloAplicacion.Location = new System.Drawing.Point(18, 11);
-            this.lblTituloAplicacion.Name = "lblTituloAplicacion";
-            this.lblTituloAplicacion.Size = new System.Drawing.Size(464, 65);
-            this.lblTituloAplicacion.TabIndex = 0;
-            this.lblTituloAplicacion.Text = "Agenda Electrónica";
-            this.lblTituloAplicacion.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlBotonesVentana.Dock = System.Windows.Forms.DockStyle.Right;
+            this.pnlBotonesVentana.Location = new System.Drawing.Point(1065, 0);
+            this.pnlBotonesVentana.Name = "pnlBotonesVentana";
+            this.pnlBotonesVentana.Size = new System.Drawing.Size(135, 70);
+            this.pnlBotonesVentana.TabIndex = 1;
             // 
             // frmPrincipal
             // 
@@ -102,6 +112,7 @@
         private System.Windows.Forms.Panel pnlMenuLateral;
         private System.Windows.Forms.Panel pnlContenido;
         private System.Windows.Forms.Label lblTituloAplicacion;
+        private System.Windows.Forms.Panel pnlBotonesVentana;
     }
 }
 
