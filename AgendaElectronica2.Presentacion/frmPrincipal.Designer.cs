@@ -64,6 +64,8 @@
             this.pnlEncabezadoContenido = new System.Windows.Forms.Panel();
             this.lblTituloSeccion = new System.Windows.Forms.Label();
             this.lblDescripcionSeccion = new System.Windows.Forms.Label();
+            this.pnlVistaInicio = new System.Windows.Forms.Panel();
+            this.flpResumen = new System.Windows.Forms.FlowLayoutPanel();
             this.pnlBarraSuperior.SuspendLayout();
             this.pnlBotonesVentana.SuspendLayout();
             this.pnlCerrar.SuspendLayout();
@@ -89,6 +91,7 @@
             this.pnlOpcionConfiguracion.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picConfiguracion)).BeginInit();
             this.pnlEncabezadoContenido.SuspendLayout();
+            this.pnlVistaInicio.SuspendLayout();
             this.SuspendLayout();
             // 
             // pnlBarraSuperior
@@ -271,6 +274,7 @@
             // 
             // pnlContenido
             // 
+            this.pnlContenido.Controls.Add(this.pnlVistaInicio);
             this.pnlContenido.Controls.Add(this.pnlEncabezadoContenido);
             this.pnlContenido.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnlContenido.Location = new System.Drawing.Point(220, 70);
@@ -539,6 +543,26 @@
             this.lblDescripcionSeccion.TabIndex = 1;
             this.lblDescripcionSeccion.Text = "Resumen general de tu agenda electrónica";
             // 
+            // pnlVistaInicio
+            // 
+            this.pnlVistaInicio.BackColor = System.Drawing.Color.White;
+            this.pnlVistaInicio.Controls.Add(this.flpResumen);
+            this.pnlVistaInicio.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlVistaInicio.Location = new System.Drawing.Point(0, 85);
+            this.pnlVistaInicio.Name = "pnlVistaInicio";
+            this.pnlVistaInicio.Padding = new System.Windows.Forms.Padding(25);
+            this.pnlVistaInicio.Size = new System.Drawing.Size(980, 565);
+            this.pnlVistaInicio.TabIndex = 1;
+            // 
+            // flpResumen
+            // 
+            this.flpResumen.Dock = System.Windows.Forms.DockStyle.Top;
+            this.flpResumen.Location = new System.Drawing.Point(25, 25);
+            this.flpResumen.Name = "flpResumen";
+            this.flpResumen.Size = new System.Drawing.Size(930, 135);
+            this.flpResumen.TabIndex = 0;
+            this.flpResumen.WrapContents = false;
+            // 
             // frmPrincipal
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(22F, 52F);
@@ -592,6 +616,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.picConfiguracion)).EndInit();
             this.pnlEncabezadoContenido.ResumeLayout(false);
             this.pnlEncabezadoContenido.PerformLayout();
+            this.pnlVistaInicio.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -634,6 +659,8 @@
         private System.Windows.Forms.Panel pnlEncabezadoContenido;
         private System.Windows.Forms.Label lblTituloSeccion;
         private System.Windows.Forms.Label lblDescripcionSeccion;
+        private System.Windows.Forms.Panel pnlVistaInicio;
+        private System.Windows.Forms.FlowLayoutPanel flpResumen;
     }
 }
 
