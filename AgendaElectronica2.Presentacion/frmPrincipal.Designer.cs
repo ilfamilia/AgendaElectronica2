@@ -61,7 +61,23 @@
             this.lblNombreMenu = new System.Windows.Forms.Label();
             this.picLogoMenu = new System.Windows.Forms.PictureBox();
             this.pnlContenido = new System.Windows.Forms.Panel();
+            this.pnlVistaContactos = new System.Windows.Forms.Panel();
+            this.dgvContactos = new System.Windows.Forms.DataGridView();
+            this.colIdContacto = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colNombreCompleto = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colTelefonoPrincipal = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colCorreoPrincipal = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colEmpresa = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colEsFavorito = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.pnlHerramientasContactos = new System.Windows.Forms.Panel();
+            this.btnNuevoContacto = new System.Windows.Forms.Button();
+            this.btnBuscarContacto = new System.Windows.Forms.Button();
+            this.txtBuscarContacto = new System.Windows.Forms.TextBox();
             this.pnlVistaInicio = new System.Windows.Forms.Panel();
+            this.pnlBusquedaRapida = new System.Windows.Forms.Panel();
+            this.btnBusquedaRapida = new System.Windows.Forms.Button();
+            this.txtBusquedaRapida = new System.Windows.Forms.TextBox();
+            this.lblBusquedaRapida = new System.Windows.Forms.Label();
             this.pnlActividadReciente = new System.Windows.Forms.Panel();
             this.dgvActividadReciente = new System.Windows.Forms.DataGridView();
             this.colNombreContacto = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -89,10 +105,6 @@
             this.pnlEncabezadoContenido = new System.Windows.Forms.Panel();
             this.lblDescripcionSeccion = new System.Windows.Forms.Label();
             this.lblTituloSeccion = new System.Windows.Forms.Label();
-            this.pnlBusquedaRapida = new System.Windows.Forms.Panel();
-            this.lblBusquedaRapida = new System.Windows.Forms.Label();
-            this.txtBusquedaRapida = new System.Windows.Forms.TextBox();
-            this.btnBusquedaRapida = new System.Windows.Forms.Button();
             this.pnlBarraSuperior.SuspendLayout();
             this.pnlBotonesVentana.SuspendLayout();
             this.pnlCerrar.SuspendLayout();
@@ -117,7 +129,11 @@
             this.pnlEncabezadoMenu.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picLogoMenu)).BeginInit();
             this.pnlContenido.SuspendLayout();
+            this.pnlVistaContactos.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvContactos)).BeginInit();
+            this.pnlHerramientasContactos.SuspendLayout();
             this.pnlVistaInicio.SuspendLayout();
+            this.pnlBusquedaRapida.SuspendLayout();
             this.pnlActividadReciente.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvActividadReciente)).BeginInit();
             this.flpResumen.SuspendLayout();
@@ -130,7 +146,6 @@
             this.pnlTarjetaNotas.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picTarjetaNotas)).BeginInit();
             this.pnlEncabezadoContenido.SuspendLayout();
-            this.pnlBusquedaRapida.SuspendLayout();
             this.SuspendLayout();
             // 
             // pnlBarraSuperior
@@ -432,6 +447,7 @@
             this.pnlOpcionContactos.Name = "pnlOpcionContactos";
             this.pnlOpcionContactos.Size = new System.Drawing.Size(220, 55);
             this.pnlOpcionContactos.TabIndex = 2;
+            this.pnlOpcionContactos.Click += new System.EventHandler(this.opcionContactos_Click);
             this.pnlOpcionContactos.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
             this.pnlOpcionContactos.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
@@ -445,6 +461,7 @@
             this.lblContactos.Size = new System.Drawing.Size(211, 57);
             this.lblContactos.TabIndex = 1;
             this.lblContactos.Text = "Contactos";
+            this.lblContactos.Click += new System.EventHandler(this.opcionContactos_Click);
             this.lblContactos.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
             this.lblContactos.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
@@ -456,6 +473,7 @@
             this.picContactos.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picContactos.TabIndex = 0;
             this.picContactos.TabStop = false;
+            this.picContactos.Click += new System.EventHandler(this.opcionContactos_Click);
             this.picContactos.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
             this.picContactos.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
@@ -470,6 +488,7 @@
             this.pnlOpcionInicio.Name = "pnlOpcionInicio";
             this.pnlOpcionInicio.Size = new System.Drawing.Size(220, 55);
             this.pnlOpcionInicio.TabIndex = 1;
+            this.pnlOpcionInicio.Click += new System.EventHandler(this.opcionInicio_Click);
             this.pnlOpcionInicio.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
             this.pnlOpcionInicio.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
@@ -483,6 +502,7 @@
             this.lblInicio.Size = new System.Drawing.Size(124, 57);
             this.lblInicio.TabIndex = 1;
             this.lblInicio.Text = "Inicio";
+            this.lblInicio.Click += new System.EventHandler(this.opcionInicio_Click);
             this.lblInicio.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
             this.lblInicio.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
@@ -494,6 +514,7 @@
             this.picInicio.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picInicio.TabIndex = 0;
             this.picInicio.TabStop = false;
+            this.picInicio.Click += new System.EventHandler(this.opcionInicio_Click);
             this.picInicio.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
             this.picInicio.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
@@ -541,6 +562,7 @@
             // 
             // pnlContenido
             // 
+            this.pnlContenido.Controls.Add(this.pnlVistaContactos);
             this.pnlContenido.Controls.Add(this.pnlVistaInicio);
             this.pnlContenido.Controls.Add(this.pnlEncabezadoContenido);
             this.pnlContenido.Dock = System.Windows.Forms.DockStyle.Fill;
@@ -548,6 +570,141 @@
             this.pnlContenido.Name = "pnlContenido";
             this.pnlContenido.Size = new System.Drawing.Size(980, 650);
             this.pnlContenido.TabIndex = 2;
+            // 
+            // pnlVistaContactos
+            // 
+            this.pnlVistaContactos.Controls.Add(this.dgvContactos);
+            this.pnlVistaContactos.Controls.Add(this.pnlHerramientasContactos);
+            this.pnlVistaContactos.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlVistaContactos.Location = new System.Drawing.Point(0, 85);
+            this.pnlVistaContactos.Name = "pnlVistaContactos";
+            this.pnlVistaContactos.Padding = new System.Windows.Forms.Padding(25);
+            this.pnlVistaContactos.Size = new System.Drawing.Size(980, 565);
+            this.pnlVistaContactos.TabIndex = 3;
+            this.pnlVistaContactos.Visible = false;
+            // 
+            // dgvContactos
+            // 
+            this.dgvContactos.AllowUserToAddRows = false;
+            this.dgvContactos.AllowUserToDeleteRows = false;
+            this.dgvContactos.AllowUserToResizeColumns = false;
+            this.dgvContactos.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dgvContactos.BackgroundColor = System.Drawing.Color.White;
+            this.dgvContactos.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.dgvContactos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvContactos.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.colIdContacto,
+            this.colNombreCompleto,
+            this.colTelefonoPrincipal,
+            this.colCorreoPrincipal,
+            this.colEmpresa,
+            this.colEsFavorito});
+            this.dgvContactos.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dgvContactos.Location = new System.Drawing.Point(25, 90);
+            this.dgvContactos.MultiSelect = false;
+            this.dgvContactos.Name = "dgvContactos";
+            this.dgvContactos.ReadOnly = true;
+            this.dgvContactos.RowHeadersVisible = false;
+            this.dgvContactos.RowHeadersWidth = 123;
+            this.dgvContactos.RowTemplate.Height = 46;
+            this.dgvContactos.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dgvContactos.Size = new System.Drawing.Size(930, 450);
+            this.dgvContactos.TabIndex = 1;
+            // 
+            // colIdContacto
+            // 
+            this.colIdContacto.DataPropertyName = "IdContacto";
+            this.colIdContacto.HeaderText = "Id";
+            this.colIdContacto.MinimumWidth = 15;
+            this.colIdContacto.Name = "colIdContacto";
+            this.colIdContacto.ReadOnly = true;
+            this.colIdContacto.Visible = false;
+            // 
+            // colNombreCompleto
+            // 
+            this.colNombreCompleto.DataPropertyName = "NombreCompleto";
+            this.colNombreCompleto.FillWeight = 30F;
+            this.colNombreCompleto.HeaderText = "Nombre";
+            this.colNombreCompleto.MinimumWidth = 15;
+            this.colNombreCompleto.Name = "colNombreCompleto";
+            this.colNombreCompleto.ReadOnly = true;
+            // 
+            // colTelefonoPrincipal
+            // 
+            this.colTelefonoPrincipal.DataPropertyName = "TelefonoPrincipal";
+            this.colTelefonoPrincipal.FillWeight = 20F;
+            this.colTelefonoPrincipal.HeaderText = "Teléfono";
+            this.colTelefonoPrincipal.MinimumWidth = 15;
+            this.colTelefonoPrincipal.Name = "colTelefonoPrincipal";
+            this.colTelefonoPrincipal.ReadOnly = true;
+            // 
+            // colCorreoPrincipal
+            // 
+            this.colCorreoPrincipal.DataPropertyName = "CorreoPrincipal";
+            this.colCorreoPrincipal.FillWeight = 25F;
+            this.colCorreoPrincipal.HeaderText = "Correo";
+            this.colCorreoPrincipal.MinimumWidth = 15;
+            this.colCorreoPrincipal.Name = "colCorreoPrincipal";
+            this.colCorreoPrincipal.ReadOnly = true;
+            // 
+            // colEmpresa
+            // 
+            this.colEmpresa.DataPropertyName = "Empresa";
+            this.colEmpresa.FillWeight = 15F;
+            this.colEmpresa.HeaderText = "Empresa";
+            this.colEmpresa.MinimumWidth = 15;
+            this.colEmpresa.Name = "colEmpresa";
+            this.colEmpresa.ReadOnly = true;
+            // 
+            // colEsFavorito
+            // 
+            this.colEsFavorito.DataPropertyName = "EsFavorito";
+            this.colEsFavorito.FillWeight = 10F;
+            this.colEsFavorito.HeaderText = "Favorito";
+            this.colEsFavorito.MinimumWidth = 15;
+            this.colEsFavorito.Name = "colEsFavorito";
+            this.colEsFavorito.ReadOnly = true;
+            // 
+            // pnlHerramientasContactos
+            // 
+            this.pnlHerramientasContactos.Controls.Add(this.btnNuevoContacto);
+            this.pnlHerramientasContactos.Controls.Add(this.btnBuscarContacto);
+            this.pnlHerramientasContactos.Controls.Add(this.txtBuscarContacto);
+            this.pnlHerramientasContactos.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlHerramientasContactos.Location = new System.Drawing.Point(25, 25);
+            this.pnlHerramientasContactos.Name = "pnlHerramientasContactos";
+            this.pnlHerramientasContactos.Size = new System.Drawing.Size(930, 65);
+            this.pnlHerramientasContactos.TabIndex = 0;
+            // 
+            // btnNuevoContacto
+            // 
+            this.btnNuevoContacto.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnNuevoContacto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnNuevoContacto.Location = new System.Drawing.Point(450, 13);
+            this.btnNuevoContacto.Name = "btnNuevoContacto";
+            this.btnNuevoContacto.Size = new System.Drawing.Size(145, 36);
+            this.btnNuevoContacto.TabIndex = 2;
+            this.btnNuevoContacto.Text = "Nuevo contacto";
+            this.btnNuevoContacto.UseVisualStyleBackColor = true;
+            // 
+            // btnBuscarContacto
+            // 
+            this.btnBuscarContacto.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnBuscarContacto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnBuscarContacto.Location = new System.Drawing.Point(335, 13);
+            this.btnBuscarContacto.Name = "btnBuscarContacto";
+            this.btnBuscarContacto.Size = new System.Drawing.Size(100, 36);
+            this.btnBuscarContacto.TabIndex = 1;
+            this.btnBuscarContacto.Text = "Buscar";
+            this.btnBuscarContacto.UseVisualStyleBackColor = true;
+            // 
+            // txtBuscarContacto
+            // 
+            this.txtBuscarContacto.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtBuscarContacto.Location = new System.Drawing.Point(0, 15);
+            this.txtBuscarContacto.Name = "txtBuscarContacto";
+            this.txtBuscarContacto.Size = new System.Drawing.Size(320, 61);
+            this.txtBuscarContacto.TabIndex = 0;
             // 
             // pnlVistaInicio
             // 
@@ -561,6 +718,47 @@
             this.pnlVistaInicio.Padding = new System.Windows.Forms.Padding(25);
             this.pnlVistaInicio.Size = new System.Drawing.Size(980, 565);
             this.pnlVistaInicio.TabIndex = 1;
+            // 
+            // pnlBusquedaRapida
+            // 
+            this.pnlBusquedaRapida.Controls.Add(this.btnBusquedaRapida);
+            this.pnlBusquedaRapida.Controls.Add(this.txtBusquedaRapida);
+            this.pnlBusquedaRapida.Controls.Add(this.lblBusquedaRapida);
+            this.pnlBusquedaRapida.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlBusquedaRapida.Location = new System.Drawing.Point(25, 480);
+            this.pnlBusquedaRapida.Name = "pnlBusquedaRapida";
+            this.pnlBusquedaRapida.Padding = new System.Windows.Forms.Padding(0, 15, 0, 0);
+            this.pnlBusquedaRapida.Size = new System.Drawing.Size(930, 90);
+            this.pnlBusquedaRapida.TabIndex = 2;
+            // 
+            // btnBusquedaRapida
+            // 
+            this.btnBusquedaRapida.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnBusquedaRapida.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnBusquedaRapida.Location = new System.Drawing.Point(335, 38);
+            this.btnBusquedaRapida.Name = "btnBusquedaRapida";
+            this.btnBusquedaRapida.Size = new System.Drawing.Size(120, 35);
+            this.btnBusquedaRapida.TabIndex = 2;
+            this.btnBusquedaRapida.Text = "Buscar";
+            this.btnBusquedaRapida.UseVisualStyleBackColor = true;
+            // 
+            // txtBusquedaRapida
+            // 
+            this.txtBusquedaRapida.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtBusquedaRapida.Location = new System.Drawing.Point(0, 40);
+            this.txtBusquedaRapida.Name = "txtBusquedaRapida";
+            this.txtBusquedaRapida.Size = new System.Drawing.Size(320, 61);
+            this.txtBusquedaRapida.TabIndex = 1;
+            // 
+            // lblBusquedaRapida
+            // 
+            this.lblBusquedaRapida.AutoSize = true;
+            this.lblBusquedaRapida.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
+            this.lblBusquedaRapida.Location = new System.Drawing.Point(0, 0);
+            this.lblBusquedaRapida.Name = "lblBusquedaRapida";
+            this.lblBusquedaRapida.Size = new System.Drawing.Size(438, 70);
+            this.lblBusquedaRapida.TabIndex = 0;
+            this.lblBusquedaRapida.Text = "Búsqueda rápida";
             // 
             // pnlActividadReciente
             // 
@@ -871,47 +1069,6 @@
             this.lblTituloSeccion.TabIndex = 0;
             this.lblTituloSeccion.Text = "Inicio";
             // 
-            // pnlBusquedaRapida
-            // 
-            this.pnlBusquedaRapida.Controls.Add(this.btnBusquedaRapida);
-            this.pnlBusquedaRapida.Controls.Add(this.txtBusquedaRapida);
-            this.pnlBusquedaRapida.Controls.Add(this.lblBusquedaRapida);
-            this.pnlBusquedaRapida.Dock = System.Windows.Forms.DockStyle.Top;
-            this.pnlBusquedaRapida.Location = new System.Drawing.Point(25, 480);
-            this.pnlBusquedaRapida.Name = "pnlBusquedaRapida";
-            this.pnlBusquedaRapida.Padding = new System.Windows.Forms.Padding(0, 15, 0, 0);
-            this.pnlBusquedaRapida.Size = new System.Drawing.Size(930, 90);
-            this.pnlBusquedaRapida.TabIndex = 2;
-            // 
-            // lblBusquedaRapida
-            // 
-            this.lblBusquedaRapida.AutoSize = true;
-            this.lblBusquedaRapida.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
-            this.lblBusquedaRapida.Location = new System.Drawing.Point(0, 0);
-            this.lblBusquedaRapida.Name = "lblBusquedaRapida";
-            this.lblBusquedaRapida.Size = new System.Drawing.Size(438, 70);
-            this.lblBusquedaRapida.TabIndex = 0;
-            this.lblBusquedaRapida.Text = "Búsqueda rápida";
-            // 
-            // txtBusquedaRapida
-            // 
-            this.txtBusquedaRapida.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtBusquedaRapida.Location = new System.Drawing.Point(0, 40);
-            this.txtBusquedaRapida.Name = "txtBusquedaRapida";
-            this.txtBusquedaRapida.Size = new System.Drawing.Size(320, 61);
-            this.txtBusquedaRapida.TabIndex = 1;
-            // 
-            // btnBusquedaRapida
-            // 
-            this.btnBusquedaRapida.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnBusquedaRapida.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnBusquedaRapida.Location = new System.Drawing.Point(335, 38);
-            this.btnBusquedaRapida.Name = "btnBusquedaRapida";
-            this.btnBusquedaRapida.Size = new System.Drawing.Size(120, 35);
-            this.btnBusquedaRapida.TabIndex = 2;
-            this.btnBusquedaRapida.Text = "Buscar";
-            this.btnBusquedaRapida.UseVisualStyleBackColor = true;
-            // 
             // frmPrincipal
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(22F, 52F);
@@ -963,7 +1120,13 @@
             this.pnlEncabezadoMenu.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picLogoMenu)).EndInit();
             this.pnlContenido.ResumeLayout(false);
+            this.pnlVistaContactos.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.dgvContactos)).EndInit();
+            this.pnlHerramientasContactos.ResumeLayout(false);
+            this.pnlHerramientasContactos.PerformLayout();
             this.pnlVistaInicio.ResumeLayout(false);
+            this.pnlBusquedaRapida.ResumeLayout(false);
+            this.pnlBusquedaRapida.PerformLayout();
             this.pnlActividadReciente.ResumeLayout(false);
             this.pnlActividadReciente.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvActividadReciente)).EndInit();
@@ -982,8 +1145,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.picTarjetaNotas)).EndInit();
             this.pnlEncabezadoContenido.ResumeLayout(false);
             this.pnlEncabezadoContenido.PerformLayout();
-            this.pnlBusquedaRapida.ResumeLayout(false);
-            this.pnlBusquedaRapida.PerformLayout();
             this.ResumeLayout(false);
 
         }
@@ -1055,6 +1216,18 @@
         private System.Windows.Forms.Label lblBusquedaRapida;
         private System.Windows.Forms.Button btnBusquedaRapida;
         private System.Windows.Forms.TextBox txtBusquedaRapida;
+        private System.Windows.Forms.Panel pnlVistaContactos;
+        private System.Windows.Forms.Panel pnlHerramientasContactos;
+        private System.Windows.Forms.TextBox txtBuscarContacto;
+        private System.Windows.Forms.Button btnBuscarContacto;
+        private System.Windows.Forms.Button btnNuevoContacto;
+        private System.Windows.Forms.DataGridView dgvContactos;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colIdContacto;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colNombreCompleto;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colTelefonoPrincipal;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colCorreoPrincipal;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colEmpresa;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colEsFavorito;
     }
 }
 

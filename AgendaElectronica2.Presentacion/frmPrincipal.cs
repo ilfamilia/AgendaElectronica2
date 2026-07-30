@@ -20,7 +20,10 @@ namespace AgendaElectronica2.Presentacion
             InitializeComponent();
 
             AplicarEstilos();
+
             ActualizarIconoMaximizar();
+
+            MostrarVistaInicio();
         }
 
         [DllImport("user32.dll")]
@@ -243,6 +246,54 @@ namespace AgendaElectronica2.Presentacion
             }
         }
 
+        private void opcionContactos_Click(
+            object sender,
+            EventArgs e)
+        {
+            MostrarVistaContactos();
+        }
+
+        private void opcionInicio_Click(
+            object sender,
+            EventArgs e)
+        {
+            MostrarVistaInicio();
+        }
+
+        private void MostrarVistaContactos()
+        {
+            pnlVistaInicio.Visible =
+                false;
+
+            pnlVistaContactos.Visible =
+                true;
+
+            pnlVistaContactos.BringToFront();
+
+            lblTituloSeccion.Text =
+                "Contactos";
+
+            lblDescripcionSeccion.Text =
+                "Administra los contactos registrados";
+        }
+
+        private void MostrarVistaInicio()
+        {
+            pnlVistaContactos.Visible =
+                false;
+
+            pnlVistaInicio.Visible =
+                true;
+
+            pnlVistaInicio.BringToFront();
+
+            lblTituloSeccion.Text =
+                "Inicio";
+
+            lblDescripcionSeccion.Text =
+                "Resumen general de tu agenda electrónica";
+        }
+
         private void AplicarEstilos()
         {
             BackColor =
@@ -389,6 +440,68 @@ namespace AgendaElectronica2.Presentacion
 
             btnBusquedaRapida.FlatAppearance.BorderSize =
                 0;
+
+            btnBuscarContacto.BackColor =
+                PaletaColores.TurquesaOscuro;
+
+            btnBuscarContacto.ForeColor =
+                Color.White;
+
+            btnBuscarContacto.FlatAppearance.BorderSize =
+                0;
+
+            btnNuevoContacto.BackColor =
+                PaletaColores.AmarilloDorado;
+
+            btnNuevoContacto.ForeColor =
+                Color.White;
+
+            btnNuevoContacto.FlatAppearance.BorderSize =
+                0;
+
+            dgvContactos.AutoGenerateColumns = false;
+
+            dgvContactos.EnableHeadersVisualStyles =
+                false;
+
+            dgvContactos.ColumnHeadersDefaultCellStyle.BackColor =
+                PaletaColores.TurquesaOscuro;
+
+            dgvContactos.ColumnHeadersDefaultCellStyle.ForeColor =
+                Color.White;
+
+            dgvContactos.ColumnHeadersDefaultCellStyle.Font =
+                new Font(
+                    "Segoe UI",
+                    9.5F,
+                    FontStyle.Bold);
+
+            dgvContactos.DefaultCellStyle.Font =
+                new Font(
+                    "Segoe UI",
+                    9.5F,
+                    FontStyle.Regular);
+
+            dgvContactos.DefaultCellStyle.ForeColor =
+                Color.DimGray;
+
+            dgvContactos.DefaultCellStyle.SelectionBackColor =
+                PaletaColores.CremaClaro;
+
+            dgvContactos.DefaultCellStyle.SelectionForeColor =
+                Color.Black;
+
+            dgvContactos.ColumnHeadersHeight =
+                38;
+
+            dgvContactos.RowTemplate.Height =
+                38;
+
+            dgvContactos.CellBorderStyle =
+                DataGridViewCellBorderStyle.SingleHorizontal;
+
+            dgvContactos.GridColor =
+                PaletaColores.CremaClaro;
         }
 
         private void ActualizarIconoMaximizar()
