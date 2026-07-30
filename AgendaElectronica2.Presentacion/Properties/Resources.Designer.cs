@@ -313,6 +313,26 @@ namespace AgendaElectronica2.Presentacion.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap iconoMaximizar2 {
+            get {
+                object obj = ResourceManager.GetObject("iconoMaximizar2", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap iconoMaximizar3 {
+            get {
+                object obj = ResourceManager.GetObject("iconoMaximizar3", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap iconoMenu {
             get {
                 object obj = ResourceManager.GetObject("iconoMenu", resourceCulture);
@@ -356,6 +376,26 @@ namespace AgendaElectronica2.Presentacion.Properties {
         internal static System.Drawing.Bitmap iconoNotaVacia {
             get {
                 object obj = ResourceManager.GetObject("iconoNotaVacia", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap iconoRestaurar {
+            get {
+                object obj = ResourceManager.GetObject("iconoRestaurar", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap iconoRestaurar2 {
+            get {
+                object obj = ResourceManager.GetObject("iconoRestaurar2", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

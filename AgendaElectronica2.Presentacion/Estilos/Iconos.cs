@@ -126,7 +126,7 @@ namespace AgendaElectronica2.Presentacion.Estilos
             get
             {
                 return Properties.Resources
-                    .iconoMaximizar;
+                    .iconoMaximizar2;
             }
         }
 
@@ -154,6 +154,15 @@ namespace AgendaElectronica2.Presentacion.Estilos
             {
                 return Properties.Resources
                     .iconoNota;
+            }
+        }
+
+        public static Image Restaurar
+        {
+            get
+            {
+                return Properties.Resources
+                    .iconoRestaurar;
             }
         }
 

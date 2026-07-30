@@ -19,6 +19,41 @@ namespace AgendaElectronica2.Presentacion
             InitializeComponent();
 
             AplicarEstilos();
+            ActualizarIconoMaximizar();
+        }
+
+        private void picMinimizar_Click(
+    object sender,
+    EventArgs e)
+        {
+            WindowState =
+                FormWindowState.Minimized;
+        }
+
+        private void picMaximizar_Click(
+            object sender,
+            EventArgs e)
+        {
+            if (WindowState ==
+                FormWindowState.Maximized)
+            {
+                WindowState =
+                    FormWindowState.Normal;
+            }
+            else
+            {
+                WindowState =
+                    FormWindowState.Maximized;
+            }
+
+            ActualizarIconoMaximizar();
+        }
+
+        private void picCerrar_Click(
+            object sender,
+            EventArgs e)
+        {
+            Close();
         }
 
         private void AplicarEstilos()
@@ -34,6 +69,30 @@ namespace AgendaElectronica2.Presentacion
 
             pnlContenido.BackColor =
                 Color.White;
+
+            picMinimizar.Image =
+                Iconos.Minimizar;
+
+            picMaximizar.Image =
+                Iconos.Maximizar;
+
+            picCerrar.Image =
+                Iconos.Cerrar;
+        }
+
+        private void ActualizarIconoMaximizar()
+        {
+            if (WindowState ==
+                FormWindowState.Maximized)
+            {
+                picMaximizar.Image =
+                    Iconos.Restaurar;
+            }
+            else
+            {
+                picMaximizar.Image =
+                    Iconos.Maximizar;
+            }
         }
     }
 }
