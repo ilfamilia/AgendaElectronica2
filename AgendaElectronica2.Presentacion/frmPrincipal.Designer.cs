@@ -39,6 +39,10 @@
             this.lblTituloAplicacion = new System.Windows.Forms.Label();
             this.pnlMenuLateral = new System.Windows.Forms.Panel();
             this.pnlContenido = new System.Windows.Forms.Panel();
+            this.pnlEncabezadoMenu = new System.Windows.Forms.Panel();
+            this.picLogoMenu = new System.Windows.Forms.PictureBox();
+            this.lblNombreMenu = new System.Windows.Forms.Label();
+            this.lblSubtituloMenu = new System.Windows.Forms.Label();
             this.pnlBarraSuperior.SuspendLayout();
             this.pnlBotonesVentana.SuspendLayout();
             this.pnlCerrar.SuspendLayout();
@@ -47,6 +51,9 @@
             ((System.ComponentModel.ISupportInitialize)(this.picMaximizar)).BeginInit();
             this.pnlMinimizar.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picMinimizar)).BeginInit();
+            this.pnlMenuLateral.SuspendLayout();
+            this.pnlEncabezadoMenu.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picLogoMenu)).BeginInit();
             this.SuspendLayout();
             // 
             // pnlBarraSuperior
@@ -172,6 +179,7 @@
             // 
             // pnlMenuLateral
             // 
+            this.pnlMenuLateral.Controls.Add(this.pnlEncabezadoMenu);
             this.pnlMenuLateral.Dock = System.Windows.Forms.DockStyle.Left;
             this.pnlMenuLateral.Location = new System.Drawing.Point(0, 70);
             this.pnlMenuLateral.Name = "pnlMenuLateral";
@@ -185,6 +193,48 @@
             this.pnlContenido.Name = "pnlContenido";
             this.pnlContenido.Size = new System.Drawing.Size(980, 650);
             this.pnlContenido.TabIndex = 2;
+            // 
+            // pnlEncabezadoMenu
+            // 
+            this.pnlEncabezadoMenu.BackColor = System.Drawing.Color.Transparent;
+            this.pnlEncabezadoMenu.Controls.Add(this.lblSubtituloMenu);
+            this.pnlEncabezadoMenu.Controls.Add(this.lblNombreMenu);
+            this.pnlEncabezadoMenu.Controls.Add(this.picLogoMenu);
+            this.pnlEncabezadoMenu.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlEncabezadoMenu.Location = new System.Drawing.Point(0, 0);
+            this.pnlEncabezadoMenu.Name = "pnlEncabezadoMenu";
+            this.pnlEncabezadoMenu.Size = new System.Drawing.Size(220, 90);
+            this.pnlEncabezadoMenu.TabIndex = 0;
+            // 
+            // picLogoMenu
+            // 
+            this.picLogoMenu.Location = new System.Drawing.Point(18, 24);
+            this.picLogoMenu.Name = "picLogoMenu";
+            this.picLogoMenu.Size = new System.Drawing.Size(42, 42);
+            this.picLogoMenu.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.picLogoMenu.TabIndex = 0;
+            this.picLogoMenu.TabStop = false;
+            // 
+            // lblNombreMenu
+            // 
+            this.lblNombreMenu.AutoSize = true;
+            this.lblNombreMenu.Font = new System.Drawing.Font("Segoe UI", 13.5F, System.Drawing.FontStyle.Bold);
+            this.lblNombreMenu.ForeColor = System.Drawing.Color.White;
+            this.lblNombreMenu.Location = new System.Drawing.Point(70, 25);
+            this.lblNombreMenu.Name = "lblNombreMenu";
+            this.lblNombreMenu.Size = new System.Drawing.Size(225, 72);
+            this.lblNombreMenu.TabIndex = 1;
+            this.lblNombreMenu.Text = "Agenda";
+            // 
+            // lblSubtituloMenu
+            // 
+            this.lblSubtituloMenu.AutoSize = true;
+            this.lblSubtituloMenu.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblSubtituloMenu.Location = new System.Drawing.Point(71, 51);
+            this.lblSubtituloMenu.Name = "lblSubtituloMenu";
+            this.lblSubtituloMenu.Size = new System.Drawing.Size(321, 46);
+            this.lblSubtituloMenu.TabIndex = 2;
+            this.lblSubtituloMenu.Text = "Gestor de contactos";
             // 
             // frmPrincipal
             // 
@@ -214,6 +264,10 @@
             ((System.ComponentModel.ISupportInitialize)(this.picMaximizar)).EndInit();
             this.pnlMinimizar.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.picMinimizar)).EndInit();
+            this.pnlMenuLateral.ResumeLayout(false);
+            this.pnlEncabezadoMenu.ResumeLayout(false);
+            this.pnlEncabezadoMenu.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picLogoMenu)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -231,6 +285,10 @@
         private System.Windows.Forms.PictureBox picMinimizar;
         private System.Windows.Forms.PictureBox picMaximizar;
         private System.Windows.Forms.PictureBox picCerrar;
+        private System.Windows.Forms.Panel pnlEncabezadoMenu;
+        private System.Windows.Forms.PictureBox picLogoMenu;
+        private System.Windows.Forms.Label lblNombreMenu;
+        private System.Windows.Forms.Label lblSubtituloMenu;
     }
 }
 

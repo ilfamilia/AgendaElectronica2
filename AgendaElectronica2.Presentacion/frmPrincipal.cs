@@ -211,6 +211,9 @@ namespace AgendaElectronica2.Presentacion
             pnlContenido.BackColor =
                 Color.White;
 
+            lblSubtituloMenu.ForeColor =
+                PaletaColores.CremaClaro;
+
             picMinimizar.Image =
                 Iconos.Minimizar;
 
@@ -219,6 +222,9 @@ namespace AgendaElectronica2.Presentacion
 
             picCerrar.Image =
                 Iconos.Cerrar;
+
+            picLogoMenu.Image =
+                Iconos.Contacto;
         }
 
         private void ActualizarIconoMaximizar()

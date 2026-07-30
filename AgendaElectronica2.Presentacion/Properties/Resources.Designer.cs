@@ -143,6 +143,16 @@ namespace AgendaElectronica2.Presentacion.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap iconoCerrarBlanco {
+            get {
+                object obj = ResourceManager.GetObject("iconoCerrarBlanco", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap iconoCerrarCuadrado {
             get {
                 object obj = ResourceManager.GetObject("iconoCerrarCuadrado", resourceCulture);
@@ -176,6 +186,16 @@ namespace AgendaElectronica2.Presentacion.Properties {
         internal static System.Drawing.Bitmap iconoContacto {
             get {
                 object obj = ResourceManager.GetObject("iconoContacto", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap iconoContactoBlanco {
+            get {
+                object obj = ResourceManager.GetObject("iconoContactoBlanco", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -333,6 +353,16 @@ namespace AgendaElectronica2.Presentacion.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap iconoMaximizarBlanco {
+            get {
+                object obj = ResourceManager.GetObject("iconoMaximizarBlanco", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap iconoMenu {
             get {
                 object obj = ResourceManager.GetObject("iconoMenu", resourceCulture);
@@ -346,6 +376,16 @@ namespace AgendaElectronica2.Presentacion.Properties {
         internal static System.Drawing.Bitmap iconoMinimizar {
             get {
                 object obj = ResourceManager.GetObject("iconoMinimizar", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap iconoMinimizarBlanco {
+            get {
+                object obj = ResourceManager.GetObject("iconoMinimizarBlanco", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -396,6 +436,26 @@ namespace AgendaElectronica2.Presentacion.Properties {
         internal static System.Drawing.Bitmap iconoRestaurar2 {
             get {
                 object obj = ResourceManager.GetObject("iconoRestaurar2", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap iconoRestaurar3 {
+            get {
+                object obj = ResourceManager.GetObject("iconoRestaurar3", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap iconoRestaurarBlanco {
+            get {
+                object obj = ResourceManager.GetObject("iconoRestaurarBlanco", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

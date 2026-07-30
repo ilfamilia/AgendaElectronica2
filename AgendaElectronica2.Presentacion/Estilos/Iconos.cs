@@ -45,7 +45,7 @@ namespace AgendaElectronica2.Presentacion.Estilos
             get
             {
                 return Properties.Resources
-                    .iconoCerrar;
+                    .iconoCerrarBlanco;
             }
         }
 
@@ -63,7 +63,7 @@ namespace AgendaElectronica2.Presentacion.Estilos
             get
             {
                 return Properties.Resources
-                    .iconoContacto;
+                    .iconoContactoBlanco;
             }
         }
 
@@ -126,7 +126,7 @@ namespace AgendaElectronica2.Presentacion.Estilos
             get
             {
                 return Properties.Resources
-                    .iconoMaximizar2;
+                    .iconoMaximizarBlanco;
             }
         }
 
@@ -144,7 +144,7 @@ namespace AgendaElectronica2.Presentacion.Estilos
             get
             {
                 return Properties.Resources
-                    .iconoMinimizar;
+                    .iconoMinimizarBlanco;
             }
         }
 
@@ -162,7 +162,7 @@ namespace AgendaElectronica2.Presentacion.Estilos
             get
             {
                 return Properties.Resources
-                    .iconoRestaurar;
+                    .iconoRestaurarBlanco;
             }
         }
 
