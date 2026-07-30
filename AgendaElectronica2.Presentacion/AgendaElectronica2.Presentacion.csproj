@@ -48,6 +48,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Estilos\Iconos.cs" />
     <Compile Include="Estilos\PaletaColores.cs" />
     <Compile Include="frmPrincipal.cs">
       <SubType>Form</SubType>
@@ -77,6 +78,7 @@
     <Compile Include="Properties\Resources.Designer.cs">
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
     </Compile>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
@@ -108,6 +110,41 @@
       <Project>{f33e66db-5a2b-4295-b306-d6809d243edd}</Project>
       <Name>AgendaElectronica2.LogicaNegocio</Name>
     </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Content Include="Recursos\Iconos\add-contact.png" />
+    <Content Include="Recursos\Iconos\address.png" />
+    <Content Include="Recursos\Iconos\back.png" />
+    <Content Include="Recursos\Iconos\birthday-balloon.png" />
+    <Content Include="Recursos\Iconos\birthday-cake.png" />
+    <Content Include="Recursos\Iconos\birthday-gift.png" />
+    <Content Include="Recursos\Iconos\businnes.png" />
+    <Content Include="Recursos\Iconos\calendar-blank.png" />
+    <Content Include="Recursos\Iconos\cancel-circle.png" />
+    <Content Include="Recursos\Iconos\cancel-square.png" />
+    <Content Include="Recursos\Iconos\category.png" />
+    <Content Include="Recursos\Iconos\close-square.png" />
+    <Content Include="Recursos\Iconos\close.png" />
+    <Content Include="Recursos\Iconos\confirmation.png" />
+    <Content Include="Recursos\Iconos\contact.png" />
+    <Content Include="Recursos\Iconos\delete.png" />
+    <Content Include="Recursos\Iconos\edit.png" />
+    <Content Include="Recursos\Iconos\email.png" />
+    <Content Include="Recursos\Iconos\error.png" />
+    <Content Include="Recursos\Iconos\favorite.png" />
+    <Content Include="Recursos\Iconos\home.png" />
+    <Content Include="Recursos\Iconos\info.png" />
+    <Content Include="Recursos\Iconos\maximize.png" />
+    <Content Include="Recursos\Iconos\menu.png" />
+    <Content Include="Recursos\Iconos\minimize.png" />
+    <Content Include="Recursos\Iconos\note-blank.png" />
+    <Content Include="Recursos\Iconos\note.png" />
+    <Content Include="Recursos\Iconos\phone.png" />
+    <Content Include="Recursos\Iconos\save.png" />
+    <Content Include="Recursos\Iconos\search.png" />
+    <Content Include="Recursos\Iconos\settings.png" />
+    <Content Include="Recursos\Iconos\warning.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
