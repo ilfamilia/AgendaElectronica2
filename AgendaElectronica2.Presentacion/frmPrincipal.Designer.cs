@@ -58,6 +58,8 @@
             this.pnlBarraSuperior.Name = "pnlBarraSuperior";
             this.pnlBarraSuperior.Size = new System.Drawing.Size(1200, 70);
             this.pnlBarraSuperior.TabIndex = 0;
+            this.pnlBarraSuperior.MouseDoubleClick += new System.Windows.Forms.MouseEventHandler(this.pnlBarraSuperior_MouseDoubleClick);
+            this.pnlBarraSuperior.MouseDown += new System.Windows.Forms.MouseEventHandler(this.pnlBarraSuperior_MouseDown);
             // 
             // pnlBotonesVentana
             // 
@@ -165,6 +167,8 @@
             this.lblTituloAplicacion.TabIndex = 0;
             this.lblTituloAplicacion.Text = "Agenda Electrónica";
             this.lblTituloAplicacion.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblTituloAplicacion.MouseDoubleClick += new System.Windows.Forms.MouseEventHandler(this.pnlBarraSuperior_MouseDoubleClick);
+            this.lblTituloAplicacion.MouseDown += new System.Windows.Forms.MouseEventHandler(this.pnlBarraSuperior_MouseDown);
             // 
             // pnlMenuLateral
             // 

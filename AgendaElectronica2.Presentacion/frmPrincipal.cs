@@ -4,6 +4,7 @@ using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Linq;
+using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -21,6 +22,16 @@ namespace AgendaElectronica2.Presentacion
             AplicarEstilos();
             ActualizarIconoMaximizar();
         }
+
+        [DllImport("user32.dll")]
+        private static extern bool ReleaseCapture();
+
+        [DllImport("user32.dll")]
+        private static extern IntPtr SendMessage(
+            IntPtr hWnd,
+            int msg,
+            int wParam,
+            int lParam);
 
         private void picMinimizar_Click(
     object sender,
@@ -143,6 +154,47 @@ namespace AgendaElectronica2.Presentacion
         {
             pnlCerrar.BackColor =
                 PaletaColores.TurquesaOscuro;
+        }
+
+        private void pnlBarraSuperior_MouseDown(
+            object sender,
+            MouseEventArgs e)
+        {
+            if (e.Button ==
+                    MouseButtons.Left &&
+                e.Clicks == 1)
+            {
+                ReleaseCapture();
+
+                SendMessage(
+                    Handle,
+                    0xA1,
+                    0x2,
+                    0);
+            }
+        }
+
+        private void pnlBarraSuperior_MouseDoubleClick(
+            object sender,
+            MouseEventArgs e)
+        {
+            if (e.Button !=
+                MouseButtons.Left)
+            {
+                return;
+            }
+
+            if (WindowState ==
+                FormWindowState.Maximized)
+            {
+                WindowState =
+                    FormWindowState.Normal;
+            }
+            else
+            {
+                WindowState =
+                    FormWindowState.Maximized;
+            }
         }
 
         private void AplicarEstilos()
