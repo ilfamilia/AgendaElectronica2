@@ -62,33 +62,37 @@
             this.picLogoMenu = new System.Windows.Forms.PictureBox();
             this.pnlContenido = new System.Windows.Forms.Panel();
             this.pnlVistaInicio = new System.Windows.Forms.Panel();
-            this.flpResumen = new System.Windows.Forms.FlowLayoutPanel();
-            this.pnlEncabezadoContenido = new System.Windows.Forms.Panel();
-            this.lblDescripcionSeccion = new System.Windows.Forms.Label();
-            this.lblTituloSeccion = new System.Windows.Forms.Label();
-            this.pnlTarjetaContactos = new System.Windows.Forms.Panel();
-            this.picTarjetaContactos = new System.Windows.Forms.PictureBox();
-            this.lblCantidadContactos = new System.Windows.Forms.Label();
-            this.lblTextoContactos = new System.Windows.Forms.Label();
-            this.pnlTarjetaFavoritos = new System.Windows.Forms.Panel();
-            this.picTarjetaFavoritos = new System.Windows.Forms.PictureBox();
-            this.lblCantidadFavoritos = new System.Windows.Forms.Label();
-            this.lblTextoFavoritos = new System.Windows.Forms.Label();
-            this.pnlTarjetaCategorias = new System.Windows.Forms.Panel();
-            this.picTarjetaCategorias = new System.Windows.Forms.PictureBox();
-            this.lblCantidadCategorias = new System.Windows.Forms.Label();
-            this.lblTextoCategorias = new System.Windows.Forms.Label();
-            this.pnlTarjetaNotas = new System.Windows.Forms.Panel();
-            this.picTarjetaNotas = new System.Windows.Forms.PictureBox();
-            this.lblCantidadNotas = new System.Windows.Forms.Label();
-            this.lblTextoNotas = new System.Windows.Forms.Label();
             this.pnlActividadReciente = new System.Windows.Forms.Panel();
-            this.lblActividadReciente = new System.Windows.Forms.Label();
             this.dgvActividadReciente = new System.Windows.Forms.DataGridView();
             this.colNombreContacto = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colTipoActividad = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colDescripcionActividad = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colFechaActividad = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.lblActividadReciente = new System.Windows.Forms.Label();
+            this.flpResumen = new System.Windows.Forms.FlowLayoutPanel();
+            this.pnlTarjetaContactos = new System.Windows.Forms.Panel();
+            this.lblTextoContactos = new System.Windows.Forms.Label();
+            this.lblCantidadContactos = new System.Windows.Forms.Label();
+            this.picTarjetaContactos = new System.Windows.Forms.PictureBox();
+            this.pnlTarjetaFavoritos = new System.Windows.Forms.Panel();
+            this.lblTextoFavoritos = new System.Windows.Forms.Label();
+            this.lblCantidadFavoritos = new System.Windows.Forms.Label();
+            this.picTarjetaFavoritos = new System.Windows.Forms.PictureBox();
+            this.pnlTarjetaCategorias = new System.Windows.Forms.Panel();
+            this.lblTextoCategorias = new System.Windows.Forms.Label();
+            this.lblCantidadCategorias = new System.Windows.Forms.Label();
+            this.picTarjetaCategorias = new System.Windows.Forms.PictureBox();
+            this.pnlTarjetaNotas = new System.Windows.Forms.Panel();
+            this.lblTextoNotas = new System.Windows.Forms.Label();
+            this.lblCantidadNotas = new System.Windows.Forms.Label();
+            this.picTarjetaNotas = new System.Windows.Forms.PictureBox();
+            this.pnlEncabezadoContenido = new System.Windows.Forms.Panel();
+            this.lblDescripcionSeccion = new System.Windows.Forms.Label();
+            this.lblTituloSeccion = new System.Windows.Forms.Label();
+            this.pnlBusquedaRapida = new System.Windows.Forms.Panel();
+            this.lblBusquedaRapida = new System.Windows.Forms.Label();
+            this.txtBusquedaRapida = new System.Windows.Forms.TextBox();
+            this.btnBusquedaRapida = new System.Windows.Forms.Button();
             this.pnlBarraSuperior.SuspendLayout();
             this.pnlBotonesVentana.SuspendLayout();
             this.pnlCerrar.SuspendLayout();
@@ -114,8 +118,9 @@
             ((System.ComponentModel.ISupportInitialize)(this.picLogoMenu)).BeginInit();
             this.pnlContenido.SuspendLayout();
             this.pnlVistaInicio.SuspendLayout();
+            this.pnlActividadReciente.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvActividadReciente)).BeginInit();
             this.flpResumen.SuspendLayout();
-            this.pnlEncabezadoContenido.SuspendLayout();
             this.pnlTarjetaContactos.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picTarjetaContactos)).BeginInit();
             this.pnlTarjetaFavoritos.SuspendLayout();
@@ -124,8 +129,8 @@
             ((System.ComponentModel.ISupportInitialize)(this.picTarjetaCategorias)).BeginInit();
             this.pnlTarjetaNotas.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picTarjetaNotas)).BeginInit();
-            this.pnlActividadReciente.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvActividadReciente)).BeginInit();
+            this.pnlEncabezadoContenido.SuspendLayout();
+            this.pnlBusquedaRapida.SuspendLayout();
             this.SuspendLayout();
             // 
             // pnlBarraSuperior
@@ -547,6 +552,7 @@
             // pnlVistaInicio
             // 
             this.pnlVistaInicio.BackColor = System.Drawing.Color.White;
+            this.pnlVistaInicio.Controls.Add(this.pnlBusquedaRapida);
             this.pnlVistaInicio.Controls.Add(this.pnlActividadReciente);
             this.pnlVistaInicio.Controls.Add(this.flpResumen);
             this.pnlVistaInicio.Dock = System.Windows.Forms.DockStyle.Fill;
@@ -555,232 +561,6 @@
             this.pnlVistaInicio.Padding = new System.Windows.Forms.Padding(25);
             this.pnlVistaInicio.Size = new System.Drawing.Size(980, 565);
             this.pnlVistaInicio.TabIndex = 1;
-            // 
-            // flpResumen
-            // 
-            this.flpResumen.Controls.Add(this.pnlTarjetaContactos);
-            this.flpResumen.Controls.Add(this.pnlTarjetaFavoritos);
-            this.flpResumen.Controls.Add(this.pnlTarjetaCategorias);
-            this.flpResumen.Controls.Add(this.pnlTarjetaNotas);
-            this.flpResumen.Dock = System.Windows.Forms.DockStyle.Top;
-            this.flpResumen.Location = new System.Drawing.Point(25, 25);
-            this.flpResumen.Name = "flpResumen";
-            this.flpResumen.Size = new System.Drawing.Size(930, 135);
-            this.flpResumen.TabIndex = 0;
-            this.flpResumen.WrapContents = false;
-            // 
-            // pnlEncabezadoContenido
-            // 
-            this.pnlEncabezadoContenido.Controls.Add(this.lblDescripcionSeccion);
-            this.pnlEncabezadoContenido.Controls.Add(this.lblTituloSeccion);
-            this.pnlEncabezadoContenido.Dock = System.Windows.Forms.DockStyle.Top;
-            this.pnlEncabezadoContenido.Location = new System.Drawing.Point(0, 0);
-            this.pnlEncabezadoContenido.Name = "pnlEncabezadoContenido";
-            this.pnlEncabezadoContenido.Padding = new System.Windows.Forms.Padding(25, 15, 25, 10);
-            this.pnlEncabezadoContenido.Size = new System.Drawing.Size(980, 85);
-            this.pnlEncabezadoContenido.TabIndex = 0;
-            // 
-            // lblDescripcionSeccion
-            // 
-            this.lblDescripcionSeccion.AutoSize = true;
-            this.lblDescripcionSeccion.BackColor = System.Drawing.Color.Transparent;
-            this.lblDescripcionSeccion.ForeColor = System.Drawing.Color.DimGray;
-            this.lblDescripcionSeccion.Location = new System.Drawing.Point(27, 50);
-            this.lblDescripcionSeccion.Name = "lblDescripcionSeccion";
-            this.lblDescripcionSeccion.Size = new System.Drawing.Size(754, 52);
-            this.lblDescripcionSeccion.TabIndex = 1;
-            this.lblDescripcionSeccion.Text = "Resumen general de tu agenda electrónica";
-            // 
-            // lblTituloSeccion
-            // 
-            this.lblTituloSeccion.AutoSize = true;
-            this.lblTituloSeccion.BackColor = System.Drawing.Color.Transparent;
-            this.lblTituloSeccion.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTituloSeccion.Location = new System.Drawing.Point(25, 16);
-            this.lblTituloSeccion.Name = "lblTituloSeccion";
-            this.lblTituloSeccion.Size = new System.Drawing.Size(226, 96);
-            this.lblTituloSeccion.TabIndex = 0;
-            this.lblTituloSeccion.Text = "Inicio";
-            // 
-            // pnlTarjetaContactos
-            // 
-            this.pnlTarjetaContactos.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pnlTarjetaContactos.Controls.Add(this.lblTextoContactos);
-            this.pnlTarjetaContactos.Controls.Add(this.lblCantidadContactos);
-            this.pnlTarjetaContactos.Controls.Add(this.picTarjetaContactos);
-            this.pnlTarjetaContactos.Location = new System.Drawing.Point(0, 0);
-            this.pnlTarjetaContactos.Margin = new System.Windows.Forms.Padding(0, 0, 15, 0);
-            this.pnlTarjetaContactos.Name = "pnlTarjetaContactos";
-            this.pnlTarjetaContactos.Size = new System.Drawing.Size(210, 105);
-            this.pnlTarjetaContactos.TabIndex = 0;
-            // 
-            // picTarjetaContactos
-            // 
-            this.picTarjetaContactos.BackColor = System.Drawing.Color.Transparent;
-            this.picTarjetaContactos.Location = new System.Drawing.Point(18, 20);
-            this.picTarjetaContactos.Name = "picTarjetaContactos";
-            this.picTarjetaContactos.Size = new System.Drawing.Size(42, 42);
-            this.picTarjetaContactos.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.picTarjetaContactos.TabIndex = 0;
-            this.picTarjetaContactos.TabStop = false;
-            // 
-            // lblCantidadContactos
-            // 
-            this.lblCantidadContactos.AutoSize = true;
-            this.lblCantidadContactos.BackColor = System.Drawing.Color.Transparent;
-            this.lblCantidadContactos.Font = new System.Drawing.Font("Segoe UI", 20F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCantidadContactos.Location = new System.Drawing.Point(78, 16);
-            this.lblCantidadContactos.Name = "lblCantidadContactos";
-            this.lblCantidadContactos.Size = new System.Drawing.Size(91, 106);
-            this.lblCantidadContactos.TabIndex = 1;
-            this.lblCantidadContactos.Text = "0";
-            // 
-            // lblTextoContactos
-            // 
-            this.lblTextoContactos.AutoSize = true;
-            this.lblTextoContactos.BackColor = System.Drawing.Color.Transparent;
-            this.lblTextoContactos.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTextoContactos.ForeColor = System.Drawing.Color.DimGray;
-            this.lblTextoContactos.Location = new System.Drawing.Point(80, 55);
-            this.lblTextoContactos.Name = "lblTextoContactos";
-            this.lblTextoContactos.Size = new System.Drawing.Size(200, 54);
-            this.lblTextoContactos.TabIndex = 2;
-            this.lblTextoContactos.Text = "Contactos";
-            // 
-            // pnlTarjetaFavoritos
-            // 
-            this.pnlTarjetaFavoritos.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pnlTarjetaFavoritos.Controls.Add(this.lblTextoFavoritos);
-            this.pnlTarjetaFavoritos.Controls.Add(this.lblCantidadFavoritos);
-            this.pnlTarjetaFavoritos.Controls.Add(this.picTarjetaFavoritos);
-            this.pnlTarjetaFavoritos.Location = new System.Drawing.Point(225, 0);
-            this.pnlTarjetaFavoritos.Margin = new System.Windows.Forms.Padding(0, 0, 15, 0);
-            this.pnlTarjetaFavoritos.Name = "pnlTarjetaFavoritos";
-            this.pnlTarjetaFavoritos.Size = new System.Drawing.Size(210, 105);
-            this.pnlTarjetaFavoritos.TabIndex = 1;
-            // 
-            // picTarjetaFavoritos
-            // 
-            this.picTarjetaFavoritos.BackColor = System.Drawing.Color.Transparent;
-            this.picTarjetaFavoritos.Location = new System.Drawing.Point(18, 20);
-            this.picTarjetaFavoritos.Name = "picTarjetaFavoritos";
-            this.picTarjetaFavoritos.Size = new System.Drawing.Size(42, 42);
-            this.picTarjetaFavoritos.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.picTarjetaFavoritos.TabIndex = 0;
-            this.picTarjetaFavoritos.TabStop = false;
-            // 
-            // lblCantidadFavoritos
-            // 
-            this.lblCantidadFavoritos.AutoSize = true;
-            this.lblCantidadFavoritos.BackColor = System.Drawing.Color.Transparent;
-            this.lblCantidadFavoritos.Font = new System.Drawing.Font("Segoe UI", 20F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCantidadFavoritos.Location = new System.Drawing.Point(78, 16);
-            this.lblCantidadFavoritos.Name = "lblCantidadFavoritos";
-            this.lblCantidadFavoritos.Size = new System.Drawing.Size(91, 106);
-            this.lblCantidadFavoritos.TabIndex = 1;
-            this.lblCantidadFavoritos.Text = "0";
-            // 
-            // lblTextoFavoritos
-            // 
-            this.lblTextoFavoritos.AutoSize = true;
-            this.lblTextoFavoritos.BackColor = System.Drawing.Color.Transparent;
-            this.lblTextoFavoritos.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTextoFavoritos.ForeColor = System.Drawing.Color.DimGray;
-            this.lblTextoFavoritos.Location = new System.Drawing.Point(80, 55);
-            this.lblTextoFavoritos.Name = "lblTextoFavoritos";
-            this.lblTextoFavoritos.Size = new System.Drawing.Size(182, 54);
-            this.lblTextoFavoritos.TabIndex = 2;
-            this.lblTextoFavoritos.Text = "Favoritos";
-            // 
-            // pnlTarjetaCategorias
-            // 
-            this.pnlTarjetaCategorias.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pnlTarjetaCategorias.Controls.Add(this.lblTextoCategorias);
-            this.pnlTarjetaCategorias.Controls.Add(this.lblCantidadCategorias);
-            this.pnlTarjetaCategorias.Controls.Add(this.picTarjetaCategorias);
-            this.pnlTarjetaCategorias.Location = new System.Drawing.Point(450, 0);
-            this.pnlTarjetaCategorias.Margin = new System.Windows.Forms.Padding(0, 0, 15, 0);
-            this.pnlTarjetaCategorias.Name = "pnlTarjetaCategorias";
-            this.pnlTarjetaCategorias.Size = new System.Drawing.Size(210, 105);
-            this.pnlTarjetaCategorias.TabIndex = 2;
-            // 
-            // picTarjetaCategorias
-            // 
-            this.picTarjetaCategorias.BackColor = System.Drawing.Color.Transparent;
-            this.picTarjetaCategorias.Location = new System.Drawing.Point(18, 20);
-            this.picTarjetaCategorias.Name = "picTarjetaCategorias";
-            this.picTarjetaCategorias.Size = new System.Drawing.Size(42, 42);
-            this.picTarjetaCategorias.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.picTarjetaCategorias.TabIndex = 0;
-            this.picTarjetaCategorias.TabStop = false;
-            // 
-            // lblCantidadCategorias
-            // 
-            this.lblCantidadCategorias.AutoSize = true;
-            this.lblCantidadCategorias.BackColor = System.Drawing.Color.Transparent;
-            this.lblCantidadCategorias.Font = new System.Drawing.Font("Segoe UI", 20F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCantidadCategorias.Location = new System.Drawing.Point(78, 16);
-            this.lblCantidadCategorias.Name = "lblCantidadCategorias";
-            this.lblCantidadCategorias.Size = new System.Drawing.Size(91, 106);
-            this.lblCantidadCategorias.TabIndex = 1;
-            this.lblCantidadCategorias.Text = "0";
-            // 
-            // lblTextoCategorias
-            // 
-            this.lblTextoCategorias.AutoSize = true;
-            this.lblTextoCategorias.BackColor = System.Drawing.Color.Transparent;
-            this.lblTextoCategorias.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTextoCategorias.ForeColor = System.Drawing.Color.DimGray;
-            this.lblTextoCategorias.Location = new System.Drawing.Point(80, 55);
-            this.lblTextoCategorias.Name = "lblTextoCategorias";
-            this.lblTextoCategorias.Size = new System.Drawing.Size(211, 54);
-            this.lblTextoCategorias.TabIndex = 2;
-            this.lblTextoCategorias.Text = "Categorías";
-            // 
-            // pnlTarjetaNotas
-            // 
-            this.pnlTarjetaNotas.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pnlTarjetaNotas.Controls.Add(this.lblTextoNotas);
-            this.pnlTarjetaNotas.Controls.Add(this.lblCantidadNotas);
-            this.pnlTarjetaNotas.Controls.Add(this.picTarjetaNotas);
-            this.pnlTarjetaNotas.Location = new System.Drawing.Point(675, 0);
-            this.pnlTarjetaNotas.Margin = new System.Windows.Forms.Padding(0, 0, 15, 0);
-            this.pnlTarjetaNotas.Name = "pnlTarjetaNotas";
-            this.pnlTarjetaNotas.Size = new System.Drawing.Size(210, 105);
-            this.pnlTarjetaNotas.TabIndex = 3;
-            // 
-            // picTarjetaNotas
-            // 
-            this.picTarjetaNotas.BackColor = System.Drawing.Color.Transparent;
-            this.picTarjetaNotas.Location = new System.Drawing.Point(18, 20);
-            this.picTarjetaNotas.Name = "picTarjetaNotas";
-            this.picTarjetaNotas.Size = new System.Drawing.Size(42, 42);
-            this.picTarjetaNotas.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.picTarjetaNotas.TabIndex = 0;
-            this.picTarjetaNotas.TabStop = false;
-            // 
-            // lblCantidadNotas
-            // 
-            this.lblCantidadNotas.AutoSize = true;
-            this.lblCantidadNotas.BackColor = System.Drawing.Color.Transparent;
-            this.lblCantidadNotas.Font = new System.Drawing.Font("Segoe UI", 20F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCantidadNotas.Location = new System.Drawing.Point(78, 16);
-            this.lblCantidadNotas.Name = "lblCantidadNotas";
-            this.lblCantidadNotas.Size = new System.Drawing.Size(91, 106);
-            this.lblCantidadNotas.TabIndex = 1;
-            this.lblCantidadNotas.Text = "0";
-            // 
-            // lblTextoNotas
-            // 
-            this.lblTextoNotas.AutoSize = true;
-            this.lblTextoNotas.BackColor = System.Drawing.Color.Transparent;
-            this.lblTextoNotas.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTextoNotas.ForeColor = System.Drawing.Color.DimGray;
-            this.lblTextoNotas.Location = new System.Drawing.Point(80, 55);
-            this.lblTextoNotas.Name = "lblTextoNotas";
-            this.lblTextoNotas.Size = new System.Drawing.Size(127, 54);
-            this.lblTextoNotas.TabIndex = 2;
-            this.lblTextoNotas.Text = "Notas";
             // 
             // pnlActividadReciente
             // 
@@ -792,17 +572,6 @@
             this.pnlActividadReciente.Name = "pnlActividadReciente";
             this.pnlActividadReciente.Size = new System.Drawing.Size(930, 320);
             this.pnlActividadReciente.TabIndex = 1;
-            // 
-            // lblActividadReciente
-            // 
-            this.lblActividadReciente.AutoSize = true;
-            this.lblActividadReciente.BackColor = System.Drawing.Color.Transparent;
-            this.lblActividadReciente.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
-            this.lblActividadReciente.Location = new System.Drawing.Point(0, 15);
-            this.lblActividadReciente.Name = "lblActividadReciente";
-            this.lblActividadReciente.Size = new System.Drawing.Size(472, 70);
-            this.lblActividadReciente.TabIndex = 0;
-            this.lblActividadReciente.Text = "Actividad reciente";
             // 
             // dgvActividadReciente
             // 
@@ -865,6 +634,284 @@
             this.colFechaActividad.Name = "colFechaActividad";
             this.colFechaActividad.ReadOnly = true;
             // 
+            // lblActividadReciente
+            // 
+            this.lblActividadReciente.AutoSize = true;
+            this.lblActividadReciente.BackColor = System.Drawing.Color.Transparent;
+            this.lblActividadReciente.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
+            this.lblActividadReciente.Location = new System.Drawing.Point(0, 15);
+            this.lblActividadReciente.Name = "lblActividadReciente";
+            this.lblActividadReciente.Size = new System.Drawing.Size(472, 70);
+            this.lblActividadReciente.TabIndex = 0;
+            this.lblActividadReciente.Text = "Actividad reciente";
+            // 
+            // flpResumen
+            // 
+            this.flpResumen.Controls.Add(this.pnlTarjetaContactos);
+            this.flpResumen.Controls.Add(this.pnlTarjetaFavoritos);
+            this.flpResumen.Controls.Add(this.pnlTarjetaCategorias);
+            this.flpResumen.Controls.Add(this.pnlTarjetaNotas);
+            this.flpResumen.Dock = System.Windows.Forms.DockStyle.Top;
+            this.flpResumen.Location = new System.Drawing.Point(25, 25);
+            this.flpResumen.Name = "flpResumen";
+            this.flpResumen.Size = new System.Drawing.Size(930, 135);
+            this.flpResumen.TabIndex = 0;
+            this.flpResumen.WrapContents = false;
+            // 
+            // pnlTarjetaContactos
+            // 
+            this.pnlTarjetaContactos.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlTarjetaContactos.Controls.Add(this.lblTextoContactos);
+            this.pnlTarjetaContactos.Controls.Add(this.lblCantidadContactos);
+            this.pnlTarjetaContactos.Controls.Add(this.picTarjetaContactos);
+            this.pnlTarjetaContactos.Location = new System.Drawing.Point(0, 0);
+            this.pnlTarjetaContactos.Margin = new System.Windows.Forms.Padding(0, 0, 15, 0);
+            this.pnlTarjetaContactos.Name = "pnlTarjetaContactos";
+            this.pnlTarjetaContactos.Size = new System.Drawing.Size(210, 105);
+            this.pnlTarjetaContactos.TabIndex = 0;
+            // 
+            // lblTextoContactos
+            // 
+            this.lblTextoContactos.AutoSize = true;
+            this.lblTextoContactos.BackColor = System.Drawing.Color.Transparent;
+            this.lblTextoContactos.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTextoContactos.ForeColor = System.Drawing.Color.DimGray;
+            this.lblTextoContactos.Location = new System.Drawing.Point(80, 55);
+            this.lblTextoContactos.Name = "lblTextoContactos";
+            this.lblTextoContactos.Size = new System.Drawing.Size(200, 54);
+            this.lblTextoContactos.TabIndex = 2;
+            this.lblTextoContactos.Text = "Contactos";
+            // 
+            // lblCantidadContactos
+            // 
+            this.lblCantidadContactos.AutoSize = true;
+            this.lblCantidadContactos.BackColor = System.Drawing.Color.Transparent;
+            this.lblCantidadContactos.Font = new System.Drawing.Font("Segoe UI", 20F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCantidadContactos.Location = new System.Drawing.Point(78, 16);
+            this.lblCantidadContactos.Name = "lblCantidadContactos";
+            this.lblCantidadContactos.Size = new System.Drawing.Size(91, 106);
+            this.lblCantidadContactos.TabIndex = 1;
+            this.lblCantidadContactos.Text = "0";
+            // 
+            // picTarjetaContactos
+            // 
+            this.picTarjetaContactos.BackColor = System.Drawing.Color.Transparent;
+            this.picTarjetaContactos.Location = new System.Drawing.Point(18, 20);
+            this.picTarjetaContactos.Name = "picTarjetaContactos";
+            this.picTarjetaContactos.Size = new System.Drawing.Size(42, 42);
+            this.picTarjetaContactos.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.picTarjetaContactos.TabIndex = 0;
+            this.picTarjetaContactos.TabStop = false;
+            // 
+            // pnlTarjetaFavoritos
+            // 
+            this.pnlTarjetaFavoritos.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlTarjetaFavoritos.Controls.Add(this.lblTextoFavoritos);
+            this.pnlTarjetaFavoritos.Controls.Add(this.lblCantidadFavoritos);
+            this.pnlTarjetaFavoritos.Controls.Add(this.picTarjetaFavoritos);
+            this.pnlTarjetaFavoritos.Location = new System.Drawing.Point(225, 0);
+            this.pnlTarjetaFavoritos.Margin = new System.Windows.Forms.Padding(0, 0, 15, 0);
+            this.pnlTarjetaFavoritos.Name = "pnlTarjetaFavoritos";
+            this.pnlTarjetaFavoritos.Size = new System.Drawing.Size(210, 105);
+            this.pnlTarjetaFavoritos.TabIndex = 1;
+            // 
+            // lblTextoFavoritos
+            // 
+            this.lblTextoFavoritos.AutoSize = true;
+            this.lblTextoFavoritos.BackColor = System.Drawing.Color.Transparent;
+            this.lblTextoFavoritos.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTextoFavoritos.ForeColor = System.Drawing.Color.DimGray;
+            this.lblTextoFavoritos.Location = new System.Drawing.Point(80, 55);
+            this.lblTextoFavoritos.Name = "lblTextoFavoritos";
+            this.lblTextoFavoritos.Size = new System.Drawing.Size(182, 54);
+            this.lblTextoFavoritos.TabIndex = 2;
+            this.lblTextoFavoritos.Text = "Favoritos";
+            // 
+            // lblCantidadFavoritos
+            // 
+            this.lblCantidadFavoritos.AutoSize = true;
+            this.lblCantidadFavoritos.BackColor = System.Drawing.Color.Transparent;
+            this.lblCantidadFavoritos.Font = new System.Drawing.Font("Segoe UI", 20F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCantidadFavoritos.Location = new System.Drawing.Point(78, 16);
+            this.lblCantidadFavoritos.Name = "lblCantidadFavoritos";
+            this.lblCantidadFavoritos.Size = new System.Drawing.Size(91, 106);
+            this.lblCantidadFavoritos.TabIndex = 1;
+            this.lblCantidadFavoritos.Text = "0";
+            // 
+            // picTarjetaFavoritos
+            // 
+            this.picTarjetaFavoritos.BackColor = System.Drawing.Color.Transparent;
+            this.picTarjetaFavoritos.Location = new System.Drawing.Point(18, 20);
+            this.picTarjetaFavoritos.Name = "picTarjetaFavoritos";
+            this.picTarjetaFavoritos.Size = new System.Drawing.Size(42, 42);
+            this.picTarjetaFavoritos.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.picTarjetaFavoritos.TabIndex = 0;
+            this.picTarjetaFavoritos.TabStop = false;
+            // 
+            // pnlTarjetaCategorias
+            // 
+            this.pnlTarjetaCategorias.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlTarjetaCategorias.Controls.Add(this.lblTextoCategorias);
+            this.pnlTarjetaCategorias.Controls.Add(this.lblCantidadCategorias);
+            this.pnlTarjetaCategorias.Controls.Add(this.picTarjetaCategorias);
+            this.pnlTarjetaCategorias.Location = new System.Drawing.Point(450, 0);
+            this.pnlTarjetaCategorias.Margin = new System.Windows.Forms.Padding(0, 0, 15, 0);
+            this.pnlTarjetaCategorias.Name = "pnlTarjetaCategorias";
+            this.pnlTarjetaCategorias.Size = new System.Drawing.Size(210, 105);
+            this.pnlTarjetaCategorias.TabIndex = 2;
+            // 
+            // lblTextoCategorias
+            // 
+            this.lblTextoCategorias.AutoSize = true;
+            this.lblTextoCategorias.BackColor = System.Drawing.Color.Transparent;
+            this.lblTextoCategorias.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTextoCategorias.ForeColor = System.Drawing.Color.DimGray;
+            this.lblTextoCategorias.Location = new System.Drawing.Point(80, 55);
+            this.lblTextoCategorias.Name = "lblTextoCategorias";
+            this.lblTextoCategorias.Size = new System.Drawing.Size(211, 54);
+            this.lblTextoCategorias.TabIndex = 2;
+            this.lblTextoCategorias.Text = "Categorías";
+            // 
+            // lblCantidadCategorias
+            // 
+            this.lblCantidadCategorias.AutoSize = true;
+            this.lblCantidadCategorias.BackColor = System.Drawing.Color.Transparent;
+            this.lblCantidadCategorias.Font = new System.Drawing.Font("Segoe UI", 20F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCantidadCategorias.Location = new System.Drawing.Point(78, 16);
+            this.lblCantidadCategorias.Name = "lblCantidadCategorias";
+            this.lblCantidadCategorias.Size = new System.Drawing.Size(91, 106);
+            this.lblCantidadCategorias.TabIndex = 1;
+            this.lblCantidadCategorias.Text = "0";
+            // 
+            // picTarjetaCategorias
+            // 
+            this.picTarjetaCategorias.BackColor = System.Drawing.Color.Transparent;
+            this.picTarjetaCategorias.Location = new System.Drawing.Point(18, 20);
+            this.picTarjetaCategorias.Name = "picTarjetaCategorias";
+            this.picTarjetaCategorias.Size = new System.Drawing.Size(42, 42);
+            this.picTarjetaCategorias.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.picTarjetaCategorias.TabIndex = 0;
+            this.picTarjetaCategorias.TabStop = false;
+            // 
+            // pnlTarjetaNotas
+            // 
+            this.pnlTarjetaNotas.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlTarjetaNotas.Controls.Add(this.lblTextoNotas);
+            this.pnlTarjetaNotas.Controls.Add(this.lblCantidadNotas);
+            this.pnlTarjetaNotas.Controls.Add(this.picTarjetaNotas);
+            this.pnlTarjetaNotas.Location = new System.Drawing.Point(675, 0);
+            this.pnlTarjetaNotas.Margin = new System.Windows.Forms.Padding(0, 0, 15, 0);
+            this.pnlTarjetaNotas.Name = "pnlTarjetaNotas";
+            this.pnlTarjetaNotas.Size = new System.Drawing.Size(210, 105);
+            this.pnlTarjetaNotas.TabIndex = 3;
+            // 
+            // lblTextoNotas
+            // 
+            this.lblTextoNotas.AutoSize = true;
+            this.lblTextoNotas.BackColor = System.Drawing.Color.Transparent;
+            this.lblTextoNotas.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTextoNotas.ForeColor = System.Drawing.Color.DimGray;
+            this.lblTextoNotas.Location = new System.Drawing.Point(80, 55);
+            this.lblTextoNotas.Name = "lblTextoNotas";
+            this.lblTextoNotas.Size = new System.Drawing.Size(127, 54);
+            this.lblTextoNotas.TabIndex = 2;
+            this.lblTextoNotas.Text = "Notas";
+            // 
+            // lblCantidadNotas
+            // 
+            this.lblCantidadNotas.AutoSize = true;
+            this.lblCantidadNotas.BackColor = System.Drawing.Color.Transparent;
+            this.lblCantidadNotas.Font = new System.Drawing.Font("Segoe UI", 20F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCantidadNotas.Location = new System.Drawing.Point(78, 16);
+            this.lblCantidadNotas.Name = "lblCantidadNotas";
+            this.lblCantidadNotas.Size = new System.Drawing.Size(91, 106);
+            this.lblCantidadNotas.TabIndex = 1;
+            this.lblCantidadNotas.Text = "0";
+            // 
+            // picTarjetaNotas
+            // 
+            this.picTarjetaNotas.BackColor = System.Drawing.Color.Transparent;
+            this.picTarjetaNotas.Location = new System.Drawing.Point(18, 20);
+            this.picTarjetaNotas.Name = "picTarjetaNotas";
+            this.picTarjetaNotas.Size = new System.Drawing.Size(42, 42);
+            this.picTarjetaNotas.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.picTarjetaNotas.TabIndex = 0;
+            this.picTarjetaNotas.TabStop = false;
+            // 
+            // pnlEncabezadoContenido
+            // 
+            this.pnlEncabezadoContenido.Controls.Add(this.lblDescripcionSeccion);
+            this.pnlEncabezadoContenido.Controls.Add(this.lblTituloSeccion);
+            this.pnlEncabezadoContenido.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlEncabezadoContenido.Location = new System.Drawing.Point(0, 0);
+            this.pnlEncabezadoContenido.Name = "pnlEncabezadoContenido";
+            this.pnlEncabezadoContenido.Padding = new System.Windows.Forms.Padding(25, 15, 25, 10);
+            this.pnlEncabezadoContenido.Size = new System.Drawing.Size(980, 85);
+            this.pnlEncabezadoContenido.TabIndex = 0;
+            // 
+            // lblDescripcionSeccion
+            // 
+            this.lblDescripcionSeccion.AutoSize = true;
+            this.lblDescripcionSeccion.BackColor = System.Drawing.Color.Transparent;
+            this.lblDescripcionSeccion.ForeColor = System.Drawing.Color.DimGray;
+            this.lblDescripcionSeccion.Location = new System.Drawing.Point(27, 50);
+            this.lblDescripcionSeccion.Name = "lblDescripcionSeccion";
+            this.lblDescripcionSeccion.Size = new System.Drawing.Size(754, 52);
+            this.lblDescripcionSeccion.TabIndex = 1;
+            this.lblDescripcionSeccion.Text = "Resumen general de tu agenda electrónica";
+            // 
+            // lblTituloSeccion
+            // 
+            this.lblTituloSeccion.AutoSize = true;
+            this.lblTituloSeccion.BackColor = System.Drawing.Color.Transparent;
+            this.lblTituloSeccion.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTituloSeccion.Location = new System.Drawing.Point(25, 16);
+            this.lblTituloSeccion.Name = "lblTituloSeccion";
+            this.lblTituloSeccion.Size = new System.Drawing.Size(226, 96);
+            this.lblTituloSeccion.TabIndex = 0;
+            this.lblTituloSeccion.Text = "Inicio";
+            // 
+            // pnlBusquedaRapida
+            // 
+            this.pnlBusquedaRapida.Controls.Add(this.btnBusquedaRapida);
+            this.pnlBusquedaRapida.Controls.Add(this.txtBusquedaRapida);
+            this.pnlBusquedaRapida.Controls.Add(this.lblBusquedaRapida);
+            this.pnlBusquedaRapida.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlBusquedaRapida.Location = new System.Drawing.Point(25, 480);
+            this.pnlBusquedaRapida.Name = "pnlBusquedaRapida";
+            this.pnlBusquedaRapida.Padding = new System.Windows.Forms.Padding(0, 15, 0, 0);
+            this.pnlBusquedaRapida.Size = new System.Drawing.Size(930, 90);
+            this.pnlBusquedaRapida.TabIndex = 2;
+            // 
+            // lblBusquedaRapida
+            // 
+            this.lblBusquedaRapida.AutoSize = true;
+            this.lblBusquedaRapida.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
+            this.lblBusquedaRapida.Location = new System.Drawing.Point(0, 0);
+            this.lblBusquedaRapida.Name = "lblBusquedaRapida";
+            this.lblBusquedaRapida.Size = new System.Drawing.Size(438, 70);
+            this.lblBusquedaRapida.TabIndex = 0;
+            this.lblBusquedaRapida.Text = "Búsqueda rápida";
+            // 
+            // txtBusquedaRapida
+            // 
+            this.txtBusquedaRapida.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtBusquedaRapida.Location = new System.Drawing.Point(0, 40);
+            this.txtBusquedaRapida.Name = "txtBusquedaRapida";
+            this.txtBusquedaRapida.Size = new System.Drawing.Size(320, 61);
+            this.txtBusquedaRapida.TabIndex = 1;
+            // 
+            // btnBusquedaRapida
+            // 
+            this.btnBusquedaRapida.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnBusquedaRapida.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnBusquedaRapida.Location = new System.Drawing.Point(335, 38);
+            this.btnBusquedaRapida.Name = "btnBusquedaRapida";
+            this.btnBusquedaRapida.Size = new System.Drawing.Size(110, 35);
+            this.btnBusquedaRapida.TabIndex = 2;
+            this.btnBusquedaRapida.Text = "Buscar";
+            this.btnBusquedaRapida.UseVisualStyleBackColor = true;
+            // 
             // frmPrincipal
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(22F, 52F);
@@ -917,9 +964,10 @@
             ((System.ComponentModel.ISupportInitialize)(this.picLogoMenu)).EndInit();
             this.pnlContenido.ResumeLayout(false);
             this.pnlVistaInicio.ResumeLayout(false);
+            this.pnlActividadReciente.ResumeLayout(false);
+            this.pnlActividadReciente.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvActividadReciente)).EndInit();
             this.flpResumen.ResumeLayout(false);
-            this.pnlEncabezadoContenido.ResumeLayout(false);
-            this.pnlEncabezadoContenido.PerformLayout();
             this.pnlTarjetaContactos.ResumeLayout(false);
             this.pnlTarjetaContactos.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picTarjetaContactos)).EndInit();
@@ -932,9 +980,10 @@
             this.pnlTarjetaNotas.ResumeLayout(false);
             this.pnlTarjetaNotas.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picTarjetaNotas)).EndInit();
-            this.pnlActividadReciente.ResumeLayout(false);
-            this.pnlActividadReciente.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvActividadReciente)).EndInit();
+            this.pnlEncabezadoContenido.ResumeLayout(false);
+            this.pnlEncabezadoContenido.PerformLayout();
+            this.pnlBusquedaRapida.ResumeLayout(false);
+            this.pnlBusquedaRapida.PerformLayout();
             this.ResumeLayout(false);
 
         }
@@ -1002,6 +1051,10 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn colTipoActividad;
         private System.Windows.Forms.DataGridViewTextBoxColumn colDescripcionActividad;
         private System.Windows.Forms.DataGridViewTextBoxColumn colFechaActividad;
+        private System.Windows.Forms.Panel pnlBusquedaRapida;
+        private System.Windows.Forms.Label lblBusquedaRapida;
+        private System.Windows.Forms.Button btnBusquedaRapida;
+        private System.Windows.Forms.TextBox txtBusquedaRapida;
     }
 }
 

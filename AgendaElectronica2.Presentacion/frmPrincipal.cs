@@ -377,6 +377,18 @@ namespace AgendaElectronica2.Presentacion
 
             dgvActividadReciente.GridColor =
                 PaletaColores.CremaClaro;
+
+            lblBusquedaRapida.ForeColor =
+                PaletaColores.TurquesaOscuro;
+
+            btnBusquedaRapida.BackColor =
+                PaletaColores.TurquesaOscuro;
+
+            btnBusquedaRapida.ForeColor =
+                Color.White;
+
+            btnBusquedaRapida.FlatAppearance.BorderSize =
+                0;
         }
 
         private void ActualizarIconoMaximizar()
