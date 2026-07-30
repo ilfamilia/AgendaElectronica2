@@ -29,24 +29,24 @@
         private void InitializeComponent()
         {
             this.pnlBarraSuperior = new System.Windows.Forms.Panel();
+            this.pnlBotonesVentana = new System.Windows.Forms.Panel();
+            this.pnlCerrar = new System.Windows.Forms.Panel();
+            this.picCerrar = new System.Windows.Forms.PictureBox();
+            this.pnlMaximizar = new System.Windows.Forms.Panel();
+            this.picMaximizar = new System.Windows.Forms.PictureBox();
+            this.pnlMinimizar = new System.Windows.Forms.Panel();
+            this.picMinimizar = new System.Windows.Forms.PictureBox();
             this.lblTituloAplicacion = new System.Windows.Forms.Label();
             this.pnlMenuLateral = new System.Windows.Forms.Panel();
             this.pnlContenido = new System.Windows.Forms.Panel();
-            this.pnlBotonesVentana = new System.Windows.Forms.Panel();
-            this.pnlMinimizar = new System.Windows.Forms.Panel();
-            this.pnlMaximizar = new System.Windows.Forms.Panel();
-            this.pnlCerrar = new System.Windows.Forms.Panel();
-            this.picMinimizar = new System.Windows.Forms.PictureBox();
-            this.picMaximizar = new System.Windows.Forms.PictureBox();
-            this.picCerrar = new System.Windows.Forms.PictureBox();
             this.pnlBarraSuperior.SuspendLayout();
             this.pnlBotonesVentana.SuspendLayout();
-            this.pnlMinimizar.SuspendLayout();
-            this.pnlMaximizar.SuspendLayout();
             this.pnlCerrar.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.picMinimizar)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.picMaximizar)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.picCerrar)).BeginInit();
+            this.pnlMaximizar.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picMaximizar)).BeginInit();
+            this.pnlMinimizar.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picMinimizar)).BeginInit();
             this.SuspendLayout();
             // 
             // pnlBarraSuperior
@@ -58,6 +58,101 @@
             this.pnlBarraSuperior.Name = "pnlBarraSuperior";
             this.pnlBarraSuperior.Size = new System.Drawing.Size(1200, 70);
             this.pnlBarraSuperior.TabIndex = 0;
+            // 
+            // pnlBotonesVentana
+            // 
+            this.pnlBotonesVentana.Controls.Add(this.pnlCerrar);
+            this.pnlBotonesVentana.Controls.Add(this.pnlMaximizar);
+            this.pnlBotonesVentana.Controls.Add(this.pnlMinimizar);
+            this.pnlBotonesVentana.Dock = System.Windows.Forms.DockStyle.Right;
+            this.pnlBotonesVentana.Location = new System.Drawing.Point(1050, 0);
+            this.pnlBotonesVentana.Name = "pnlBotonesVentana";
+            this.pnlBotonesVentana.Size = new System.Drawing.Size(150, 70);
+            this.pnlBotonesVentana.TabIndex = 1;
+            // 
+            // pnlCerrar
+            // 
+            this.pnlCerrar.Controls.Add(this.picCerrar);
+            this.pnlCerrar.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.pnlCerrar.Dock = System.Windows.Forms.DockStyle.Left;
+            this.pnlCerrar.Location = new System.Drawing.Point(100, 0);
+            this.pnlCerrar.Name = "pnlCerrar";
+            this.pnlCerrar.Padding = new System.Windows.Forms.Padding(13, 23, 13, 23);
+            this.pnlCerrar.Size = new System.Drawing.Size(50, 70);
+            this.pnlCerrar.TabIndex = 2;
+            this.pnlCerrar.Click += new System.EventHandler(this.picCerrar_Click);
+            this.pnlCerrar.MouseEnter += new System.EventHandler(this.pnlCerrar_MouseEnter);
+            this.pnlCerrar.MouseLeave += new System.EventHandler(this.pnlBotonVentana_MouseLeave);
+            // 
+            // picCerrar
+            // 
+            this.picCerrar.BackColor = System.Drawing.Color.Transparent;
+            this.picCerrar.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.picCerrar.Location = new System.Drawing.Point(13, 23);
+            this.picCerrar.Name = "picCerrar";
+            this.picCerrar.Size = new System.Drawing.Size(24, 24);
+            this.picCerrar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.picCerrar.TabIndex = 0;
+            this.picCerrar.TabStop = false;
+            this.picCerrar.Click += new System.EventHandler(this.picCerrar_Click);
+            this.picCerrar.MouseEnter += new System.EventHandler(this.picCerrar_MouseEnter);
+            this.picCerrar.MouseLeave += new System.EventHandler(this.picCerrar_MouseLeave);
+            // 
+            // pnlMaximizar
+            // 
+            this.pnlMaximizar.Controls.Add(this.picMaximizar);
+            this.pnlMaximizar.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.pnlMaximizar.Dock = System.Windows.Forms.DockStyle.Left;
+            this.pnlMaximizar.Location = new System.Drawing.Point(50, 0);
+            this.pnlMaximizar.Name = "pnlMaximizar";
+            this.pnlMaximizar.Padding = new System.Windows.Forms.Padding(13, 23, 13, 23);
+            this.pnlMaximizar.Size = new System.Drawing.Size(50, 70);
+            this.pnlMaximizar.TabIndex = 1;
+            this.pnlMaximizar.Click += new System.EventHandler(this.picMaximizar_Click);
+            this.pnlMaximizar.MouseEnter += new System.EventHandler(this.pnlBotonVentana_MouseEnter);
+            this.pnlMaximizar.MouseLeave += new System.EventHandler(this.pnlBotonVentana_MouseLeave);
+            // 
+            // picMaximizar
+            // 
+            this.picMaximizar.BackColor = System.Drawing.Color.Transparent;
+            this.picMaximizar.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.picMaximizar.Location = new System.Drawing.Point(13, 23);
+            this.picMaximizar.Name = "picMaximizar";
+            this.picMaximizar.Size = new System.Drawing.Size(24, 24);
+            this.picMaximizar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.picMaximizar.TabIndex = 0;
+            this.picMaximizar.TabStop = false;
+            this.picMaximizar.Click += new System.EventHandler(this.picMaximizar_Click);
+            this.picMaximizar.MouseEnter += new System.EventHandler(this.picMaximizar_MouseEnter);
+            this.picMaximizar.MouseLeave += new System.EventHandler(this.picMaximizar_MouseLeave);
+            // 
+            // pnlMinimizar
+            // 
+            this.pnlMinimizar.Controls.Add(this.picMinimizar);
+            this.pnlMinimizar.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.pnlMinimizar.Dock = System.Windows.Forms.DockStyle.Left;
+            this.pnlMinimizar.Location = new System.Drawing.Point(0, 0);
+            this.pnlMinimizar.Name = "pnlMinimizar";
+            this.pnlMinimizar.Padding = new System.Windows.Forms.Padding(13, 23, 13, 23);
+            this.pnlMinimizar.Size = new System.Drawing.Size(50, 70);
+            this.pnlMinimizar.TabIndex = 0;
+            this.pnlMinimizar.Click += new System.EventHandler(this.picMinimizar_Click);
+            this.pnlMinimizar.MouseEnter += new System.EventHandler(this.pnlBotonVentana_MouseEnter);
+            this.pnlMinimizar.MouseLeave += new System.EventHandler(this.pnlBotonVentana_MouseLeave);
+            // 
+            // picMinimizar
+            // 
+            this.picMinimizar.BackColor = System.Drawing.Color.Transparent;
+            this.picMinimizar.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.picMinimizar.Location = new System.Drawing.Point(13, 23);
+            this.picMinimizar.Name = "picMinimizar";
+            this.picMinimizar.Size = new System.Drawing.Size(24, 24);
+            this.picMinimizar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.picMinimizar.TabIndex = 0;
+            this.picMinimizar.TabStop = false;
+            this.picMinimizar.Click += new System.EventHandler(this.picMinimizar_Click);
+            this.picMinimizar.MouseEnter += new System.EventHandler(this.picMinimizar_MouseEnter);
+            this.picMinimizar.MouseLeave += new System.EventHandler(this.picMinimizar_MouseLeave);
             // 
             // lblTituloAplicacion
             // 
@@ -87,89 +182,6 @@
             this.pnlContenido.Size = new System.Drawing.Size(980, 650);
             this.pnlContenido.TabIndex = 2;
             // 
-            // pnlBotonesVentana
-            // 
-            this.pnlBotonesVentana.Controls.Add(this.pnlCerrar);
-            this.pnlBotonesVentana.Controls.Add(this.pnlMaximizar);
-            this.pnlBotonesVentana.Controls.Add(this.pnlMinimizar);
-            this.pnlBotonesVentana.Dock = System.Windows.Forms.DockStyle.Right;
-            this.pnlBotonesVentana.Location = new System.Drawing.Point(1050, 0);
-            this.pnlBotonesVentana.Name = "pnlBotonesVentana";
-            this.pnlBotonesVentana.Size = new System.Drawing.Size(150, 70);
-            this.pnlBotonesVentana.TabIndex = 1;
-            // 
-            // pnlMinimizar
-            // 
-            this.pnlMinimizar.Controls.Add(this.picMinimizar);
-            this.pnlMinimizar.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.pnlMinimizar.Dock = System.Windows.Forms.DockStyle.Left;
-            this.pnlMinimizar.Location = new System.Drawing.Point(0, 0);
-            this.pnlMinimizar.Name = "pnlMinimizar";
-            this.pnlMinimizar.Padding = new System.Windows.Forms.Padding(13, 23, 13, 23);
-            this.pnlMinimizar.Size = new System.Drawing.Size(50, 70);
-            this.pnlMinimizar.TabIndex = 0;
-            this.pnlMinimizar.Click += new System.EventHandler(this.picMinimizar_Click);
-            // 
-            // pnlMaximizar
-            // 
-            this.pnlMaximizar.Controls.Add(this.picMaximizar);
-            this.pnlMaximizar.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.pnlMaximizar.Dock = System.Windows.Forms.DockStyle.Left;
-            this.pnlMaximizar.Location = new System.Drawing.Point(50, 0);
-            this.pnlMaximizar.Name = "pnlMaximizar";
-            this.pnlMaximizar.Padding = new System.Windows.Forms.Padding(13, 23, 13, 23);
-            this.pnlMaximizar.Size = new System.Drawing.Size(50, 70);
-            this.pnlMaximizar.TabIndex = 1;
-            this.pnlMaximizar.Click += new System.EventHandler(this.picMaximizar_Click);
-            // 
-            // pnlCerrar
-            // 
-            this.pnlCerrar.Controls.Add(this.picCerrar);
-            this.pnlCerrar.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.pnlCerrar.Dock = System.Windows.Forms.DockStyle.Left;
-            this.pnlCerrar.Location = new System.Drawing.Point(100, 0);
-            this.pnlCerrar.Name = "pnlCerrar";
-            this.pnlCerrar.Padding = new System.Windows.Forms.Padding(13, 23, 13, 23);
-            this.pnlCerrar.Size = new System.Drawing.Size(50, 70);
-            this.pnlCerrar.TabIndex = 2;
-            this.pnlCerrar.Click += new System.EventHandler(this.picCerrar_Click);
-            // 
-            // picMinimizar
-            // 
-            this.picMinimizar.BackColor = System.Drawing.Color.Transparent;
-            this.picMinimizar.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.picMinimizar.Location = new System.Drawing.Point(13, 23);
-            this.picMinimizar.Name = "picMinimizar";
-            this.picMinimizar.Size = new System.Drawing.Size(24, 24);
-            this.picMinimizar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.picMinimizar.TabIndex = 0;
-            this.picMinimizar.TabStop = false;
-            this.picMinimizar.Click += new System.EventHandler(this.picMinimizar_Click);
-            // 
-            // picMaximizar
-            // 
-            this.picMaximizar.BackColor = System.Drawing.Color.Transparent;
-            this.picMaximizar.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.picMaximizar.Location = new System.Drawing.Point(13, 23);
-            this.picMaximizar.Name = "picMaximizar";
-            this.picMaximizar.Size = new System.Drawing.Size(24, 24);
-            this.picMaximizar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.picMaximizar.TabIndex = 0;
-            this.picMaximizar.TabStop = false;
-            this.picMaximizar.Click += new System.EventHandler(this.picMaximizar_Click);
-            // 
-            // picCerrar
-            // 
-            this.picCerrar.BackColor = System.Drawing.Color.Transparent;
-            this.picCerrar.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.picCerrar.Location = new System.Drawing.Point(13, 23);
-            this.picCerrar.Name = "picCerrar";
-            this.picCerrar.Size = new System.Drawing.Size(24, 24);
-            this.picCerrar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.picCerrar.TabIndex = 0;
-            this.picCerrar.TabStop = false;
-            this.picCerrar.Click += new System.EventHandler(this.picCerrar_Click);
-            // 
             // frmPrincipal
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(22F, 52F);
@@ -188,15 +200,16 @@
             this.Name = "frmPrincipal";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Agenda Electrónica";
+            this.SizeChanged += new System.EventHandler(this.frmPrincipal_SizeChanged);
             this.pnlBarraSuperior.ResumeLayout(false);
             this.pnlBarraSuperior.PerformLayout();
             this.pnlBotonesVentana.ResumeLayout(false);
-            this.pnlMinimizar.ResumeLayout(false);
-            this.pnlMaximizar.ResumeLayout(false);
             this.pnlCerrar.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.picMinimizar)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.picMaximizar)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.picCerrar)).EndInit();
+            this.pnlMaximizar.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.picMaximizar)).EndInit();
+            this.pnlMinimizar.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.picMinimizar)).EndInit();
             this.ResumeLayout(false);
 
         }

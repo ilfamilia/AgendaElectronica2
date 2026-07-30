@@ -45,8 +45,6 @@ namespace AgendaElectronica2.Presentacion
                 WindowState =
                     FormWindowState.Maximized;
             }
-
-            ActualizarIconoMaximizar();
         }
 
         private void picCerrar_Click(
@@ -54,6 +52,97 @@ namespace AgendaElectronica2.Presentacion
             EventArgs e)
         {
             Close();
+        }
+
+        private void frmPrincipal_SizeChanged(
+            object sender,
+            EventArgs e)
+        {
+            ActualizarIconoMaximizar();
+        }
+
+        private void pnlBotonVentana_MouseEnter(
+            object sender,
+            EventArgs e)
+        {
+            Panel panel =
+                sender as Panel;
+
+            if (panel != null)
+            {
+                panel.BackColor =
+                    PaletaColores.TurquesaClaro;
+            }
+        }
+
+        private void pnlBotonVentana_MouseLeave(
+            object sender,
+            EventArgs e)
+        {
+            Panel panel =
+                sender as Panel;
+
+            if (panel != null)
+            {
+                panel.BackColor =
+                    PaletaColores.TurquesaOscuro;
+            }
+        }
+
+        private void pnlCerrar_MouseEnter(
+            object sender,
+            EventArgs e)
+        {
+            pnlCerrar.BackColor =
+                PaletaColores.Terracota;
+        }
+
+        private void picMinimizar_MouseEnter(
+            object sender,
+            EventArgs e)
+        {
+            pnlMinimizar.BackColor =
+                PaletaColores.TurquesaClaro;
+        }
+
+        private void picMinimizar_MouseLeave(
+            object sender,
+            EventArgs e)
+        {
+            pnlMinimizar.BackColor =
+                PaletaColores.TurquesaOscuro;
+        }
+
+        private void picMaximizar_MouseEnter(
+            object sender,
+            EventArgs e)
+        {
+            pnlMaximizar.BackColor =
+                PaletaColores.TurquesaClaro;
+        }
+
+        private void picMaximizar_MouseLeave(
+            object sender,
+            EventArgs e)
+        {
+            pnlMaximizar.BackColor =
+                PaletaColores.TurquesaOscuro;
+        }
+
+        private void picCerrar_MouseEnter(
+            object sender,
+            EventArgs e)
+        {
+            pnlCerrar.BackColor =
+                PaletaColores.Terracota;
+        }
+
+        private void picCerrar_MouseLeave(
+            object sender,
+            EventArgs e)
+        {
+            pnlCerrar.BackColor =
+                PaletaColores.TurquesaOscuro;
         }
 
         private void AplicarEstilos()
