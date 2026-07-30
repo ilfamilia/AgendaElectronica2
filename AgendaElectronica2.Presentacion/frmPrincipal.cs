@@ -260,6 +260,9 @@ namespace AgendaElectronica2.Presentacion
             lblSubtituloMenu.ForeColor =
                 PaletaColores.CremaClaro;
 
+            lblTituloSeccion.ForeColor =
+                PaletaColores.TurquesaOscuro;
+
             picMinimizar.Image =
                 Iconos.Minimizar;
 

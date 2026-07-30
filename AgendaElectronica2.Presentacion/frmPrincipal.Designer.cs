@@ -61,6 +61,9 @@
             this.pnlOpcionConfiguracion = new System.Windows.Forms.Panel();
             this.picConfiguracion = new System.Windows.Forms.PictureBox();
             this.lblConfiguracion = new System.Windows.Forms.Label();
+            this.pnlEncabezadoContenido = new System.Windows.Forms.Panel();
+            this.lblTituloSeccion = new System.Windows.Forms.Label();
+            this.lblDescripcionSeccion = new System.Windows.Forms.Label();
             this.pnlBarraSuperior.SuspendLayout();
             this.pnlBotonesVentana.SuspendLayout();
             this.pnlCerrar.SuspendLayout();
@@ -72,6 +75,7 @@
             this.pnlMenuLateral.SuspendLayout();
             this.pnlEncabezadoMenu.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picLogoMenu)).BeginInit();
+            this.pnlContenido.SuspendLayout();
             this.pnlOpcionInicio.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picInicio)).BeginInit();
             this.pnlOpcionContactos.SuspendLayout();
@@ -84,6 +88,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.picAgregarContacto)).BeginInit();
             this.pnlOpcionConfiguracion.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picConfiguracion)).BeginInit();
+            this.pnlEncabezadoContenido.SuspendLayout();
             this.SuspendLayout();
             // 
             // pnlBarraSuperior
@@ -266,6 +271,7 @@
             // 
             // pnlContenido
             // 
+            this.pnlContenido.Controls.Add(this.pnlEncabezadoContenido);
             this.pnlContenido.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnlContenido.Location = new System.Drawing.Point(220, 70);
             this.pnlContenido.Name = "pnlContenido";
@@ -500,6 +506,39 @@
             this.lblConfiguracion.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
             this.lblConfiguracion.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
+            // pnlEncabezadoContenido
+            // 
+            this.pnlEncabezadoContenido.Controls.Add(this.lblDescripcionSeccion);
+            this.pnlEncabezadoContenido.Controls.Add(this.lblTituloSeccion);
+            this.pnlEncabezadoContenido.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlEncabezadoContenido.Location = new System.Drawing.Point(0, 0);
+            this.pnlEncabezadoContenido.Name = "pnlEncabezadoContenido";
+            this.pnlEncabezadoContenido.Padding = new System.Windows.Forms.Padding(25, 15, 25, 10);
+            this.pnlEncabezadoContenido.Size = new System.Drawing.Size(980, 85);
+            this.pnlEncabezadoContenido.TabIndex = 0;
+            // 
+            // lblTituloSeccion
+            // 
+            this.lblTituloSeccion.AutoSize = true;
+            this.lblTituloSeccion.BackColor = System.Drawing.Color.Transparent;
+            this.lblTituloSeccion.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTituloSeccion.Location = new System.Drawing.Point(25, 16);
+            this.lblTituloSeccion.Name = "lblTituloSeccion";
+            this.lblTituloSeccion.Size = new System.Drawing.Size(226, 96);
+            this.lblTituloSeccion.TabIndex = 0;
+            this.lblTituloSeccion.Text = "Inicio";
+            // 
+            // lblDescripcionSeccion
+            // 
+            this.lblDescripcionSeccion.AutoSize = true;
+            this.lblDescripcionSeccion.BackColor = System.Drawing.Color.Transparent;
+            this.lblDescripcionSeccion.ForeColor = System.Drawing.Color.DimGray;
+            this.lblDescripcionSeccion.Location = new System.Drawing.Point(27, 50);
+            this.lblDescripcionSeccion.Name = "lblDescripcionSeccion";
+            this.lblDescripcionSeccion.Size = new System.Drawing.Size(754, 52);
+            this.lblDescripcionSeccion.TabIndex = 1;
+            this.lblDescripcionSeccion.Text = "Resumen general de tu agenda electrónica";
+            // 
             // frmPrincipal
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(22F, 52F);
@@ -532,6 +571,7 @@
             this.pnlEncabezadoMenu.ResumeLayout(false);
             this.pnlEncabezadoMenu.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picLogoMenu)).EndInit();
+            this.pnlContenido.ResumeLayout(false);
             this.pnlOpcionInicio.ResumeLayout(false);
             this.pnlOpcionInicio.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picInicio)).EndInit();
@@ -550,6 +590,8 @@
             this.pnlOpcionConfiguracion.ResumeLayout(false);
             this.pnlOpcionConfiguracion.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picConfiguracion)).EndInit();
+            this.pnlEncabezadoContenido.ResumeLayout(false);
+            this.pnlEncabezadoContenido.PerformLayout();
             this.ResumeLayout(false);
 
         }
@@ -589,6 +631,9 @@
         private System.Windows.Forms.Panel pnlOpcionConfiguracion;
         private System.Windows.Forms.Label lblConfiguracion;
         private System.Windows.Forms.PictureBox picConfiguracion;
+        private System.Windows.Forms.Panel pnlEncabezadoContenido;
+        private System.Windows.Forms.Label lblTituloSeccion;
+        private System.Windows.Forms.Label lblDescripcionSeccion;
     }
 }
 
