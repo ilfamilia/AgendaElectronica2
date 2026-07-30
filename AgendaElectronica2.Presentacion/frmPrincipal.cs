@@ -213,6 +213,22 @@ namespace AgendaElectronica2.Presentacion
                 PaletaColores.TurquesaOscuro;
         }
 
+        private void pnlOpcionContactos_MouseEnter(
+            object sender,
+            EventArgs e)
+        {
+            pnlOpcionContactos.BackColor =
+                PaletaColores.TurquesaClaro;
+        }
+
+        private void pnlOpcionContactos_MouseLeave(
+            object sender,
+            EventArgs e)
+        {
+            pnlOpcionContactos.BackColor =
+                PaletaColores.TurquesaOscuro;
+        }
+
         private void AplicarEstilos()
         {
             BackColor =
@@ -244,6 +260,9 @@ namespace AgendaElectronica2.Presentacion
 
             picInicio.Image =
                 Iconos.Inicio;
+
+            picContactos.Image =
+                Iconos.Contacto;
         }
 
         private void ActualizarIconoMaximizar()
