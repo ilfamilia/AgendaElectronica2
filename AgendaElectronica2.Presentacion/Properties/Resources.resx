@@ -139,6 +139,9 @@
   <data name="iconoCategoria" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Recursos\Iconos\category.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="iconoCategoriaBlanco" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Recursos\Iconos\category-white.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="iconoCerrar" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Recursos\Iconos\close.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>

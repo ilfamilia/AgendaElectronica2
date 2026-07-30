@@ -52,6 +52,9 @@
             this.pnlOpcionFavoritos = new System.Windows.Forms.Panel();
             this.picFavoritos = new System.Windows.Forms.PictureBox();
             this.lblFavoritos = new System.Windows.Forms.Label();
+            this.pnlOpcionCategorias = new System.Windows.Forms.Panel();
+            this.picCategorias = new System.Windows.Forms.PictureBox();
+            this.lblCategorias = new System.Windows.Forms.Label();
             this.pnlBarraSuperior.SuspendLayout();
             this.pnlBotonesVentana.SuspendLayout();
             this.pnlCerrar.SuspendLayout();
@@ -69,6 +72,8 @@
             ((System.ComponentModel.ISupportInitialize)(this.picContactos)).BeginInit();
             this.pnlOpcionFavoritos.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picFavoritos)).BeginInit();
+            this.pnlOpcionCategorias.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picCategorias)).BeginInit();
             this.SuspendLayout();
             // 
             // pnlBarraSuperior
@@ -194,6 +199,7 @@
             // 
             // pnlMenuLateral
             // 
+            this.pnlMenuLateral.Controls.Add(this.pnlOpcionCategorias);
             this.pnlMenuLateral.Controls.Add(this.pnlOpcionFavoritos);
             this.pnlMenuLateral.Controls.Add(this.pnlOpcionContactos);
             this.pnlMenuLateral.Controls.Add(this.pnlOpcionInicio);
@@ -368,6 +374,44 @@
             this.lblFavoritos.MouseEnter += new System.EventHandler(this.pnlOpcionFavoritos_MouseEnter);
             this.lblFavoritos.MouseLeave += new System.EventHandler(this.pnlOpcionFavoritos_MouseLeave);
             // 
+            // pnlOpcionCategorias
+            // 
+            this.pnlOpcionCategorias.BackColor = System.Drawing.Color.Transparent;
+            this.pnlOpcionCategorias.Controls.Add(this.lblCategorias);
+            this.pnlOpcionCategorias.Controls.Add(this.picCategorias);
+            this.pnlOpcionCategorias.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.pnlOpcionCategorias.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlOpcionCategorias.Location = new System.Drawing.Point(0, 255);
+            this.pnlOpcionCategorias.Name = "pnlOpcionCategorias";
+            this.pnlOpcionCategorias.Size = new System.Drawing.Size(220, 55);
+            this.pnlOpcionCategorias.TabIndex = 4;
+            this.pnlOpcionCategorias.MouseEnter += new System.EventHandler(this.pnlOpcionCategorias_MouseEnter);
+            this.pnlOpcionCategorias.MouseLeave += new System.EventHandler(this.pnlOpcionCategorias_MouseLeave);
+            // 
+            // picCategorias
+            // 
+            this.picCategorias.Location = new System.Drawing.Point(22, 15);
+            this.picCategorias.Name = "picCategorias";
+            this.picCategorias.Size = new System.Drawing.Size(24, 24);
+            this.picCategorias.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.picCategorias.TabIndex = 0;
+            this.picCategorias.TabStop = false;
+            this.picCategorias.MouseEnter += new System.EventHandler(this.pnlOpcionCategorias_MouseEnter);
+            this.picCategorias.MouseLeave += new System.EventHandler(this.pnlOpcionCategorias_MouseLeave);
+            // 
+            // lblCategorias
+            // 
+            this.lblCategorias.AutoSize = true;
+            this.lblCategorias.Font = new System.Drawing.Font("Segoe UI", 10.5F);
+            this.lblCategorias.ForeColor = System.Drawing.Color.White;
+            this.lblCategorias.Location = new System.Drawing.Point(60, 17);
+            this.lblCategorias.Name = "lblCategorias";
+            this.lblCategorias.Size = new System.Drawing.Size(222, 57);
+            this.lblCategorias.TabIndex = 1;
+            this.lblCategorias.Text = "Categorías";
+            this.lblCategorias.MouseEnter += new System.EventHandler(this.pnlOpcionCategorias_MouseEnter);
+            this.lblCategorias.MouseLeave += new System.EventHandler(this.pnlOpcionCategorias_MouseLeave);
+            // 
             // frmPrincipal
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(22F, 52F);
@@ -409,6 +453,9 @@
             this.pnlOpcionFavoritos.ResumeLayout(false);
             this.pnlOpcionFavoritos.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picFavoritos)).EndInit();
+            this.pnlOpcionCategorias.ResumeLayout(false);
+            this.pnlOpcionCategorias.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picCategorias)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -439,6 +486,9 @@
         private System.Windows.Forms.Panel pnlOpcionFavoritos;
         private System.Windows.Forms.Label lblFavoritos;
         private System.Windows.Forms.PictureBox picFavoritos;
+        private System.Windows.Forms.Panel pnlOpcionCategorias;
+        private System.Windows.Forms.PictureBox picCategorias;
+        private System.Windows.Forms.Label lblCategorias;
     }
 }
 

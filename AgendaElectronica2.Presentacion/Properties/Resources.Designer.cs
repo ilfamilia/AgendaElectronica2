@@ -133,6 +133,16 @@ namespace AgendaElectronica2.Presentacion.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap iconoCategoriaBlanco {
+            get {
+                object obj = ResourceManager.GetObject("iconoCategoriaBlanco", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap iconoCerrar {
             get {
                 object obj = ResourceManager.GetObject("iconoCerrar", resourceCulture);

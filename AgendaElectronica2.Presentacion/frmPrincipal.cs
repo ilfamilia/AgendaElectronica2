@@ -245,6 +245,22 @@ namespace AgendaElectronica2.Presentacion
                 PaletaColores.TurquesaOscuro;
         }
 
+        private void pnlOpcionCategorias_MouseEnter(
+            object sender,
+            EventArgs e)
+        {
+            pnlOpcionCategorias.BackColor =
+                PaletaColores.TurquesaClaro;
+        }
+
+        private void pnlOpcionCategorias_MouseLeave(
+            object sender,
+            EventArgs e)
+        {
+            pnlOpcionCategorias.BackColor =
+                PaletaColores.TurquesaOscuro;
+        }
+
         private void AplicarEstilos()
         {
             BackColor =
@@ -282,6 +298,9 @@ namespace AgendaElectronica2.Presentacion
 
             picFavoritos.Image =
                 Iconos.Favorito;
+
+            picCategorias.Image =
+                Iconos.Categoria;
         }
 
         private void ActualizarIconoMaximizar()
