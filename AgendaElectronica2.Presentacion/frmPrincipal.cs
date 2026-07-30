@@ -263,6 +263,18 @@ namespace AgendaElectronica2.Presentacion
             lblTituloSeccion.ForeColor =
                 PaletaColores.TurquesaOscuro;
 
+            lblCantidadContactos.ForeColor =
+                PaletaColores.TurquesaOscuro;
+
+            lblCantidadFavoritos.ForeColor =
+                PaletaColores.AmarilloDorado;
+
+            lblCantidadCategorias.ForeColor =
+                PaletaColores.TurquesaClaro;
+
+            lblCantidadNotas.ForeColor =
+                PaletaColores.Terracota;
+
             picMinimizar.Image =
                 Iconos.Minimizar;
 
@@ -292,6 +304,18 @@ namespace AgendaElectronica2.Presentacion
 
             picConfiguracion.Image =
                 Iconos.Configuracion;
+
+            picTarjetaContactos.Image =
+                Iconos.Contacto;
+
+            picTarjetaFavoritos.Image =
+                Iconos.Favorito;
+
+            picTarjetaCategorias.Image =
+                Iconos.Categoria;
+
+            picTarjetaNotas.Image =
+                Iconos.Nota;
         }
 
         private void ActualizarIconoMaximizar()
