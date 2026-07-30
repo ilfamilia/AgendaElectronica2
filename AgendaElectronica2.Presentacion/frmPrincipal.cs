@@ -316,6 +316,67 @@ namespace AgendaElectronica2.Presentacion
 
             picTarjetaNotas.Image =
                 Iconos.Nota;
+
+            lblActividadReciente.ForeColor =
+                PaletaColores.TurquesaOscuro;
+
+            dgvActividadReciente.BorderStyle =
+                BorderStyle.None;
+
+            dgvActividadReciente.EnableHeadersVisualStyles =
+                false;
+
+            dgvActividadReciente.ColumnHeadersDefaultCellStyle
+                .BackColor =
+                    PaletaColores.TurquesaOscuro;
+
+            dgvActividadReciente.ColumnHeadersDefaultCellStyle
+                .ForeColor =
+                    Color.White;
+
+            dgvActividadReciente.AutoGenerateColumns = false;
+
+            dgvActividadReciente.ColumnHeadersHeightSizeMode =
+                DataGridViewColumnHeadersHeightSizeMode
+                    .DisableResizing;
+
+            dgvActividadReciente.ColumnHeadersHeight = 38;
+
+            dgvActividadReciente.DefaultCellStyle
+                .SelectionBackColor =
+                    PaletaColores.CremaClaro;
+
+            dgvActividadReciente.DefaultCellStyle
+                .SelectionForeColor =
+                    Color.Black;
+
+            dgvActividadReciente.DefaultCellStyle
+                .BackColor =
+                    Color.White;
+
+            dgvActividadReciente.DefaultCellStyle
+                .ForeColor =
+                    Color.DimGray;
+
+            dgvActividadReciente.DefaultCellStyle
+                .Font =
+                    new Font(
+                        "Segoe UI",
+                        9.5F,
+                        FontStyle.Regular);
+
+            dgvActividadReciente.ColumnHeadersDefaultCellStyle
+                .Font =
+                    new Font(
+                        "Segoe UI",
+                        9.5F,
+                        FontStyle.Bold);
+
+            dgvActividadReciente.CellBorderStyle =
+                DataGridViewCellBorderStyle.SingleHorizontal;
+
+            dgvActividadReciente.GridColor =
+                PaletaColores.CremaClaro;
         }
 
         private void ActualizarIconoMaximizar()

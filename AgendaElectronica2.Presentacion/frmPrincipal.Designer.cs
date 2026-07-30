@@ -82,6 +82,13 @@
             this.picTarjetaNotas = new System.Windows.Forms.PictureBox();
             this.lblCantidadNotas = new System.Windows.Forms.Label();
             this.lblTextoNotas = new System.Windows.Forms.Label();
+            this.pnlActividadReciente = new System.Windows.Forms.Panel();
+            this.lblActividadReciente = new System.Windows.Forms.Label();
+            this.dgvActividadReciente = new System.Windows.Forms.DataGridView();
+            this.colNombreContacto = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colTipoActividad = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colDescripcionActividad = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colFechaActividad = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.pnlBarraSuperior.SuspendLayout();
             this.pnlBotonesVentana.SuspendLayout();
             this.pnlCerrar.SuspendLayout();
@@ -117,6 +124,8 @@
             ((System.ComponentModel.ISupportInitialize)(this.picTarjetaCategorias)).BeginInit();
             this.pnlTarjetaNotas.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picTarjetaNotas)).BeginInit();
+            this.pnlActividadReciente.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvActividadReciente)).BeginInit();
             this.SuspendLayout();
             // 
             // pnlBarraSuperior
@@ -538,6 +547,7 @@
             // pnlVistaInicio
             // 
             this.pnlVistaInicio.BackColor = System.Drawing.Color.White;
+            this.pnlVistaInicio.Controls.Add(this.pnlActividadReciente);
             this.pnlVistaInicio.Controls.Add(this.flpResumen);
             this.pnlVistaInicio.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnlVistaInicio.Location = new System.Drawing.Point(0, 85);
@@ -772,6 +782,89 @@
             this.lblTextoNotas.TabIndex = 2;
             this.lblTextoNotas.Text = "Notas";
             // 
+            // pnlActividadReciente
+            // 
+            this.pnlActividadReciente.Controls.Add(this.dgvActividadReciente);
+            this.pnlActividadReciente.Controls.Add(this.lblActividadReciente);
+            this.pnlActividadReciente.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlActividadReciente.Location = new System.Drawing.Point(25, 160);
+            this.pnlActividadReciente.Margin = new System.Windows.Forms.Padding(0);
+            this.pnlActividadReciente.Name = "pnlActividadReciente";
+            this.pnlActividadReciente.Size = new System.Drawing.Size(930, 320);
+            this.pnlActividadReciente.TabIndex = 1;
+            // 
+            // lblActividadReciente
+            // 
+            this.lblActividadReciente.AutoSize = true;
+            this.lblActividadReciente.BackColor = System.Drawing.Color.Transparent;
+            this.lblActividadReciente.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
+            this.lblActividadReciente.Location = new System.Drawing.Point(0, 15);
+            this.lblActividadReciente.Name = "lblActividadReciente";
+            this.lblActividadReciente.Size = new System.Drawing.Size(472, 70);
+            this.lblActividadReciente.TabIndex = 0;
+            this.lblActividadReciente.Text = "Actividad reciente";
+            // 
+            // dgvActividadReciente
+            // 
+            this.dgvActividadReciente.AllowUserToAddRows = false;
+            this.dgvActividadReciente.AllowUserToDeleteRows = false;
+            this.dgvActividadReciente.AllowUserToResizeRows = false;
+            this.dgvActividadReciente.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dgvActividadReciente.BackgroundColor = System.Drawing.Color.White;
+            this.dgvActividadReciente.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.dgvActividadReciente.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvActividadReciente.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.colNombreContacto,
+            this.colTipoActividad,
+            this.colDescripcionActividad,
+            this.colFechaActividad});
+            this.dgvActividadReciente.Location = new System.Drawing.Point(0, 55);
+            this.dgvActividadReciente.MultiSelect = false;
+            this.dgvActividadReciente.Name = "dgvActividadReciente";
+            this.dgvActividadReciente.ReadOnly = true;
+            this.dgvActividadReciente.RowHeadersVisible = false;
+            this.dgvActividadReciente.RowHeadersWidth = 123;
+            this.dgvActividadReciente.RowTemplate.Height = 38;
+            this.dgvActividadReciente.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dgvActividadReciente.Size = new System.Drawing.Size(850, 240);
+            this.dgvActividadReciente.TabIndex = 1;
+            // 
+            // colNombreContacto
+            // 
+            this.colNombreContacto.DataPropertyName = "NombreCompleto";
+            this.colNombreContacto.FillWeight = 35F;
+            this.colNombreContacto.HeaderText = "Contacto";
+            this.colNombreContacto.MinimumWidth = 15;
+            this.colNombreContacto.Name = "colNombreContacto";
+            this.colNombreContacto.ReadOnly = true;
+            // 
+            // colTipoActividad
+            // 
+            this.colTipoActividad.DataPropertyName = "TipoActividad";
+            this.colTipoActividad.FillWeight = 25F;
+            this.colTipoActividad.HeaderText = "Actividad";
+            this.colTipoActividad.MinimumWidth = 15;
+            this.colTipoActividad.Name = "colTipoActividad";
+            this.colTipoActividad.ReadOnly = true;
+            // 
+            // colDescripcionActividad
+            // 
+            this.colDescripcionActividad.DataPropertyName = "Descripcion";
+            this.colDescripcionActividad.FillWeight = 25F;
+            this.colDescripcionActividad.HeaderText = "Descripción";
+            this.colDescripcionActividad.MinimumWidth = 15;
+            this.colDescripcionActividad.Name = "colDescripcionActividad";
+            this.colDescripcionActividad.ReadOnly = true;
+            // 
+            // colFechaActividad
+            // 
+            this.colFechaActividad.DataPropertyName = "Fecha";
+            this.colFechaActividad.FillWeight = 15F;
+            this.colFechaActividad.HeaderText = "Fecha";
+            this.colFechaActividad.MinimumWidth = 15;
+            this.colFechaActividad.Name = "colFechaActividad";
+            this.colFechaActividad.ReadOnly = true;
+            // 
             // frmPrincipal
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(22F, 52F);
@@ -839,6 +932,9 @@
             this.pnlTarjetaNotas.ResumeLayout(false);
             this.pnlTarjetaNotas.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picTarjetaNotas)).EndInit();
+            this.pnlActividadReciente.ResumeLayout(false);
+            this.pnlActividadReciente.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvActividadReciente)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -899,6 +995,13 @@
         private System.Windows.Forms.PictureBox picTarjetaNotas;
         private System.Windows.Forms.Label lblCantidadNotas;
         private System.Windows.Forms.Label lblTextoNotas;
+        private System.Windows.Forms.Panel pnlActividadReciente;
+        private System.Windows.Forms.Label lblActividadReciente;
+        private System.Windows.Forms.DataGridView dgvActividadReciente;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colNombreContacto;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colTipoActividad;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colDescripcionActividad;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colFechaActividad;
     }
 }
 
