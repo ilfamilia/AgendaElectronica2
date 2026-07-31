@@ -120,6 +120,9 @@ namespace AgendaElectronica2.Presentacion.Controles
             InitializeComponent();
 
             AplicarEstilos();
+
+            pnlTarjeta.Paint +=
+                pnlTarjeta_Paint;
         }
 
         private void picModificar_Click(
@@ -188,9 +191,33 @@ namespace AgendaElectronica2.Presentacion.Controles
                 Iconos.Eliminar;
 
             pnlTarjeta.BorderStyle =
-                BorderStyle.FixedSingle;
+                BorderStyle.None;
 
             ActualizarIconoFavorito();
+        }
+
+        private void pnlTarjeta_Paint(
+            object sender,
+            PaintEventArgs e)
+        {
+            using (Pen lapizBorde =
+                new Pen(
+                    Color.FromArgb(
+                        220,
+                        220,
+                        220)))
+            {
+                Rectangle rectangulo =
+                    new Rectangle(
+                        0,
+                        0,
+                        pnlTarjeta.Width - 1,
+                        pnlTarjeta.Height - 1);
+
+                e.Graphics.DrawRectangle(
+                    lapizBorde,
+                    rectangulo);
+            }
         }
 
         private void ActualizarIconoFavorito()
