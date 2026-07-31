@@ -765,6 +765,38 @@ namespace AgendaElectronica2.Presentacion
                             .ToList();
                 }
 
+                if (contactos.Count == 0)
+                {
+                    Label lblSinResultados =
+                        new Label();
+
+                    lblSinResultados.AutoSize =
+                        true;
+
+                    lblSinResultados.Font =
+                        new Font(
+                            "Segoe UI",
+                            11F,
+                            FontStyle.Regular);
+
+                    lblSinResultados.ForeColor =
+                        Color.DimGray;
+
+                    lblSinResultados.Margin =
+                        new Padding(
+                            20);
+
+                    lblSinResultados.Text =
+                        mostrandoSoloFavoritos
+                            ? "No se encontraron contactos favoritos con ese criterio."
+                            : "No se encontraron contactos con ese criterio.";
+
+                    flpContactos.Controls.Add(
+                        lblSinResultados);
+
+                    return;
+                }
+
                 foreach (var contacto in contactos)
                 {
                     ucTarjetaContacto tarjeta =
