@@ -179,7 +179,7 @@ namespace AgendaElectronica2.Presentacion.Controles
                 Color.DimGray;
 
             picFotografia.Image =
-                Iconos.Contacto;
+                Iconos.ContactoTurquesa;
 
             picModificar.Image =
                 Iconos.Editar;

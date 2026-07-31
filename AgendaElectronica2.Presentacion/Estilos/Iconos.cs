@@ -85,6 +85,15 @@ namespace AgendaElectronica2.Presentacion.Estilos
             }
         }
 
+        public static Image ContactoTurquesa
+        {
+            get
+            {
+                return Properties.Resources
+                    .iconoContactoTurquesa;
+            }
+        }
+
         public static Image CorreoElectronico
         {
             get
