@@ -1088,7 +1088,14 @@ namespace AgendaElectronica2.Presentacion
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Information);
 
-                CargarTarjetasContactos();
+                if (mostrandoSoloFavoritos)
+                {
+                    CargarTarjetasFavoritos();
+                }
+                else
+                {
+                    CargarTarjetasContactos();
+                }
             }
             catch (Exception ex)
             {
