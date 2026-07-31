@@ -3,6 +3,7 @@ using System.Drawing;
 using System.Runtime.InteropServices;
 using System.Windows.Forms;
 using AgendaElectronica2.Controladores;
+using AgendaElectronica2.Entidades.Entidades;
 using AgendaElectronica2.Presentacion.Estilos;
 
 namespace AgendaElectronica2.Presentacion
@@ -101,6 +102,40 @@ namespace AgendaElectronica2.Presentacion
             Close();
         }
 
+        private void btnGuardar_Click(
+            object sender,
+            EventArgs e)
+        {
+            try
+            {
+                Contacto contacto =
+                    ConstruirContacto();
+
+                int idContacto =
+                    contactoControlador.Insertar(
+                        contacto);
+
+                MessageBox.Show(
+                    "El contacto se guardó correctamente.",
+                    "Contacto guardado",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
+
+                DialogResult =
+                    DialogResult.OK;
+
+                Close();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    ex.Message,
+                    "No se pudo guardar el contacto",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning);
+            }
+        }
+
         private void AplicarEstilos()
         {
             BackColor =
@@ -141,6 +176,40 @@ namespace AgendaElectronica2.Presentacion
 
             btnCancelar.FlatAppearance.BorderSize =
                 1;
+        }
+
+        private Contacto ConstruirContacto()
+        {
+            Contacto contacto =
+                new Contacto();
+
+            contacto.Nombres =
+                txtNombres.Text.Trim();
+
+            contacto.Apellidos =
+                txtApellidos.Text.Trim();
+
+            contacto.Empresa =
+                txtEmpresa.Text.Trim();
+
+            contacto.Cargo =
+                txtCargo.Text.Trim();
+
+            contacto.Direccion =
+                txtDireccion.Text.Trim();
+
+            contacto.EsFavorito =
+                chkEsFavorito.Checked;
+
+            contacto.RutaFotografia =
+                null;
+
+            contacto.FechaNacimiento =
+                dtpFechaNacimiento.Checked
+                    ? (DateTime?)dtpFechaNacimiento.Value.Date
+                    : null;
+
+            return contacto;
         }
     }
 }
