@@ -342,6 +342,13 @@ namespace AgendaElectronica2.Presentacion
             }
         }
 
+        private void btnEliminarContacto_Click(
+            object sender,
+            EventArgs e)
+        {
+            EliminarContactoSeleccionado();
+        }
+
         private void MostrarVistaInicio()
         {
             pnlVistaContactos.Visible =
@@ -567,6 +574,15 @@ namespace AgendaElectronica2.Presentacion
 
             dgvContactos.GridColor =
                 PaletaColores.CremaClaro;
+
+            btnEliminarContacto.BackColor =
+                PaletaColores.Terracota;
+
+            btnEliminarContacto.ForeColor =
+                Color.White;
+
+            btnEliminarContacto.FlatAppearance.BorderSize =
+                0;
         }
 
         private void ActualizarIconoMaximizar()
@@ -673,6 +689,74 @@ namespace AgendaElectronica2.Presentacion
                 {
                     CargarContactos();
                 }
+            }
+        }
+
+        private void EliminarContactoSeleccionado()
+        {
+            if (dgvContactos.CurrentRow == null)
+            {
+                MessageBox.Show(
+                    "Selecciona un contacto para eliminar.",
+                    "Contacto no seleccionado",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
+
+                return;
+            }
+
+            object valorId =
+                dgvContactos.CurrentRow.Cells[
+                    "colIdContacto"].Value;
+
+            if (valorId == null ||
+                valorId == DBNull.Value)
+            {
+                MessageBox.Show(
+                    "No se pudo obtener el contacto seleccionado.",
+                    "Dato no disponible",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning);
+
+                return;
+            }
+
+            int idContacto =
+                Convert.ToInt32(
+                    valorId);
+
+            DialogResult respuesta =
+                MessageBox.Show(
+                    "¿Seguro que deseas eliminar el contacto seleccionado?",
+                    "Confirmar eliminación",
+                    MessageBoxButtons.YesNo,
+                    MessageBoxIcon.Warning);
+
+            if (respuesta != DialogResult.Yes)
+            {
+                return;
+            }
+
+            try
+            {
+                contactoControlador.Eliminar(
+                    idContacto);
+
+                MessageBox.Show(
+                    "El contacto se eliminó correctamente.",
+                    "Contacto eliminado",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
+
+                CargarContactos();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    ex.Message,
+                    "No se pudo eliminar el contacto",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
             }
         }
     }

@@ -105,6 +105,7 @@
             this.pnlEncabezadoContenido = new System.Windows.Forms.Panel();
             this.lblDescripcionSeccion = new System.Windows.Forms.Label();
             this.lblTituloSeccion = new System.Windows.Forms.Label();
+            this.btnEliminarContacto = new System.Windows.Forms.Button();
             this.pnlBarraSuperior.SuspendLayout();
             this.pnlBotonesVentana.SuspendLayout();
             this.pnlCerrar.SuspendLayout();
@@ -668,6 +669,7 @@
             // 
             // pnlHerramientasContactos
             // 
+            this.pnlHerramientasContactos.Controls.Add(this.btnEliminarContacto);
             this.pnlHerramientasContactos.Controls.Add(this.btnNuevoContacto);
             this.pnlHerramientasContactos.Controls.Add(this.btnBuscarContacto);
             this.pnlHerramientasContactos.Controls.Add(this.txtBuscarContacto);
@@ -1073,6 +1075,17 @@
             this.lblTituloSeccion.TabIndex = 0;
             this.lblTituloSeccion.Text = "Inicio";
             // 
+            // btnEliminarContacto
+            // 
+            this.btnEliminarContacto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnEliminarContacto.Location = new System.Drawing.Point(662, 17);
+            this.btnEliminarContacto.Name = "btnEliminarContacto";
+            this.btnEliminarContacto.Size = new System.Drawing.Size(110, 38);
+            this.btnEliminarContacto.TabIndex = 3;
+            this.btnEliminarContacto.Text = "Eliminar";
+            this.btnEliminarContacto.UseVisualStyleBackColor = true;
+            this.btnEliminarContacto.Click += new System.EventHandler(this.btnEliminarContacto_Click);
+            // 
             // frmPrincipal
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(22F, 52F);
@@ -1232,6 +1245,7 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn colCorreoPrincipal;
         private System.Windows.Forms.DataGridViewTextBoxColumn colEmpresa;
         private System.Windows.Forms.DataGridViewTextBoxColumn colEsFavorito;
+        private System.Windows.Forms.Button btnEliminarContacto;
     }
 }
 
