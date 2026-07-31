@@ -107,6 +107,7 @@
             this.lblTituloSeccion = new System.Windows.Forms.Label();
             this.btnEliminarContacto = new System.Windows.Forms.Button();
             this.btnModificarContacto = new System.Windows.Forms.Button();
+            this.pnlVistaFavoritos = new System.Windows.Forms.Panel();
             this.pnlBarraSuperior.SuspendLayout();
             this.pnlBotonesVentana.SuspendLayout();
             this.pnlCerrar.SuspendLayout();
@@ -564,6 +565,7 @@
             // 
             // pnlContenido
             // 
+            this.pnlContenido.Controls.Add(this.pnlVistaFavoritos);
             this.pnlContenido.Controls.Add(this.pnlVistaContactos);
             this.pnlContenido.Controls.Add(this.pnlVistaInicio);
             this.pnlContenido.Controls.Add(this.pnlEncabezadoContenido);
@@ -1099,6 +1101,14 @@
             this.btnModificarContacto.UseVisualStyleBackColor = true;
             this.btnModificarContacto.Click += new System.EventHandler(this.btnModificarContacto_Click);
             // 
+            // pnlVistaFavoritos
+            // 
+            this.pnlVistaFavoritos.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlVistaFavoritos.Location = new System.Drawing.Point(0, 85);
+            this.pnlVistaFavoritos.Name = "pnlVistaFavoritos";
+            this.pnlVistaFavoritos.Size = new System.Drawing.Size(980, 565);
+            this.pnlVistaFavoritos.TabIndex = 2;
+            // 
             // frmPrincipal
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(22F, 52F);
@@ -1260,6 +1270,7 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn colEsFavorito;
         private System.Windows.Forms.Button btnEliminarContacto;
         private System.Windows.Forms.Button btnModificarContacto;
+        private System.Windows.Forms.Panel pnlVistaFavoritos;
     }
 }
 

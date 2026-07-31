@@ -48,6 +48,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Controles\ucTarjetaContacto.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles\ucTarjetaContacto.Designer.cs">
+      <DependentUpon>ucTarjetaContacto.cs</DependentUpon>
+    </Compile>
     <Compile Include="Estilos\Iconos.cs" />
     <Compile Include="Estilos\PaletaColores.cs" />
     <Compile Include="frmContacto.cs">
@@ -70,6 +76,9 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Controles\ucTarjetaContacto.resx">
+      <DependentUpon>ucTarjetaContacto.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frmContacto.resx">
       <DependentUpon>frmContacto.cs</DependentUpon>
     </EmbeddedResource>
