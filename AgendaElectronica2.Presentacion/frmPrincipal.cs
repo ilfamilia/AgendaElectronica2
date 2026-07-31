@@ -286,7 +286,7 @@ namespace AgendaElectronica2.Presentacion
                 if (formulario.ShowDialog() ==
                     DialogResult.OK)
                 {
-                    CargarContactos();
+                    CargarTarjetasContactos();
                 }
             }
         }
