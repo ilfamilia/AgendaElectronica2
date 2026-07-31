@@ -99,9 +99,9 @@
             // lblCorreo
             // 
             this.lblCorreo.AutoEllipsis = true;
-            this.lblCorreo.Location = new System.Drawing.Point(15, 122);
+            this.lblCorreo.Location = new System.Drawing.Point(90, 122);
             this.lblCorreo.Name = "lblCorreo";
-            this.lblCorreo.Size = new System.Drawing.Size(285, 26);
+            this.lblCorreo.Size = new System.Drawing.Size(210, 26);
             this.lblCorreo.TabIndex = 4;
             this.lblCorreo.Text = "Correo no disponible";
             this.lblCorreo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -109,9 +109,9 @@
             // lblTelefono
             // 
             this.lblTelefono.AutoEllipsis = true;
-            this.lblTelefono.Location = new System.Drawing.Point(15, 92);
+            this.lblTelefono.Location = new System.Drawing.Point(90, 92);
             this.lblTelefono.Name = "lblTelefono";
-            this.lblTelefono.Size = new System.Drawing.Size(285, 26);
+            this.lblTelefono.Size = new System.Drawing.Size(210, 26);
             this.lblTelefono.TabIndex = 3;
             this.lblTelefono.Text = "Teléfono no disponible";
             this.lblTelefono.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -119,7 +119,7 @@
             // lblEmpresaCargo
             // 
             this.lblEmpresaCargo.AutoEllipsis = true;
-            this.lblEmpresaCargo.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblEmpresaCargo.Font = new System.Drawing.Font("Segoe UI", 9.5F);
             this.lblEmpresaCargo.Location = new System.Drawing.Point(90, 47);
             this.lblEmpresaCargo.Name = "lblEmpresaCargo";
             this.lblEmpresaCargo.Size = new System.Drawing.Size(180, 26);
@@ -130,7 +130,7 @@
             // lblNombreCompleto
             // 
             this.lblNombreCompleto.AutoEllipsis = true;
-            this.lblNombreCompleto.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblNombreCompleto.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblNombreCompleto.Location = new System.Drawing.Point(90, 15);
             this.lblNombreCompleto.Name = "lblNombreCompleto";
             this.lblNombreCompleto.Size = new System.Drawing.Size(180, 32);
@@ -142,7 +142,7 @@
             // 
             this.picFotografia.Location = new System.Drawing.Point(15, 15);
             this.picFotografia.Name = "picFotografia";
-            this.picFotografia.Size = new System.Drawing.Size(60, 60);
+            this.picFotografia.Size = new System.Drawing.Size(64, 64);
             this.picFotografia.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picFotografia.TabIndex = 0;
             this.picFotografia.TabStop = false;
