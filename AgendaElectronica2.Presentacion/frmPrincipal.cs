@@ -1,4 +1,5 @@
 ﻿using AgendaElectronica2.Controladores;
+using AgendaElectronica2.Entidades.DTOs;
 using AgendaElectronica2.Presentacion.Controles;
 using AgendaElectronica2.Presentacion.Estilos;
 using System;
@@ -460,6 +461,37 @@ namespace AgendaElectronica2.Presentacion
 
             lblDescripcionSeccion.Text =
                 "Resumen general de tu agenda electrónica";
+
+            CargarContadoresDashboard();
+        }
+
+        private void CargarContadoresDashboard()
+        {
+            try
+            {
+                ContadoresContactoDto contadores =
+                    contactoControlador.ObtenerContadores();
+
+                lblCantidadContactos.Text =
+                    contadores.TotalContactos
+                        .ToString();
+
+                lblCantidadFavoritos.Text =
+                    contadores.TotalFavoritos
+                        .ToString();
+
+                lblCantidadCategorias.Text =
+                    contadores.TotalCategorias
+                        .ToString();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    ex.Message,
+                    "No se pudieron cargar los contadores",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
+            }
         }
 
         private void AplicarEstilos()
