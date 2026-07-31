@@ -130,6 +130,15 @@ namespace AgendaElectronica2.Presentacion.Estilos
             }
         }
 
+        public static Image EliminarRojo
+        {
+            get
+            {
+                return Properties.Resources
+                    .iconoEliminarRojo;
+            }
+        }
+
         public static Image Favorito
         {
             get

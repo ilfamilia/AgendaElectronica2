@@ -193,7 +193,7 @@ namespace AgendaElectronica2.Presentacion.Controles
                 Iconos.Editar;
 
             picEliminar.Image =
-                Iconos.Eliminar;
+                Iconos.EliminarRojo;
 
             pnlTarjeta.BorderStyle =
                 BorderStyle.None;
