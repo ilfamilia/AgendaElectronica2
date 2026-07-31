@@ -698,6 +698,7 @@
             this.btnBuscarContacto.TabIndex = 1;
             this.btnBuscarContacto.Text = "Buscar";
             this.btnBuscarContacto.UseVisualStyleBackColor = true;
+            this.btnBuscarContacto.Click += new System.EventHandler(this.btnBuscarContacto_Click);
             // 
             // txtBuscarContacto
             // 
@@ -706,6 +707,7 @@
             this.txtBuscarContacto.Name = "txtBuscarContacto";
             this.txtBuscarContacto.Size = new System.Drawing.Size(320, 61);
             this.txtBuscarContacto.TabIndex = 0;
+            this.txtBuscarContacto.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtBuscarContacto_KeyDown);
             // 
             // pnlVistaInicio
             // 

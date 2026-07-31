@@ -290,6 +290,13 @@ namespace AgendaElectronica2.Presentacion
             }
         }
 
+        private void btnBuscarContacto_Click(
+            object sender,
+            EventArgs e)
+        {
+            BuscarContactos();
+        }
+
         private void MostrarVistaContactos()
         {
             pnlVistaInicio.Visible =
@@ -307,6 +314,20 @@ namespace AgendaElectronica2.Presentacion
                 "Administra los contactos registrados";
 
             CargarContactos();
+        }
+
+        private void txtBuscarContacto_KeyDown(
+            object sender,
+            KeyEventArgs e)
+        {
+            if (e.KeyCode ==
+                Keys.Enter)
+            {
+                BuscarContactos();
+
+                e.SuppressKeyPress =
+                    true;
+            }
         }
 
         private void MostrarVistaInicio()
@@ -563,6 +584,35 @@ namespace AgendaElectronica2.Presentacion
                 MessageBox.Show(
                     ex.Message,
                     "No se pudieron cargar los contactos",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
+            }
+        }
+
+        private void BuscarContactos()
+        {
+            try
+            {
+                string textoBusqueda =
+                    txtBuscarContacto.Text.Trim();
+
+                if (string.IsNullOrWhiteSpace(
+                    textoBusqueda))
+                {
+                    CargarContactos();
+
+                    return;
+                }
+
+                dgvContactos.DataSource =
+                    contactoControlador.Buscar(
+                        textoBusqueda);
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    ex.Message,
+                    "No se pudieron buscar los contactos",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error);
             }
