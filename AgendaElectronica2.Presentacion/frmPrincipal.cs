@@ -1002,7 +1002,38 @@ namespace AgendaElectronica2.Presentacion
                     contactoControlador.Listar()
                         .Where(
                             contacto =>
-                                contacto.EsFavorito);
+                                contacto.EsFavorito)
+                                    .ToList();
+
+                if (contactos.Count == 0)
+                {
+                    Label lblSinFavoritos =
+                        new Label();
+
+                    lblSinFavoritos.AutoSize =
+                        true;
+
+                    lblSinFavoritos.Font =
+                        new Font(
+                            "Segoe UI",
+                            11F,
+                            FontStyle.Regular);
+
+                    lblSinFavoritos.ForeColor =
+                        Color.DimGray;
+
+                    lblSinFavoritos.Margin =
+                        new Padding(
+                            20);
+
+                    lblSinFavoritos.Text =
+                        "Todavía no tienes contactos marcados como favoritos.";
+
+                    flpContactos.Controls.Add(
+                        lblSinFavoritos);
+
+                    return;
+                }
 
                 foreach (var contacto in contactos)
                 {
