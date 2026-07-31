@@ -40,6 +40,15 @@ namespace AgendaElectronica2.Presentacion.Estilos
             }
         }
 
+        public static Image CategoriaGris
+        {
+            get
+            {
+                return Properties.Resources
+                    .iconoCategoriaGris;
+            }
+        }
+
         public static Image Cerrar
         {
             get
@@ -64,6 +73,15 @@ namespace AgendaElectronica2.Presentacion.Estilos
             {
                 return Properties.Resources
                     .iconoContactoBlanco;
+            }
+        }
+
+        public static Image ContactoGris
+        {
+            get
+            {
+                return Properties.Resources
+                    .iconoContactoGris;
             }
         }
 
@@ -100,6 +118,15 @@ namespace AgendaElectronica2.Presentacion.Estilos
             {
                 return Properties.Resources
                     .iconoFavoritoBlanco;
+            }
+        }
+
+        public static Image FavoritoGris
+        {
+            get
+            {
+                return Properties.Resources
+                    .iconoFavoritoGris;
             }
         }
 
@@ -163,6 +190,15 @@ namespace AgendaElectronica2.Presentacion.Estilos
             {
                 return Properties.Resources
                     .iconoNota;
+            }
+        }
+
+        public static Image NotaGris
+        {
+            get
+            {
+                return Properties.Resources
+                    .iconoNotaGris;
             }
         }
 

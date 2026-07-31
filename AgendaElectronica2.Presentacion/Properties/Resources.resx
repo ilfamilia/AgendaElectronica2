@@ -148,6 +148,12 @@
   <data name="iconoCategoriaBlanco" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Recursos\Iconos\category-white.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="iconoCategoriaGris" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Recursos\Iconos\category-gray.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="iconoCategoriaTurquesa" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Recursos\Iconos\category-turquoise.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="iconoCerrar" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Recursos\Iconos\close.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
@@ -171,6 +177,12 @@
   </data>
   <data name="iconoContactoBlanco" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Recursos\Iconos\contact-white.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="iconoContactoGris" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Recursos\Iconos\contact-gray.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="iconoContactoTurquesa" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Recursos\Iconos\contact-turquoise.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="iconoCorreoElectronico" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Recursos\Iconos\email.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -204,6 +216,12 @@
   </data>
   <data name="iconoFavoritoDorado" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Recursos\Iconos\favorite-gold.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="iconoFavoritoGris" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Recursos\Iconos\favorite-gray.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="iconoFavoritoTurquesa" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Recursos\Iconos\favorite-turquoise.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="iconoGuardar" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Recursos\Iconos\save.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -243,6 +261,12 @@
   </data>
   <data name="iconoNota" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Recursos\Iconos\note.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="iconoNotaGris" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Recursos\Iconos\note-gray.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="iconoNotaTurquesa" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Recursos\Iconos\note-turquoise.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="iconoNotaVacia" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Recursos\Iconos\note-blank.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>

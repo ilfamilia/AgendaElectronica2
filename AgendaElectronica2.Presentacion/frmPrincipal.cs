@@ -437,16 +437,16 @@ namespace AgendaElectronica2.Presentacion
                 Iconos.Configuracion;
 
             picTarjetaContactos.Image =
-                Iconos.Contacto;
+                Iconos.ContactoGris;
 
             picTarjetaFavoritos.Image =
-                Iconos.Favorito;
+                Iconos.FavoritoGris;
 
             picTarjetaCategorias.Image =
-                Iconos.Categoria;
+                Iconos.CategoriaGris;
 
             picTarjetaNotas.Image =
-                Iconos.Nota;
+                Iconos.NotaGris;
 
             lblActividadReciente.ForeColor =
                 PaletaColores.TurquesaOscuro;

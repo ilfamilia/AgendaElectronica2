@@ -178,6 +178,9 @@ namespace AgendaElectronica2.Presentacion.Controles
             lblCorreo.ForeColor =
                 Color.DimGray;
 
+            picFotografia.Image =
+                Iconos.Contacto;
+
             picModificar.Image =
                 Iconos.Editar;
 

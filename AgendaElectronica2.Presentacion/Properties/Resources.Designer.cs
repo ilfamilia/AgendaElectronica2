@@ -163,6 +163,26 @@ namespace AgendaElectronica2.Presentacion.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap iconoCategoriaGris {
+            get {
+                object obj = ResourceManager.GetObject("iconoCategoriaGris", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap iconoCategoriaTurquesa {
+            get {
+                object obj = ResourceManager.GetObject("iconoCategoriaTurquesa", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap iconoCerrar {
             get {
                 object obj = ResourceManager.GetObject("iconoCerrar", resourceCulture);
@@ -236,6 +256,26 @@ namespace AgendaElectronica2.Presentacion.Properties {
         internal static System.Drawing.Bitmap iconoContactoBlanco {
             get {
                 object obj = ResourceManager.GetObject("iconoContactoBlanco", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap iconoContactoGris {
+            get {
+                object obj = ResourceManager.GetObject("iconoContactoGris", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap iconoContactoTurquesa {
+            get {
+                object obj = ResourceManager.GetObject("iconoContactoTurquesa", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -346,6 +386,26 @@ namespace AgendaElectronica2.Presentacion.Properties {
         internal static System.Drawing.Bitmap iconoFavoritoDorado {
             get {
                 object obj = ResourceManager.GetObject("iconoFavoritoDorado", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap iconoFavoritoGris {
+            get {
+                object obj = ResourceManager.GetObject("iconoFavoritoGris", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap iconoFavoritoTurquesa {
+            get {
+                object obj = ResourceManager.GetObject("iconoFavoritoTurquesa", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -476,6 +536,26 @@ namespace AgendaElectronica2.Presentacion.Properties {
         internal static System.Drawing.Bitmap iconoNota {
             get {
                 object obj = ResourceManager.GetObject("iconoNota", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap iconoNotaGris {
+            get {
+                object obj = ResourceManager.GetObject("iconoNotaGris", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap iconoNotaTurquesa {
+            get {
+                object obj = ResourceManager.GetObject("iconoNotaTurquesa", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
