@@ -277,6 +277,29 @@ namespace AgendaElectronica2.Presentacion
             MostrarVistaFavoritos();
         }
 
+        private void opcionAgregarContacto_Click(
+            object sender,
+            EventArgs e)
+        {
+            using (frmContacto formulario =
+                new frmContacto(
+                    contactoControlador))
+            {
+                if (formulario.ShowDialog() ==
+                    DialogResult.OK)
+                {
+                    if (mostrandoSoloFavoritos)
+                    {
+                        CargarTarjetasFavoritos();
+                    }
+                    else
+                    {
+                        CargarTarjetasContactos();
+                    }
+                }
+            }
+        }
+
         private void opcionInicio_Click(
             object sender,
             EventArgs e)

@@ -337,6 +337,7 @@
             this.pnlOpcionAgregarContacto.Name = "pnlOpcionAgregarContacto";
             this.pnlOpcionAgregarContacto.Size = new System.Drawing.Size(220, 55);
             this.pnlOpcionAgregarContacto.TabIndex = 5;
+            this.pnlOpcionAgregarContacto.Click += new System.EventHandler(this.opcionAgregarContacto_Click);
             this.pnlOpcionAgregarContacto.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
             this.pnlOpcionAgregarContacto.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
@@ -350,6 +351,7 @@
             this.lblAgregarContacto.Size = new System.Drawing.Size(348, 57);
             this.lblAgregarContacto.TabIndex = 1;
             this.lblAgregarContacto.Text = "Agregar contacto";
+            this.lblAgregarContacto.Click += new System.EventHandler(this.opcionAgregarContacto_Click);
             this.lblAgregarContacto.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
             this.lblAgregarContacto.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
@@ -361,6 +363,7 @@
             this.picAgregarContacto.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picAgregarContacto.TabIndex = 0;
             this.picAgregarContacto.TabStop = false;
+            this.picAgregarContacto.Click += new System.EventHandler(this.opcionAgregarContacto_Click);
             this.picAgregarContacto.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
             this.picAgregarContacto.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
