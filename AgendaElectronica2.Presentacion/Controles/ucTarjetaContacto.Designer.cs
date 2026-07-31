@@ -63,8 +63,9 @@
             // 
             // picEliminar
             // 
+            this.picEliminar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
             this.picEliminar.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.picEliminar.Location = new System.Drawing.Point(285, 170);
+            this.picEliminar.Location = new System.Drawing.Point(280, 172);
             this.picEliminar.Name = "picEliminar";
             this.picEliminar.Size = new System.Drawing.Size(24, 24);
             this.picEliminar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -74,8 +75,9 @@
             // 
             // picModificar
             // 
+            this.picModificar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
             this.picModificar.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.picModificar.Location = new System.Drawing.Point(245, 170);
+            this.picModificar.Location = new System.Drawing.Point(240, 172);
             this.picModificar.Name = "picModificar";
             this.picModificar.Size = new System.Drawing.Size(24, 24);
             this.picModificar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
