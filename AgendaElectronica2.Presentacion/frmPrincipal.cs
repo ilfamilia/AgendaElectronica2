@@ -1040,7 +1040,14 @@ namespace AgendaElectronica2.Presentacion
                 if (formulario.ShowDialog() ==
                     DialogResult.OK)
                 {
-                    CargarTarjetasContactos();
+                    if (mostrandoSoloFavoritos)
+                    {
+                        CargarTarjetasFavoritos();
+                    }
+                    else
+                    {
+                        CargarTarjetasContactos();
+                    }
                 }
             }
         }
