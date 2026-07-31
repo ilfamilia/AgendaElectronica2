@@ -25,6 +25,12 @@ namespace AgendaElectronica2.Presentacion
             InitializeComponent();
 
             AplicarEstilos();
+
+            AcceptButton =
+                btnGuardar;
+
+            CancelButton =
+                btnCancelar;
         }
 
         private void picCerrar_Click(
@@ -67,6 +73,16 @@ namespace AgendaElectronica2.Presentacion
             }
         }
 
+        private void btnCancelar_Click(
+            object sender,
+            EventArgs e)
+        {
+            DialogResult =
+                DialogResult.Cancel;
+
+            Close();
+        }
+
         private void AplicarEstilos()
         {
             BackColor =
@@ -86,6 +102,27 @@ namespace AgendaElectronica2.Presentacion
 
             picCerrar.Image =
                 Iconos.Cerrar;
+
+            btnGuardar.BackColor =
+                PaletaColores.TurquesaOscuro;
+
+            btnGuardar.ForeColor =
+                Color.White;
+
+            btnGuardar.FlatAppearance.BorderSize =
+                0;
+
+            btnCancelar.BackColor =
+                Color.White;
+
+            btnCancelar.ForeColor =
+                PaletaColores.TurquesaOscuro;
+
+            btnCancelar.FlatAppearance.BorderColor =
+                PaletaColores.TurquesaOscuro;
+
+            btnCancelar.FlatAppearance.BorderSize =
+                1;
         }
     }
 }
