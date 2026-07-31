@@ -686,6 +686,7 @@
             this.btnNuevoContacto.TabIndex = 2;
             this.btnNuevoContacto.Text = "Nuevo contacto";
             this.btnNuevoContacto.UseVisualStyleBackColor = true;
+            this.btnNuevoContacto.Click += new System.EventHandler(this.btnNuevoContacto_Click);
             // 
             // btnBuscarContacto
             // 

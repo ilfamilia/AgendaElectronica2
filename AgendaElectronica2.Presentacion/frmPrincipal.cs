@@ -260,6 +260,17 @@ namespace AgendaElectronica2.Presentacion
             MostrarVistaInicio();
         }
 
+        private void btnNuevoContacto_Click(
+            object sender,
+            EventArgs e)
+        {
+            using (frmContacto formulario =
+                new frmContacto())
+            {
+                formulario.ShowDialog();
+            }
+        }
+
         private void MostrarVistaContactos()
         {
             pnlVistaInicio.Visible =

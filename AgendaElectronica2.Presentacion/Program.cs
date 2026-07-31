@@ -16,7 +16,7 @@ namespace AgendaElectronica2.Presentacion
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new frmContacto());
+            Application.Run(new frmPrincipal());
         }
     }
 }
