@@ -48,6 +48,7 @@
             this.pnlBarraSuperior.Name = "pnlBarraSuperior";
             this.pnlBarraSuperior.Size = new System.Drawing.Size(520, 55);
             this.pnlBarraSuperior.TabIndex = 0;
+            this.pnlBarraSuperior.MouseDown += new System.Windows.Forms.MouseEventHandler(this.pnlBarraSuperior_MouseDown);
             // 
             // pnlBotones
             // 
@@ -79,6 +80,7 @@
             this.lblTitulo.Size = new System.Drawing.Size(416, 70);
             this.lblTitulo.TabIndex = 0;
             this.lblTitulo.Text = "Nuevo contacto";
+            this.lblTitulo.MouseDown += new System.Windows.Forms.MouseEventHandler(this.pnlBarraSuperior_MouseDown);
             // 
             // pnlCerrar
             // 
@@ -91,6 +93,9 @@
             this.pnlCerrar.Padding = new System.Windows.Forms.Padding(13, 16, 13, 16);
             this.pnlCerrar.Size = new System.Drawing.Size(50, 55);
             this.pnlCerrar.TabIndex = 1;
+            this.pnlCerrar.Click += new System.EventHandler(this.picCerrar_Click);
+            this.pnlCerrar.MouseEnter += new System.EventHandler(this.pnlCerrar_MouseEnter);
+            this.pnlCerrar.MouseLeave += new System.EventHandler(this.pnlCerrar_MouseLeave);
             // 
             // picCerrar
             // 
@@ -101,6 +106,9 @@
             this.picCerrar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picCerrar.TabIndex = 0;
             this.picCerrar.TabStop = false;
+            this.picCerrar.Click += new System.EventHandler(this.picCerrar_Click);
+            this.picCerrar.MouseEnter += new System.EventHandler(this.pnlCerrar_MouseEnter);
+            this.picCerrar.MouseLeave += new System.EventHandler(this.pnlCerrar_MouseLeave);
             // 
             // frmContacto
             // 
