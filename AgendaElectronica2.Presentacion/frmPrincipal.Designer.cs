@@ -717,6 +717,7 @@
             this.txtBuscarContacto.Name = "txtBuscarContacto";
             this.txtBuscarContacto.Size = new System.Drawing.Size(320, 61);
             this.txtBuscarContacto.TabIndex = 0;
+            this.txtBuscarContacto.TextChanged += new System.EventHandler(this.txtBuscarContacto_TextChanged);
             this.txtBuscarContacto.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtBuscarContacto_KeyDown);
             // 
             // pnlVistaInicio

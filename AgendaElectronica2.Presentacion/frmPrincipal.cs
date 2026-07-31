@@ -343,6 +343,17 @@ namespace AgendaElectronica2.Presentacion
             }
         }
 
+        private void txtBuscarContacto_TextChanged(
+            object sender,
+            EventArgs e)
+        {
+            if (string.IsNullOrWhiteSpace(
+                txtBuscarContacto.Text))
+            {
+                CargarTarjetasContactos();
+            }
+        }
+
         private void btnEliminarContacto_Click(
             object sender,
             EventArgs e)
