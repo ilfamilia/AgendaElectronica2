@@ -123,6 +123,9 @@ namespace AgendaElectronica2.Presentacion.Controles
 
             pnlTarjeta.Paint +=
                 pnlTarjeta_Paint;
+
+            RegistrarEventosHover(
+                pnlTarjeta);
         }
 
         private void picModificar_Click(
@@ -194,6 +197,50 @@ namespace AgendaElectronica2.Presentacion.Controles
                 BorderStyle.None;
 
             ActualizarIconoFavorito();
+        }
+
+        private void RegistrarEventosHover(
+            Control control)
+        {
+            control.MouseEnter +=
+                Control_MouseEnter;
+
+            control.MouseLeave +=
+                Control_MouseLeave;
+
+            foreach (Control controlHijo
+                in control.Controls)
+            {
+                RegistrarEventosHover(
+                    controlHijo);
+            }
+        }
+
+        private void Control_MouseEnter(
+    object sender,
+    EventArgs e)
+        {
+            pnlTarjeta.BackColor =
+                Color.FromArgb(
+                    242,
+                    250,
+                    249);
+        }
+
+        private void Control_MouseLeave(
+            object sender,
+            EventArgs e)
+        {
+            Rectangle areaTarjeta =
+                pnlTarjeta.RectangleToScreen(
+                    pnlTarjeta.ClientRectangle);
+
+            if (!areaTarjeta.Contains(
+                Cursor.Position))
+            {
+                pnlTarjeta.BackColor =
+                    Color.White;
+            }
         }
 
         private void pnlTarjeta_Paint(
