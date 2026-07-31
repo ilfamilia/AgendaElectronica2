@@ -106,6 +106,7 @@
             this.lblDescripcionSeccion = new System.Windows.Forms.Label();
             this.lblTituloSeccion = new System.Windows.Forms.Label();
             this.btnEliminarContacto = new System.Windows.Forms.Button();
+            this.btnModificarContacto = new System.Windows.Forms.Button();
             this.pnlBarraSuperior.SuspendLayout();
             this.pnlBotonesVentana.SuspendLayout();
             this.pnlCerrar.SuspendLayout();
@@ -669,6 +670,7 @@
             // 
             // pnlHerramientasContactos
             // 
+            this.pnlHerramientasContactos.Controls.Add(this.btnModificarContacto);
             this.pnlHerramientasContactos.Controls.Add(this.btnEliminarContacto);
             this.pnlHerramientasContactos.Controls.Add(this.btnNuevoContacto);
             this.pnlHerramientasContactos.Controls.Add(this.btnBuscarContacto);
@@ -1086,6 +1088,17 @@
             this.btnEliminarContacto.UseVisualStyleBackColor = true;
             this.btnEliminarContacto.Click += new System.EventHandler(this.btnEliminarContacto_Click);
             // 
+            // btnModificarContacto
+            // 
+            this.btnModificarContacto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnModificarContacto.Location = new System.Drawing.Point(805, 30);
+            this.btnModificarContacto.Name = "btnModificarContacto";
+            this.btnModificarContacto.Size = new System.Drawing.Size(110, 38);
+            this.btnModificarContacto.TabIndex = 4;
+            this.btnModificarContacto.Text = "Modificar";
+            this.btnModificarContacto.UseVisualStyleBackColor = true;
+            this.btnModificarContacto.Click += new System.EventHandler(this.btnModificarContacto_Click);
+            // 
             // frmPrincipal
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(22F, 52F);
@@ -1246,6 +1259,7 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn colEmpresa;
         private System.Windows.Forms.DataGridViewTextBoxColumn colEsFavorito;
         private System.Windows.Forms.Button btnEliminarContacto;
+        private System.Windows.Forms.Button btnModificarContacto;
     }
 }
 

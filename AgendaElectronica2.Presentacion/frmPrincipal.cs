@@ -349,6 +349,13 @@ namespace AgendaElectronica2.Presentacion
             EliminarContactoSeleccionado();
         }
 
+        private void btnModificarContacto_Click(
+            object sender,
+            EventArgs e)
+        {
+            ModificarContactoSeleccionado();
+        }
+
         private void MostrarVistaInicio()
         {
             pnlVistaContactos.Visible =
@@ -582,6 +589,15 @@ namespace AgendaElectronica2.Presentacion
                 Color.White;
 
             btnEliminarContacto.FlatAppearance.BorderSize =
+                0;
+
+            btnModificarContacto.BackColor =
+                PaletaColores.TurquesaClaro;
+
+            btnModificarContacto.ForeColor =
+                Color.White;
+
+            btnModificarContacto.FlatAppearance.BorderSize =
                 0;
         }
 
