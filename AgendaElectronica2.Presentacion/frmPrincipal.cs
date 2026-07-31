@@ -647,14 +647,54 @@ namespace AgendaElectronica2.Presentacion
                 if (string.IsNullOrWhiteSpace(
                     textoBusqueda))
                 {
-                    CargarContactos();
+                    CargarTarjetasContactos();
 
                     return;
                 }
 
-                dgvContactos.DataSource =
+                flpContactos.SuspendLayout();
+
+                flpContactos.Controls.Clear();
+
+                var contactos =
                     contactoControlador.Buscar(
                         textoBusqueda);
+
+                foreach (var contacto in contactos)
+                {
+                    ucTarjetaContacto tarjeta =
+                        new ucTarjetaContacto();
+
+                    tarjeta.IdContacto =
+                        contacto.IdContacto;
+
+                    tarjeta.NombreCompleto =
+                        contacto.NombreCompleto;
+
+                    tarjeta.Telefono =
+                        contacto.TelefonoPrincipal;
+
+                    tarjeta.Correo =
+                        contacto.CorreoPrincipal;
+
+                    tarjeta.EmpresaCargo =
+                        contacto.Empresa;
+
+                    tarjeta.EsFavorito =
+                        contacto.EsFavorito;
+
+                    tarjeta.ModificarClick +=
+                        Tarjeta_ModificarClick;
+
+                    tarjeta.EliminarClick +=
+                        Tarjeta_EliminarClick;
+
+                    tarjeta.FavoritoClick +=
+                        Tarjeta_FavoritoClick;
+
+                    flpContactos.Controls.Add(
+                        tarjeta);
+                }
             }
             catch (Exception ex)
             {
@@ -663,6 +703,10 @@ namespace AgendaElectronica2.Presentacion
                     "No se pudieron buscar los contactos",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error);
+            }
+            finally
+            {
+                flpContactos.ResumeLayout();
             }
         }
 
