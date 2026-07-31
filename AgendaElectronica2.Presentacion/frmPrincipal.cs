@@ -345,6 +345,22 @@ namespace AgendaElectronica2.Presentacion
             EjecutarBusquedaRapida();
         }
 
+        private void txtBusquedaRapida_KeyDown(
+            object sender,
+            KeyEventArgs e)
+        {
+            if (e.KeyCode !=
+                Keys.Enter)
+            {
+                return;
+            }
+
+            EjecutarBusquedaRapida();
+
+            e.SuppressKeyPress =
+                true;
+        }
+
         private void dgvContactos_CellDoubleClick(
             object sender,
             DataGridViewCellEventArgs e)

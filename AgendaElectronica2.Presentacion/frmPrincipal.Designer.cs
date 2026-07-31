@@ -770,6 +770,7 @@
             this.txtBusquedaRapida.Name = "txtBusquedaRapida";
             this.txtBusquedaRapida.Size = new System.Drawing.Size(320, 61);
             this.txtBusquedaRapida.TabIndex = 1;
+            this.txtBusquedaRapida.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtBusquedaRapida_KeyDown);
             // 
             // lblBusquedaRapida
             // 
