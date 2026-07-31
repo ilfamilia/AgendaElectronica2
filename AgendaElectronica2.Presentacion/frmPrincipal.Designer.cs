@@ -413,6 +413,7 @@
             this.pnlOpcionFavoritos.Name = "pnlOpcionFavoritos";
             this.pnlOpcionFavoritos.Size = new System.Drawing.Size(220, 55);
             this.pnlOpcionFavoritos.TabIndex = 3;
+            this.pnlOpcionFavoritos.Click += new System.EventHandler(this.opcionFavoritos_Click);
             this.pnlOpcionFavoritos.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
             this.pnlOpcionFavoritos.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
@@ -426,6 +427,7 @@
             this.lblFavoritos.Size = new System.Drawing.Size(193, 57);
             this.lblFavoritos.TabIndex = 1;
             this.lblFavoritos.Text = "Favoritos";
+            this.lblFavoritos.Click += new System.EventHandler(this.opcionFavoritos_Click);
             this.lblFavoritos.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
             this.lblFavoritos.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
@@ -437,6 +439,7 @@
             this.picFavoritos.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picFavoritos.TabIndex = 0;
             this.picFavoritos.TabStop = false;
+            this.picFavoritos.Click += new System.EventHandler(this.opcionFavoritos_Click);
             this.picFavoritos.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
             this.picFavoritos.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 

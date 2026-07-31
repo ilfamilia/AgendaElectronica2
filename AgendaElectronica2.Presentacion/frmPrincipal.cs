@@ -268,6 +268,13 @@ namespace AgendaElectronica2.Presentacion
             MostrarVistaContactos();
         }
 
+        private void opcionFavoritos_Click(
+            object sender,
+            EventArgs e)
+        {
+            MostrarVistaFavoritos();
+        }
+
         private void opcionInicio_Click(
             object sender,
             EventArgs e)
@@ -327,6 +334,25 @@ namespace AgendaElectronica2.Presentacion
                 "Administra los contactos registrados";
 
             CargarTarjetasContactos();
+        }
+
+        private void MostrarVistaFavoritos()
+        {
+            pnlVistaInicio.Visible =
+                false;
+
+            pnlVistaContactos.Visible =
+                true;
+
+            pnlVistaContactos.BringToFront();
+
+            lblTituloSeccion.Text =
+                "Favoritos";
+
+            lblDescripcionSeccion.Text =
+                "Contactos marcados como favoritos";
+
+            CargarTarjetasFavoritos();
         }
 
         private void txtBuscarContacto_KeyDown(
@@ -887,6 +913,70 @@ namespace AgendaElectronica2.Presentacion
                 MessageBox.Show(
                     ex.Message,
                     "No se pudieron cargar los contactos",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
+            }
+            finally
+            {
+                flpContactos.ResumeLayout();
+            }
+        }
+
+        private void CargarTarjetasFavoritos()
+        {
+            try
+            {
+                flpContactos.SuspendLayout();
+
+                flpContactos.Controls.Clear();
+
+                var contactos =
+                    contactoControlador.Listar()
+                        .Where(
+                            contacto =>
+                                contacto.EsFavorito);
+
+                foreach (var contacto in contactos)
+                {
+                    ucTarjetaContacto tarjeta =
+                        new ucTarjetaContacto();
+
+                    tarjeta.IdContacto =
+                        contacto.IdContacto;
+
+                    tarjeta.NombreCompleto =
+                        contacto.NombreCompleto;
+
+                    tarjeta.Telefono =
+                        contacto.TelefonoPrincipal;
+
+                    tarjeta.Correo =
+                        contacto.CorreoPrincipal;
+
+                    tarjeta.EmpresaCargo =
+                        contacto.Empresa;
+
+                    tarjeta.EsFavorito =
+                        contacto.EsFavorito;
+
+                    tarjeta.ModificarClick +=
+                        Tarjeta_ModificarClick;
+
+                    tarjeta.EliminarClick +=
+                        Tarjeta_EliminarClick;
+
+                    tarjeta.FavoritoClick +=
+                        Tarjeta_FavoritoClick;
+
+                    flpContactos.Controls.Add(
+                        tarjeta);
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    ex.Message,
+                    "No se pudieron cargar los favoritos",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error);
             }
