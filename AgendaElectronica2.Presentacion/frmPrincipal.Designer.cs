@@ -98,10 +98,10 @@
             this.lblTextoCategorias = new System.Windows.Forms.Label();
             this.lblCantidadCategorias = new System.Windows.Forms.Label();
             this.picTarjetaCategorias = new System.Windows.Forms.PictureBox();
-            this.pnlTarjetaNotas = new System.Windows.Forms.Panel();
-            this.lblTextoNotas = new System.Windows.Forms.Label();
-            this.lblCantidadNotas = new System.Windows.Forms.Label();
-            this.picTarjetaNotas = new System.Windows.Forms.PictureBox();
+            this.pnlTarjetaProximosCumpleanos = new System.Windows.Forms.Panel();
+            this.lblProximosCumpleanos = new System.Windows.Forms.Label();
+            this.lblCantidadProximosCumpleanos = new System.Windows.Forms.Label();
+            this.picTarjetaProximosCumpleanos = new System.Windows.Forms.PictureBox();
             this.pnlEncabezadoContenido = new System.Windows.Forms.Panel();
             this.lblDescripcionSeccion = new System.Windows.Forms.Label();
             this.lblTituloSeccion = new System.Windows.Forms.Label();
@@ -147,8 +147,8 @@
             ((System.ComponentModel.ISupportInitialize)(this.picTarjetaFavoritos)).BeginInit();
             this.pnlTarjetaCategorias.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picTarjetaCategorias)).BeginInit();
-            this.pnlTarjetaNotas.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.picTarjetaNotas)).BeginInit();
+            this.pnlTarjetaProximosCumpleanos.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picTarjetaProximosCumpleanos)).BeginInit();
             this.pnlEncabezadoContenido.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -868,7 +868,7 @@
             this.flpResumen.Controls.Add(this.pnlTarjetaContactos);
             this.flpResumen.Controls.Add(this.pnlTarjetaFavoritos);
             this.flpResumen.Controls.Add(this.pnlTarjetaCategorias);
-            this.flpResumen.Controls.Add(this.pnlTarjetaNotas);
+            this.flpResumen.Controls.Add(this.pnlTarjetaProximosCumpleanos);
             this.flpResumen.Dock = System.Windows.Forms.DockStyle.Top;
             this.flpResumen.Location = new System.Drawing.Point(25, 25);
             this.flpResumen.Name = "flpResumen";
@@ -1011,50 +1011,49 @@
             this.picTarjetaCategorias.TabIndex = 0;
             this.picTarjetaCategorias.TabStop = false;
             // 
-            // pnlTarjetaNotas
+            // pnlTarjetaProximosCumpleanos
             // 
-            this.pnlTarjetaNotas.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pnlTarjetaNotas.Controls.Add(this.lblTextoNotas);
-            this.pnlTarjetaNotas.Controls.Add(this.lblCantidadNotas);
-            this.pnlTarjetaNotas.Controls.Add(this.picTarjetaNotas);
-            this.pnlTarjetaNotas.Location = new System.Drawing.Point(675, 0);
-            this.pnlTarjetaNotas.Margin = new System.Windows.Forms.Padding(0, 0, 15, 0);
-            this.pnlTarjetaNotas.Name = "pnlTarjetaNotas";
-            this.pnlTarjetaNotas.Size = new System.Drawing.Size(210, 105);
-            this.pnlTarjetaNotas.TabIndex = 3;
+            this.pnlTarjetaProximosCumpleanos.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlTarjetaProximosCumpleanos.Controls.Add(this.lblProximosCumpleanos);
+            this.pnlTarjetaProximosCumpleanos.Controls.Add(this.lblCantidadProximosCumpleanos);
+            this.pnlTarjetaProximosCumpleanos.Controls.Add(this.picTarjetaProximosCumpleanos);
+            this.pnlTarjetaProximosCumpleanos.Location = new System.Drawing.Point(675, 0);
+            this.pnlTarjetaProximosCumpleanos.Margin = new System.Windows.Forms.Padding(0, 0, 15, 0);
+            this.pnlTarjetaProximosCumpleanos.Name = "pnlTarjetaProximosCumpleanos";
+            this.pnlTarjetaProximosCumpleanos.Size = new System.Drawing.Size(210, 105);
+            this.pnlTarjetaProximosCumpleanos.TabIndex = 3;
             // 
-            // lblTextoNotas
+            // lblProximosCumpleanos
             // 
-            this.lblTextoNotas.AutoSize = true;
-            this.lblTextoNotas.BackColor = System.Drawing.Color.Transparent;
-            this.lblTextoNotas.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTextoNotas.ForeColor = System.Drawing.Color.DimGray;
-            this.lblTextoNotas.Location = new System.Drawing.Point(80, 55);
-            this.lblTextoNotas.Name = "lblTextoNotas";
-            this.lblTextoNotas.Size = new System.Drawing.Size(127, 54);
-            this.lblTextoNotas.TabIndex = 2;
-            this.lblTextoNotas.Text = "Notas";
+            this.lblProximosCumpleanos.BackColor = System.Drawing.Color.Transparent;
+            this.lblProximosCumpleanos.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblProximosCumpleanos.ForeColor = System.Drawing.Color.DimGray;
+            this.lblProximosCumpleanos.Location = new System.Drawing.Point(80, 55);
+            this.lblProximosCumpleanos.Name = "lblProximosCumpleanos";
+            this.lblProximosCumpleanos.Size = new System.Drawing.Size(120, 42);
+            this.lblProximosCumpleanos.TabIndex = 2;
+            this.lblProximosCumpleanos.Text = "Próximos cumpleaños";
             // 
-            // lblCantidadNotas
+            // lblCantidadProximosCumpleanos
             // 
-            this.lblCantidadNotas.AutoSize = true;
-            this.lblCantidadNotas.BackColor = System.Drawing.Color.Transparent;
-            this.lblCantidadNotas.Font = new System.Drawing.Font("Segoe UI", 20F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCantidadNotas.Location = new System.Drawing.Point(78, 16);
-            this.lblCantidadNotas.Name = "lblCantidadNotas";
-            this.lblCantidadNotas.Size = new System.Drawing.Size(91, 106);
-            this.lblCantidadNotas.TabIndex = 1;
-            this.lblCantidadNotas.Text = "0";
+            this.lblCantidadProximosCumpleanos.AutoSize = true;
+            this.lblCantidadProximosCumpleanos.BackColor = System.Drawing.Color.Transparent;
+            this.lblCantidadProximosCumpleanos.Font = new System.Drawing.Font("Segoe UI", 20F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCantidadProximosCumpleanos.Location = new System.Drawing.Point(78, 16);
+            this.lblCantidadProximosCumpleanos.Name = "lblCantidadProximosCumpleanos";
+            this.lblCantidadProximosCumpleanos.Size = new System.Drawing.Size(91, 106);
+            this.lblCantidadProximosCumpleanos.TabIndex = 1;
+            this.lblCantidadProximosCumpleanos.Text = "0";
             // 
-            // picTarjetaNotas
+            // picTarjetaProximosCumpleanos
             // 
-            this.picTarjetaNotas.BackColor = System.Drawing.Color.Transparent;
-            this.picTarjetaNotas.Location = new System.Drawing.Point(18, 20);
-            this.picTarjetaNotas.Name = "picTarjetaNotas";
-            this.picTarjetaNotas.Size = new System.Drawing.Size(42, 42);
-            this.picTarjetaNotas.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.picTarjetaNotas.TabIndex = 0;
-            this.picTarjetaNotas.TabStop = false;
+            this.picTarjetaProximosCumpleanos.BackColor = System.Drawing.Color.Transparent;
+            this.picTarjetaProximosCumpleanos.Location = new System.Drawing.Point(18, 20);
+            this.picTarjetaProximosCumpleanos.Name = "picTarjetaProximosCumpleanos";
+            this.picTarjetaProximosCumpleanos.Size = new System.Drawing.Size(42, 42);
+            this.picTarjetaProximosCumpleanos.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.picTarjetaProximosCumpleanos.TabIndex = 0;
+            this.picTarjetaProximosCumpleanos.TabStop = false;
             // 
             // pnlEncabezadoContenido
             // 
@@ -1201,9 +1200,9 @@
             this.pnlTarjetaCategorias.ResumeLayout(false);
             this.pnlTarjetaCategorias.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picTarjetaCategorias)).EndInit();
-            this.pnlTarjetaNotas.ResumeLayout(false);
-            this.pnlTarjetaNotas.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.picTarjetaNotas)).EndInit();
+            this.pnlTarjetaProximosCumpleanos.ResumeLayout(false);
+            this.pnlTarjetaProximosCumpleanos.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picTarjetaProximosCumpleanos)).EndInit();
             this.pnlEncabezadoContenido.ResumeLayout(false);
             this.pnlEncabezadoContenido.PerformLayout();
             this.ResumeLayout(false);
@@ -1262,10 +1261,10 @@
         private System.Windows.Forms.Label lblCantidadCategorias;
         private System.Windows.Forms.PictureBox picTarjetaCategorias;
         private System.Windows.Forms.Label lblTextoCategorias;
-        private System.Windows.Forms.Panel pnlTarjetaNotas;
-        private System.Windows.Forms.PictureBox picTarjetaNotas;
-        private System.Windows.Forms.Label lblCantidadNotas;
-        private System.Windows.Forms.Label lblTextoNotas;
+        private System.Windows.Forms.Panel pnlTarjetaProximosCumpleanos;
+        private System.Windows.Forms.PictureBox picTarjetaProximosCumpleanos;
+        private System.Windows.Forms.Label lblCantidadProximosCumpleanos;
+        private System.Windows.Forms.Label lblProximosCumpleanos;
         private System.Windows.Forms.Panel pnlActividadReciente;
         private System.Windows.Forms.Label lblActividadReciente;
         private System.Windows.Forms.DataGridView dgvActividadReciente;

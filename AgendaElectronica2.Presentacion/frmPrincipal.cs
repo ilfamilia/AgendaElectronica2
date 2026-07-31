@@ -483,6 +483,10 @@ namespace AgendaElectronica2.Presentacion
                 lblCantidadCategorias.Text =
                     contadores.TotalCategorias
                         .ToString();
+
+                lblCantidadProximosCumpleanos.Text =
+                    contadores.CumpleanosProximos
+        .ToString();
             }
             catch (Exception ex)
             {
@@ -523,7 +527,7 @@ namespace AgendaElectronica2.Presentacion
             lblCantidadCategorias.ForeColor =
                 PaletaColores.TurquesaClaro;
 
-            lblCantidadNotas.ForeColor =
+            lblCantidadProximosCumpleanos.ForeColor =
                 PaletaColores.Terracota;
 
             picMinimizar.Image =
@@ -565,8 +569,8 @@ namespace AgendaElectronica2.Presentacion
             picTarjetaCategorias.Image =
                 Iconos.CategoriaGris;
 
-            picTarjetaNotas.Image =
-                Iconos.NotaGris;
+            picTarjetaProximosCumpleanos.Image =
+                Iconos.CumpleAnoPastelGris;
 
             lblActividadReciente.ForeColor =
                 PaletaColores.TurquesaOscuro;

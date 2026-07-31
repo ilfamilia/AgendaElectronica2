@@ -103,6 +103,15 @@ namespace AgendaElectronica2.Presentacion.Estilos
             }
         }
 
+        public static Image CumpleAnoPastelGris
+        {
+            get
+            {
+                return Properties.Resources
+                    .iconoCumpleAnioPastelGris;
+            }
+        }
+
         public static Image Editar
         {
             get

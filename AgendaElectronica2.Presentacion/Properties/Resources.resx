@@ -193,6 +193,9 @@
   <data name="iconoCumpleAnioPastel" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Recursos\Iconos\birthday-cake.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="iconoCumpleAnioPastelGris" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Recursos\Iconos\birthday-cake-grey.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="iconoCumpleAnioRegalo" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Recursos\Iconos\birthday-gift.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
