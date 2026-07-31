@@ -972,6 +972,36 @@ namespace AgendaElectronica2.Presentacion
                 var contactos =
                     contactoControlador.Listar();
 
+                if (contactos.Count == 0)
+                {
+                    Label lblSinContactos =
+                        new Label();
+
+                    lblSinContactos.AutoSize =
+                        true;
+
+                    lblSinContactos.Font =
+                        new Font(
+                            "Segoe UI",
+                            11F,
+                            FontStyle.Regular);
+
+                    lblSinContactos.ForeColor =
+                        Color.DimGray;
+
+                    lblSinContactos.Margin =
+                        new Padding(
+                            20);
+
+                    lblSinContactos.Text =
+                        "Todavía no tienes contactos registrados.";
+
+                    flpContactos.Controls.Add(
+                        lblSinContactos);
+
+                    return;
+                }
+
                 foreach (var contacto in contactos)
                 {
                     ucTarjetaContacto tarjeta =
