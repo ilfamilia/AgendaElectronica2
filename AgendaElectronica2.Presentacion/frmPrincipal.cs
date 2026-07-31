@@ -814,6 +814,15 @@ namespace AgendaElectronica2.Presentacion
                     tarjeta.EsFavorito =
                         contacto.EsFavorito;
 
+                    tarjeta.ModificarClick +=
+                        Tarjeta_ModificarClick;
+
+                    tarjeta.EliminarClick +=
+                        Tarjeta_EliminarClick;
+
+                    tarjeta.FavoritoClick +=
+                        Tarjeta_FavoritoClick;
+
                     flpContactos.Controls.Add(
                         tarjeta);
                 }
@@ -829,6 +838,113 @@ namespace AgendaElectronica2.Presentacion
             finally
             {
                 flpContactos.ResumeLayout();
+            }
+        }
+
+        private void Tarjeta_ModificarClick(
+            object sender,
+            EventArgs e)
+        {
+            ucTarjetaContacto tarjeta =
+                sender as ucTarjetaContacto;
+
+            if (tarjeta == null)
+            {
+                return;
+            }
+
+            using (frmContacto formulario =
+                new frmContacto(
+                    contactoControlador,
+                    tarjeta.IdContacto))
+            {
+                if (formulario.ShowDialog() ==
+                    DialogResult.OK)
+                {
+                    CargarTarjetasContactos();
+                }
+            }
+        }
+
+        private void Tarjeta_EliminarClick(
+    object sender,
+    EventArgs e)
+        {
+            ucTarjetaContacto tarjeta =
+                sender as ucTarjetaContacto;
+
+            if (tarjeta == null)
+            {
+                return;
+            }
+
+            DialogResult respuesta =
+                MessageBox.Show(
+                    "¿Seguro que deseas eliminar este contacto?",
+                    "Confirmar eliminación",
+                    MessageBoxButtons.YesNo,
+                    MessageBoxIcon.Warning);
+
+            if (respuesta !=
+                DialogResult.Yes)
+            {
+                return;
+            }
+
+            try
+            {
+                contactoControlador.Eliminar(
+                    tarjeta.IdContacto);
+
+                MessageBox.Show(
+                    "El contacto se eliminó correctamente.",
+                    "Contacto eliminado",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
+
+                CargarTarjetasContactos();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    ex.Message,
+                    "No se pudo eliminar el contacto",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
+            }
+        }
+
+        private void Tarjeta_FavoritoClick(
+            object sender,
+            EventArgs e)
+        {
+            ucTarjetaContacto tarjeta =
+                sender as ucTarjetaContacto;
+
+            if (tarjeta == null)
+            {
+                return;
+            }
+
+            bool nuevoEstadoFavorito =
+                !tarjeta.EsFavorito;
+
+            try
+            {
+                contactoControlador.CambiarFavorito(
+                    tarjeta.IdContacto,
+                    nuevoEstadoFavorito);
+
+                tarjeta.EsFavorito =
+                    nuevoEstadoFavorito;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    ex.Message,
+                    "No se pudo actualizar el favorito",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
             }
         }
     }
