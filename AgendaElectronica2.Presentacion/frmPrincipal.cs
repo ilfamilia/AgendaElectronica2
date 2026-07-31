@@ -381,8 +381,17 @@ namespace AgendaElectronica2.Presentacion
             object sender,
             EventArgs e)
         {
-            if (string.IsNullOrWhiteSpace(
+            if (!string.IsNullOrWhiteSpace(
                 txtBuscarContacto.Text))
+            {
+                return;
+            }
+
+            if (mostrandoSoloFavoritos)
+            {
+                CargarTarjetasFavoritos();
+            }
+            else
             {
                 CargarTarjetasContactos();
             }
@@ -692,7 +701,14 @@ namespace AgendaElectronica2.Presentacion
                 if (string.IsNullOrWhiteSpace(
                     textoBusqueda))
                 {
-                    CargarTarjetasContactos();
+                    if (mostrandoSoloFavoritos)
+                    {
+                        CargarTarjetasFavoritos();
+                    }
+                    else
+                    {
+                        CargarTarjetasContactos();
+                    }
 
                     return;
                 }
@@ -703,7 +719,17 @@ namespace AgendaElectronica2.Presentacion
 
                 var contactos =
                     contactoControlador.Buscar(
-                        textoBusqueda);
+                    textoBusqueda);
+
+                if (mostrandoSoloFavoritos)
+                {
+                    contactos =
+                        contactos
+                            .Where(
+                                contacto =>
+                                    contacto.EsFavorito)
+                            .ToList();
+                }
 
                 foreach (var contacto in contactos)
                 {
