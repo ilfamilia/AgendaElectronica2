@@ -24,6 +24,8 @@ namespace AgendaElectronica2.Presentacion.Controles
 
         private bool esFavorito;
 
+        private bool estaResaltada;
+
         public bool EsFavorito
         {
             get
@@ -217,14 +219,19 @@ namespace AgendaElectronica2.Presentacion.Controles
         }
 
         private void Control_MouseEnter(
-    object sender,
-    EventArgs e)
+            object sender,
+            EventArgs e)
         {
+            estaResaltada =
+                true;
+
             pnlTarjeta.BackColor =
                 Color.FromArgb(
                     242,
                     250,
                     249);
+
+            pnlTarjeta.Invalidate();
         }
 
         private void Control_MouseLeave(
@@ -238,8 +245,13 @@ namespace AgendaElectronica2.Presentacion.Controles
             if (!areaTarjeta.Contains(
                 Cursor.Position))
             {
+                estaResaltada =
+                    false;
+
                 pnlTarjeta.BackColor =
                     Color.White;
+
+                pnlTarjeta.Invalidate();
             }
         }
 
@@ -247,12 +259,17 @@ namespace AgendaElectronica2.Presentacion.Controles
             object sender,
             PaintEventArgs e)
         {
+            Color colorBorde =
+                estaResaltada
+        ? PaletaColores.TurquesaClaro
+        : Color.FromArgb(
+            220,
+            220,
+            220);
+
             using (Pen lapizBorde =
                 new Pen(
-                    Color.FromArgb(
-                        220,
-                        220,
-                        220)))
+                    colorBorde))
             {
                 Rectangle rectangulo =
                     new Rectangle(
