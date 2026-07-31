@@ -20,6 +20,8 @@ namespace AgendaElectronica2.Presentacion
         private readonly ContactoControlador
             contactoControlador;
 
+        private bool mostrandoSoloFavoritos;
+
         public frmPrincipal(
             ContactoControlador contactoControlador)
         {
@@ -333,6 +335,9 @@ namespace AgendaElectronica2.Presentacion
             lblDescripcionSeccion.Text =
                 "Administra los contactos registrados";
 
+            mostrandoSoloFavoritos =
+                false;
+
             CargarTarjetasContactos();
         }
 
@@ -351,6 +356,9 @@ namespace AgendaElectronica2.Presentacion
 
             lblDescripcionSeccion.Text =
                 "Contactos marcados como favoritos";
+
+            mostrandoSoloFavoritos =
+                true;
 
             CargarTarjetasFavoritos();
         }
@@ -1082,6 +1090,11 @@ namespace AgendaElectronica2.Presentacion
 
                 tarjeta.EsFavorito =
                     nuevoEstadoFavorito;
+
+                if (mostrandoSoloFavoritos)
+                {
+                    CargarTarjetasFavoritos();
+                }
             }
             catch (Exception ex)
             {
