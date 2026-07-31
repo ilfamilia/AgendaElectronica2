@@ -282,7 +282,11 @@ namespace AgendaElectronica2.Presentacion
                 new frmContacto(
                     contactoControlador))
             {
-                formulario.ShowDialog();
+                if (formulario.ShowDialog() ==
+                    DialogResult.OK)
+                {
+                    CargarContactos();
+                }
             }
         }
 
@@ -301,6 +305,8 @@ namespace AgendaElectronica2.Presentacion
 
             lblDescripcionSeccion.Text =
                 "Administra los contactos registrados";
+
+            CargarContactos();
         }
 
         private void MostrarVistaInicio()
@@ -542,6 +548,23 @@ namespace AgendaElectronica2.Presentacion
             {
                 picMaximizar.Image =
                     Iconos.Maximizar;
+            }
+        }
+
+        private void CargarContactos()
+        {
+            try
+            {
+                dgvContactos.DataSource =
+                    contactoControlador.Listar();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    ex.Message,
+                    "No se pudieron cargar los contactos",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
             }
         }
     }
