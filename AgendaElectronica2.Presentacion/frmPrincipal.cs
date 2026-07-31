@@ -345,6 +345,8 @@ namespace AgendaElectronica2.Presentacion
             mostrandoSoloFavoritos =
                 false;
 
+            txtBuscarContacto.Clear();
+
             CargarTarjetasContactos();
         }
 
@@ -366,6 +368,8 @@ namespace AgendaElectronica2.Presentacion
 
             mostrandoSoloFavoritos =
                 true;
+
+            txtBuscarContacto.Clear();
 
             CargarTarjetasFavoritos();
         }
