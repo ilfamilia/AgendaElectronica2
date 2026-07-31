@@ -86,7 +86,7 @@
             // picFavorito
             // 
             this.picFavorito.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.picFavorito.Location = new System.Drawing.Point(15, 170);
+            this.picFavorito.Location = new System.Drawing.Point(285, 18);
             this.picFavorito.Name = "picFavorito";
             this.picFavorito.Size = new System.Drawing.Size(24, 24);
             this.picFavorito.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -120,7 +120,7 @@
             this.lblEmpresaCargo.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblEmpresaCargo.Location = new System.Drawing.Point(90, 47);
             this.lblEmpresaCargo.Name = "lblEmpresaCargo";
-            this.lblEmpresaCargo.Size = new System.Drawing.Size(210, 26);
+            this.lblEmpresaCargo.Size = new System.Drawing.Size(180, 26);
             this.lblEmpresaCargo.TabIndex = 2;
             this.lblEmpresaCargo.Text = "Empresa o cargo";
             this.lblEmpresaCargo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -131,7 +131,7 @@
             this.lblNombreCompleto.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblNombreCompleto.Location = new System.Drawing.Point(90, 15);
             this.lblNombreCompleto.Name = "lblNombreCompleto";
-            this.lblNombreCompleto.Size = new System.Drawing.Size(210, 32);
+            this.lblNombreCompleto.Size = new System.Drawing.Size(180, 32);
             this.lblNombreCompleto.TabIndex = 1;
             this.lblNombreCompleto.Text = "Nombre del contacto";
             this.lblNombreCompleto.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;

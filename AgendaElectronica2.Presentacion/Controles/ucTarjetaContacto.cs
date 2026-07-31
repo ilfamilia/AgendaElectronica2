@@ -225,7 +225,7 @@ namespace AgendaElectronica2.Presentacion.Controles
             picFavorito.Image =
                 EsFavorito
                     ? Iconos.FavoritoDorado
-                    : Iconos.Favorito;
+                    : Iconos.FavoritoGris;
         }
     }
 }
