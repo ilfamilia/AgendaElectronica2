@@ -610,6 +610,7 @@
             this.dgvContactos.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dgvContactos.Size = new System.Drawing.Size(930, 450);
             this.dgvContactos.TabIndex = 1;
+            this.dgvContactos.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvContactos_CellDoubleClick);
             // 
             // colIdContacto
             // 

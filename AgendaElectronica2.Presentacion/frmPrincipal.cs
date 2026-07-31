@@ -297,6 +297,18 @@ namespace AgendaElectronica2.Presentacion
             BuscarContactos();
         }
 
+        private void dgvContactos_CellDoubleClick(
+            object sender,
+            DataGridViewCellEventArgs e)
+        {
+            if (e.RowIndex < 0)
+            {
+                return;
+            }
+
+            ModificarContactoSeleccionado();
+        }
+
         private void MostrarVistaContactos()
         {
             pnlVistaInicio.Visible =
@@ -615,6 +627,52 @@ namespace AgendaElectronica2.Presentacion
                     "No se pudieron buscar los contactos",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error);
+            }
+        }
+
+        private void ModificarContactoSeleccionado()
+        {
+            if (dgvContactos.CurrentRow == null)
+            {
+                MessageBox.Show(
+                    "Selecciona un contacto para modificar.",
+                    "Contacto no seleccionado",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
+
+                return;
+            }
+
+            object valorId =
+                dgvContactos.CurrentRow.Cells[
+                    "colIdContacto"].Value;
+
+            if (valorId == null ||
+                valorId == DBNull.Value)
+            {
+                MessageBox.Show(
+                    "No se pudo obtener el contacto seleccionado.",
+                    "Dato no disponible",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning);
+
+                return;
+            }
+
+            int idContacto =
+                Convert.ToInt32(
+                    valorId);
+
+            using (frmContacto formulario =
+                new frmContacto(
+                    contactoControlador,
+                    idContacto))
+            {
+                if (formulario.ShowDialog() ==
+                    DialogResult.OK)
+                {
+                    CargarContactos();
+                }
             }
         }
     }

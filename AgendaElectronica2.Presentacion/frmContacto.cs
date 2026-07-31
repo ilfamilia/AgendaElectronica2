@@ -3,6 +3,7 @@ using System.Drawing;
 using System.Runtime.InteropServices;
 using System.Windows.Forms;
 using AgendaElectronica2.Controladores;
+using AgendaElectronica2.Entidades.DTOs;
 using AgendaElectronica2.Entidades.Entidades;
 using AgendaElectronica2.Presentacion.Estilos;
 
@@ -23,6 +24,8 @@ namespace AgendaElectronica2.Presentacion
 
         private readonly ContactoControlador
             contactoControlador;
+
+        private int? idContacto;
 
         public frmContacto()
         {
@@ -50,6 +53,26 @@ namespace AgendaElectronica2.Presentacion
 
             this.contactoControlador =
                 contactoControlador;
+        }
+
+        public frmContacto(
+            ContactoControlador contactoControlador,
+            int idContacto)
+            : this(contactoControlador)
+        {
+            if (idContacto <= 0)
+            {
+                throw new ArgumentOutOfRangeException(
+                    nameof(idContacto));
+            }
+
+            this.idContacto =
+                idContacto;
+
+            lblTitulo.Text =
+                "Modificar contacto";
+
+            CargarContacto();
         }
 
         private void picCerrar_Click(
@@ -111,13 +134,28 @@ namespace AgendaElectronica2.Presentacion
                 Contacto contacto =
                     ConstruirContacto();
 
-                int idContacto =
+                string mensaje;
+
+                if (idContacto.HasValue)
+                {
+                    contactoControlador.Actualizar(
+                        contacto);
+
+                    mensaje =
+                        "El contacto se modificó correctamente.";
+                }
+                else
+                {
                     contactoControlador.Insertar(
                         contacto);
 
+                    mensaje =
+                        "El contacto se guardó correctamente.";
+                }
+
                 MessageBox.Show(
-                    "El contacto se guardó correctamente.",
-                    "Contacto guardado",
+                    mensaje,
+                    "Operación completada",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Information);
 
@@ -183,6 +221,12 @@ namespace AgendaElectronica2.Presentacion
             Contacto contacto =
                 new Contacto();
 
+            if (idContacto.HasValue)
+            {
+                contacto.IdContacto =
+                    idContacto.Value;
+            }
+
             contacto.Nombres =
                 txtNombres.Text.Trim();
 
@@ -210,6 +254,80 @@ namespace AgendaElectronica2.Presentacion
                     : null;
 
             return contacto;
+        }
+
+        private void CargarContacto()
+        {
+            if (!idContacto.HasValue)
+            {
+                return;
+            }
+
+            try
+            {
+                ContactoDetalleDto detalle =
+                    contactoControlador.ObtenerDetalle(
+                        idContacto.Value);
+
+                if (detalle == null ||
+                    detalle.Contacto == null)
+                {
+                    MessageBox.Show(
+                        "No se encontró el contacto seleccionado.",
+                        "Contacto no encontrado",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Warning);
+
+                    Close();
+
+                    return;
+                }
+
+                Contacto contacto =
+                    detalle.Contacto;
+
+                txtNombres.Text =
+                    contacto.Nombres;
+
+                txtApellidos.Text =
+                    contacto.Apellidos;
+
+                txtEmpresa.Text =
+                    contacto.Empresa;
+
+                txtCargo.Text =
+                    contacto.Cargo;
+
+                txtDireccion.Text =
+                    contacto.Direccion;
+
+                chkEsFavorito.Checked =
+                    contacto.EsFavorito;
+
+                if (contacto.FechaNacimiento.HasValue)
+                {
+                    dtpFechaNacimiento.Checked =
+                        true;
+
+                    dtpFechaNacimiento.Value =
+                        contacto.FechaNacimiento.Value;
+                }
+                else
+                {
+                    dtpFechaNacimiento.Checked =
+                        false;
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    ex.Message,
+                    "No se pudo cargar el contacto",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
+
+                Close();
+            }
         }
     }
 }
