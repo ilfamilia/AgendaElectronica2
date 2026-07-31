@@ -34,7 +34,21 @@
             this.lblTitulo = new System.Windows.Forms.Label();
             this.pnlCerrar = new System.Windows.Forms.Panel();
             this.picCerrar = new System.Windows.Forms.PictureBox();
+            this.lblNombres = new System.Windows.Forms.Label();
+            this.txtNombres = new System.Windows.Forms.TextBox();
+            this.lblApellidos = new System.Windows.Forms.Label();
+            this.txtApellidos = new System.Windows.Forms.TextBox();
+            this.lblFechaNacimiento = new System.Windows.Forms.Label();
+            this.dtpFechaNacimiento = new System.Windows.Forms.DateTimePicker();
+            this.lblEmpresa = new System.Windows.Forms.Label();
+            this.txtEmpresa = new System.Windows.Forms.TextBox();
+            this.lblCargo = new System.Windows.Forms.Label();
+            this.txtCargo = new System.Windows.Forms.TextBox();
+            this.lblDireccion = new System.Windows.Forms.Label();
+            this.txtDireccion = new System.Windows.Forms.TextBox();
+            this.chkEsFavorito = new System.Windows.Forms.CheckBox();
             this.pnlBarraSuperior.SuspendLayout();
+            this.pnlContenido.SuspendLayout();
             this.pnlCerrar.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picCerrar)).BeginInit();
             this.SuspendLayout();
@@ -62,6 +76,19 @@
             // pnlContenido
             // 
             this.pnlContenido.AutoScroll = true;
+            this.pnlContenido.Controls.Add(this.chkEsFavorito);
+            this.pnlContenido.Controls.Add(this.txtDireccion);
+            this.pnlContenido.Controls.Add(this.lblDireccion);
+            this.pnlContenido.Controls.Add(this.txtCargo);
+            this.pnlContenido.Controls.Add(this.lblCargo);
+            this.pnlContenido.Controls.Add(this.txtEmpresa);
+            this.pnlContenido.Controls.Add(this.lblEmpresa);
+            this.pnlContenido.Controls.Add(this.dtpFechaNacimiento);
+            this.pnlContenido.Controls.Add(this.lblFechaNacimiento);
+            this.pnlContenido.Controls.Add(this.txtApellidos);
+            this.pnlContenido.Controls.Add(this.lblApellidos);
+            this.pnlContenido.Controls.Add(this.txtNombres);
+            this.pnlContenido.Controls.Add(this.lblNombres);
             this.pnlContenido.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnlContenido.Location = new System.Drawing.Point(0, 55);
             this.pnlContenido.Name = "pnlContenido";
@@ -110,6 +137,123 @@
             this.picCerrar.MouseEnter += new System.EventHandler(this.pnlCerrar_MouseEnter);
             this.picCerrar.MouseLeave += new System.EventHandler(this.pnlCerrar_MouseLeave);
             // 
+            // lblNombres
+            // 
+            this.lblNombres.AutoSize = true;
+            this.lblNombres.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
+            this.lblNombres.Location = new System.Drawing.Point(25, 20);
+            this.lblNombres.Name = "lblNombres";
+            this.lblNombres.Size = new System.Drawing.Size(191, 52);
+            this.lblNombres.TabIndex = 0;
+            this.lblNombres.Text = "Nombres";
+            // 
+            // txtNombres
+            // 
+            this.txtNombres.Location = new System.Drawing.Point(25, 45);
+            this.txtNombres.Name = "txtNombres";
+            this.txtNombres.Size = new System.Drawing.Size(210, 59);
+            this.txtNombres.TabIndex = 1;
+            // 
+            // lblApellidos
+            // 
+            this.lblApellidos.AutoSize = true;
+            this.lblApellidos.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
+            this.lblApellidos.Location = new System.Drawing.Point(255, 20);
+            this.lblApellidos.Name = "lblApellidos";
+            this.lblApellidos.Size = new System.Drawing.Size(192, 52);
+            this.lblApellidos.TabIndex = 2;
+            this.lblApellidos.Text = "Apellidos";
+            // 
+            // txtApellidos
+            // 
+            this.txtApellidos.Location = new System.Drawing.Point(255, 45);
+            this.txtApellidos.Name = "txtApellidos";
+            this.txtApellidos.Size = new System.Drawing.Size(210, 59);
+            this.txtApellidos.TabIndex = 3;
+            // 
+            // lblFechaNacimiento
+            // 
+            this.lblFechaNacimiento.AutoSize = true;
+            this.lblFechaNacimiento.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
+            this.lblFechaNacimiento.Location = new System.Drawing.Point(25, 90);
+            this.lblFechaNacimiento.Name = "lblFechaNacimiento";
+            this.lblFechaNacimiento.Size = new System.Drawing.Size(399, 52);
+            this.lblFechaNacimiento.TabIndex = 4;
+            this.lblFechaNacimiento.Text = "Fecha de nacimiento";
+            // 
+            // dtpFechaNacimiento
+            // 
+            this.dtpFechaNacimiento.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.dtpFechaNacimiento.Location = new System.Drawing.Point(25, 115);
+            this.dtpFechaNacimiento.Name = "dtpFechaNacimiento";
+            this.dtpFechaNacimiento.ShowCheckBox = true;
+            this.dtpFechaNacimiento.Size = new System.Drawing.Size(210, 59);
+            this.dtpFechaNacimiento.TabIndex = 5;
+            // 
+            // lblEmpresa
+            // 
+            this.lblEmpresa.AutoSize = true;
+            this.lblEmpresa.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
+            this.lblEmpresa.Location = new System.Drawing.Point(255, 90);
+            this.lblEmpresa.Name = "lblEmpresa";
+            this.lblEmpresa.Size = new System.Drawing.Size(178, 52);
+            this.lblEmpresa.TabIndex = 6;
+            this.lblEmpresa.Text = "Empresa";
+            // 
+            // txtEmpresa
+            // 
+            this.txtEmpresa.Location = new System.Drawing.Point(255, 115);
+            this.txtEmpresa.Name = "txtEmpresa";
+            this.txtEmpresa.Size = new System.Drawing.Size(210, 59);
+            this.txtEmpresa.TabIndex = 7;
+            // 
+            // lblCargo
+            // 
+            this.lblCargo.AutoSize = true;
+            this.lblCargo.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
+            this.lblCargo.Location = new System.Drawing.Point(25, 160);
+            this.lblCargo.Name = "lblCargo";
+            this.lblCargo.Size = new System.Drawing.Size(131, 52);
+            this.lblCargo.TabIndex = 8;
+            this.lblCargo.Text = "Cargo";
+            // 
+            // txtCargo
+            // 
+            this.txtCargo.Location = new System.Drawing.Point(25, 185);
+            this.txtCargo.Name = "txtCargo";
+            this.txtCargo.Size = new System.Drawing.Size(440, 59);
+            this.txtCargo.TabIndex = 9;
+            // 
+            // lblDireccion
+            // 
+            this.lblDireccion.AutoSize = true;
+            this.lblDireccion.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
+            this.lblDireccion.Location = new System.Drawing.Point(25, 230);
+            this.lblDireccion.Name = "lblDireccion";
+            this.lblDireccion.Size = new System.Drawing.Size(196, 52);
+            this.lblDireccion.TabIndex = 10;
+            this.lblDireccion.Text = "Dirección";
+            // 
+            // txtDireccion
+            // 
+            this.txtDireccion.Location = new System.Drawing.Point(25, 255);
+            this.txtDireccion.Multiline = true;
+            this.txtDireccion.Name = "txtDireccion";
+            this.txtDireccion.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
+            this.txtDireccion.Size = new System.Drawing.Size(440, 75);
+            this.txtDireccion.TabIndex = 11;
+            // 
+            // chkEsFavorito
+            // 
+            this.chkEsFavorito.AutoSize = true;
+            this.chkEsFavorito.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.chkEsFavorito.Location = new System.Drawing.Point(25, 350);
+            this.chkEsFavorito.Name = "chkEsFavorito";
+            this.chkEsFavorito.Size = new System.Drawing.Size(442, 56);
+            this.chkEsFavorito.TabIndex = 12;
+            this.chkEsFavorito.Text = "Marcar como favorito";
+            this.chkEsFavorito.UseVisualStyleBackColor = true;
+            // 
             // frmContacto
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(22F, 52F);
@@ -131,6 +275,8 @@
             this.Text = "Contacto";
             this.pnlBarraSuperior.ResumeLayout(false);
             this.pnlBarraSuperior.PerformLayout();
+            this.pnlContenido.ResumeLayout(false);
+            this.pnlContenido.PerformLayout();
             this.pnlCerrar.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.picCerrar)).EndInit();
             this.ResumeLayout(false);
@@ -145,5 +291,18 @@
         private System.Windows.Forms.Panel pnlContenido;
         private System.Windows.Forms.Panel pnlCerrar;
         private System.Windows.Forms.PictureBox picCerrar;
+        private System.Windows.Forms.Label lblNombres;
+        private System.Windows.Forms.TextBox txtNombres;
+        private System.Windows.Forms.Label lblApellidos;
+        private System.Windows.Forms.TextBox txtApellidos;
+        private System.Windows.Forms.DateTimePicker dtpFechaNacimiento;
+        private System.Windows.Forms.Label lblFechaNacimiento;
+        private System.Windows.Forms.TextBox txtEmpresa;
+        private System.Windows.Forms.Label lblEmpresa;
+        private System.Windows.Forms.TextBox txtCargo;
+        private System.Windows.Forms.Label lblCargo;
+        private System.Windows.Forms.TextBox txtDireccion;
+        private System.Windows.Forms.Label lblDireccion;
+        private System.Windows.Forms.CheckBox chkEsFavorito;
     }
 }
