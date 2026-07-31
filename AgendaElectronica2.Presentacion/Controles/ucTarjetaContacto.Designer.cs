@@ -121,6 +121,7 @@
             this.picFavorito.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picFavorito.TabIndex = 5;
             this.picFavorito.TabStop = false;
+            this.picFavorito.Click += new System.EventHandler(this.picFavorito_Click);
             // 
             // picModificar
             // 
@@ -131,6 +132,7 @@
             this.picModificar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picModificar.TabIndex = 6;
             this.picModificar.TabStop = false;
+            this.picModificar.Click += new System.EventHandler(this.picModificar_Click);
             // 
             // picEliminar
             // 
@@ -141,6 +143,7 @@
             this.picEliminar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picEliminar.TabIndex = 7;
             this.picEliminar.TabStop = false;
+            this.picEliminar.Click += new System.EventHandler(this.picEliminar_Click);
             // 
             // ucTarjetaContacto
             // 

@@ -103,6 +103,15 @@ namespace AgendaElectronica2.Presentacion.Estilos
             }
         }
 
+        public static Image FavoritoDorado
+        {
+            get
+            {
+                return Properties.Resources
+                    .iconoFavoritoDorado;
+            }
+        }
+
         public static Image Guardar
         {
             get
