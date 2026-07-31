@@ -3,6 +3,9 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using AgendaElectronica2.AccesoDatos.Repositorios;
+using AgendaElectronica2.Controladores;
+using AgendaElectronica2.LogicaNegocio.Servicios;
 
 namespace AgendaElectronica2.Presentacion
 {
@@ -16,7 +19,21 @@ namespace AgendaElectronica2.Presentacion
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new frmPrincipal());
+
+            ContactoRepositorio contactoRepositorio =
+                new ContactoRepositorio();
+
+            ContactoServicio contactoServicio =
+                new ContactoServicio(
+                    contactoRepositorio);
+
+            ContactoControlador contactoControlador =
+                new ContactoControlador(
+                    contactoServicio);
+
+            Application.Run(
+                new frmPrincipal(
+                    contactoControlador));
         }
     }
 }

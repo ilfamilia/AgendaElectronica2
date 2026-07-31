@@ -8,22 +8,36 @@ using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-
+using AgendaElectronica2.Controladores;
 using AgendaElectronica2.Presentacion.Estilos;
 
 namespace AgendaElectronica2.Presentacion
 {
     public partial class frmPrincipal : Form
     {
-        public frmPrincipal()
+
+        private readonly ContactoControlador
+            contactoControlador;
+
+        public frmPrincipal(
+            ContactoControlador contactoControlador)
         {
             InitializeComponent();
 
+            if (contactoControlador == null)
+            {
+                throw new ArgumentNullException(
+                    nameof(contactoControlador));
+            }
+
+            this.contactoControlador =
+                contactoControlador;
+
             AplicarEstilos();
 
-            ActualizarIconoMaximizar();
-
             MostrarVistaInicio();
+
+            ActualizarIconoMaximizar();
         }
 
         [DllImport("user32.dll")]
@@ -37,8 +51,8 @@ namespace AgendaElectronica2.Presentacion
             int lParam);
 
         private void picMinimizar_Click(
-    object sender,
-    EventArgs e)
+            object sender,
+            EventArgs e)
         {
             WindowState =
                 FormWindowState.Minimized;
@@ -265,7 +279,8 @@ namespace AgendaElectronica2.Presentacion
             EventArgs e)
         {
             using (frmContacto formulario =
-                new frmContacto())
+                new frmContacto(
+                    contactoControlador))
             {
                 formulario.ShowDialog();
             }

@@ -2,6 +2,7 @@
 using System.Drawing;
 using System.Runtime.InteropServices;
 using System.Windows.Forms;
+using AgendaElectronica2.Controladores;
 using AgendaElectronica2.Presentacion.Estilos;
 
 namespace AgendaElectronica2.Presentacion
@@ -19,6 +20,9 @@ namespace AgendaElectronica2.Presentacion
             int wParam,
             int lParam);
 
+        private readonly ContactoControlador
+            contactoControlador;
+
         public frmContacto()
         {
 
@@ -31,6 +35,20 @@ namespace AgendaElectronica2.Presentacion
 
             CancelButton =
                 btnCancelar;
+        }
+
+        public frmContacto(
+            ContactoControlador contactoControlador)
+            : this()
+        {
+            if (contactoControlador == null)
+            {
+                throw new ArgumentNullException(
+                    nameof(contactoControlador));
+            }
+
+            this.contactoControlador =
+                contactoControlador;
         }
 
         private void picCerrar_Click(
