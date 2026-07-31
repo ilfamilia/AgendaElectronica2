@@ -338,6 +338,13 @@ namespace AgendaElectronica2.Presentacion
             BuscarContactos();
         }
 
+        private void btnBusquedaRapida_Click(
+            object sender,
+            EventArgs e)
+        {
+            EjecutarBusquedaRapida();
+        }
+
         private void dgvContactos_CellDoubleClick(
             object sender,
             DataGridViewCellEventArgs e)
@@ -486,7 +493,7 @@ namespace AgendaElectronica2.Presentacion
 
                 lblCantidadProximosCumpleanos.Text =
                     contadores.CumpleanosProximos
-        .ToString();
+                        .ToString();
             }
             catch (Exception ex)
             {
@@ -880,6 +887,23 @@ namespace AgendaElectronica2.Presentacion
             finally
             {
                 flpContactos.ResumeLayout();
+            }
+        }
+
+        private void EjecutarBusquedaRapida()
+        {
+            string textoBusqueda =
+                txtBusquedaRapida.Text.Trim();
+
+            MostrarVistaContactos();
+
+            txtBuscarContacto.Text =
+                textoBusqueda;
+
+            if (!string.IsNullOrWhiteSpace(
+                textoBusqueda))
+            {
+                BuscarContactos();
             }
         }
 

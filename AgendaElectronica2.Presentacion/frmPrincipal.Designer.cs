@@ -761,6 +761,7 @@
             this.btnBusquedaRapida.TabIndex = 2;
             this.btnBusquedaRapida.Text = "Buscar";
             this.btnBusquedaRapida.UseVisualStyleBackColor = true;
+            this.btnBusquedaRapida.Click += new System.EventHandler(this.btnBusquedaRapida_Click);
             // 
             // txtBusquedaRapida
             // 
