@@ -21,10 +21,14 @@ namespace AgendaElectronica2.Presentacion
         private readonly ContactoControlador
             contactoControlador;
 
+        private readonly CategoriaControlador
+            categoriaControlador;
+
         private bool mostrandoSoloFavoritos;
 
         public frmPrincipal(
-            ContactoControlador contactoControlador)
+            ContactoControlador contactoControlador,
+            CategoriaControlador categoriaControlador)
         {
             InitializeComponent();
 
@@ -34,8 +38,17 @@ namespace AgendaElectronica2.Presentacion
                     nameof(contactoControlador));
             }
 
+            if (categoriaControlador == null)
+            {
+                throw new ArgumentNullException(
+                    nameof(categoriaControlador));
+            }
+
             this.contactoControlador =
                 contactoControlador;
+
+            this.categoriaControlador =
+                categoriaControlador;
 
             AplicarEstilos();
 
@@ -484,6 +497,8 @@ namespace AgendaElectronica2.Presentacion
 
             lblDescripcionSeccion.Text =
                 "Resumen general de tu agenda electrónica";
+
+            txtBusquedaRapida.Clear();
 
             CargarContadoresDashboard();
         }

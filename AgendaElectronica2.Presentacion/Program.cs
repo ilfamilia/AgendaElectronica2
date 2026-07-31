@@ -31,9 +31,21 @@ namespace AgendaElectronica2.Presentacion
                 new ContactoControlador(
                     contactoServicio);
 
+            CategoriaRepositorio categoriaRepositorio =
+                new CategoriaRepositorio();
+
+            CategoriaServicio categoriaServicio =
+                new CategoriaServicio(
+                    categoriaRepositorio);
+
+            CategoriaControlador categoriaControlador =
+                new CategoriaControlador(
+                    categoriaServicio);
+
             Application.Run(
                 new frmPrincipal(
-                    contactoControlador));
+                    contactoControlador,
+                    categoriaControlador));
         }
     }
 }
