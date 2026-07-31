@@ -321,6 +321,13 @@ namespace AgendaElectronica2.Presentacion
             MostrarVistaInicio();
         }
 
+        private void opcionCategorias_Click(
+            object sender,
+            EventArgs e)
+        {
+            MostrarVistaCategorias();
+        }
+
         private void btnNuevoContacto_Click(
             object sender,
             EventArgs e)
@@ -432,6 +439,26 @@ namespace AgendaElectronica2.Presentacion
             txtBuscarContacto.Clear();
 
             CargarTarjetasFavoritos();
+        }
+
+        private void MostrarVistaCategorias()
+        {
+            pnlVistaInicio.Visible =
+                false;
+
+            pnlVistaContactos.Visible =
+                false;
+
+            pnlVistaCategorias.Visible =
+                true;
+
+            pnlVistaCategorias.BringToFront();
+
+            lblTituloSeccion.Text =
+                "Categorías";
+
+            lblDescripcionSeccion.Text =
+                "Administra las categorías de tus contactos";
         }
 
         private void txtBuscarContacto_KeyDown(
@@ -765,6 +792,15 @@ namespace AgendaElectronica2.Presentacion
 
             flpContactos.BackColor =
                 Color.White;
+
+            btnNuevaCategoria.BackColor =
+                PaletaColores.AmarilloDorado;
+
+            btnNuevaCategoria.ForeColor =
+                Color.White;
+
+            btnNuevaCategoria.FlatAppearance.BorderSize =
+                0;
         }
 
         private void ActualizarIconoMaximizar()

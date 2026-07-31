@@ -109,6 +109,10 @@
             this.btnModificarContacto = new System.Windows.Forms.Button();
             this.pnlVistaFavoritos = new System.Windows.Forms.Panel();
             this.flpContactos = new System.Windows.Forms.FlowLayoutPanel();
+            this.pnlVistaCategorias = new System.Windows.Forms.Panel();
+            this.pnlHerramientasCategorias = new System.Windows.Forms.Panel();
+            this.flpCategorias = new System.Windows.Forms.FlowLayoutPanel();
+            this.btnNuevaCategoria = new System.Windows.Forms.Button();
             this.pnlBarraSuperior.SuspendLayout();
             this.pnlBotonesVentana.SuspendLayout();
             this.pnlCerrar.SuspendLayout();
@@ -150,6 +154,8 @@
             this.pnlTarjetaProximosCumpleanos.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picTarjetaProximosCumpleanos)).BeginInit();
             this.pnlEncabezadoContenido.SuspendLayout();
+            this.pnlVistaCategorias.SuspendLayout();
+            this.pnlHerramientasCategorias.SuspendLayout();
             this.SuspendLayout();
             // 
             // pnlBarraSuperior
@@ -378,6 +384,7 @@
             this.pnlOpcionCategorias.Name = "pnlOpcionCategorias";
             this.pnlOpcionCategorias.Size = new System.Drawing.Size(220, 55);
             this.pnlOpcionCategorias.TabIndex = 4;
+            this.pnlOpcionCategorias.Click += new System.EventHandler(this.opcionCategorias_Click);
             this.pnlOpcionCategorias.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
             this.pnlOpcionCategorias.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
@@ -391,6 +398,7 @@
             this.lblCategorias.Size = new System.Drawing.Size(222, 57);
             this.lblCategorias.TabIndex = 1;
             this.lblCategorias.Text = "Categorías";
+            this.lblCategorias.Click += new System.EventHandler(this.opcionCategorias_Click);
             this.lblCategorias.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
             this.lblCategorias.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
@@ -402,6 +410,7 @@
             this.picCategorias.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picCategorias.TabIndex = 0;
             this.picCategorias.TabStop = false;
+            this.picCategorias.Click += new System.EventHandler(this.opcionCategorias_Click);
             this.picCategorias.MouseEnter += new System.EventHandler(this.opcionMenu_MouseEnter);
             this.picCategorias.MouseLeave += new System.EventHandler(this.opcionMenu_MouseLeave);
             // 
@@ -572,6 +581,7 @@
             // 
             // pnlContenido
             // 
+            this.pnlContenido.Controls.Add(this.pnlVistaCategorias);
             this.pnlContenido.Controls.Add(this.pnlVistaContactos);
             this.pnlContenido.Controls.Add(this.pnlVistaInicio);
             this.pnlContenido.Controls.Add(this.pnlEncabezadoContenido);
@@ -1131,6 +1141,48 @@
             this.flpContactos.Size = new System.Drawing.Size(930, 450);
             this.flpContactos.TabIndex = 0;
             // 
+            // pnlVistaCategorias
+            // 
+            this.pnlVistaCategorias.Controls.Add(this.flpCategorias);
+            this.pnlVistaCategorias.Controls.Add(this.pnlHerramientasCategorias);
+            this.pnlVistaCategorias.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlVistaCategorias.Location = new System.Drawing.Point(0, 85);
+            this.pnlVistaCategorias.Name = "pnlVistaCategorias";
+            this.pnlVistaCategorias.Padding = new System.Windows.Forms.Padding(25);
+            this.pnlVistaCategorias.Size = new System.Drawing.Size(980, 565);
+            this.pnlVistaCategorias.TabIndex = 0;
+            this.pnlVistaCategorias.Visible = false;
+            // 
+            // pnlHerramientasCategorias
+            // 
+            this.pnlHerramientasCategorias.Controls.Add(this.btnNuevaCategoria);
+            this.pnlHerramientasCategorias.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlHerramientasCategorias.Location = new System.Drawing.Point(25, 25);
+            this.pnlHerramientasCategorias.Name = "pnlHerramientasCategorias";
+            this.pnlHerramientasCategorias.Size = new System.Drawing.Size(930, 65);
+            this.pnlHerramientasCategorias.TabIndex = 0;
+            // 
+            // flpCategorias
+            // 
+            this.flpCategorias.AutoScroll = true;
+            this.flpCategorias.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.flpCategorias.Location = new System.Drawing.Point(25, 90);
+            this.flpCategorias.Name = "flpCategorias";
+            this.flpCategorias.Padding = new System.Windows.Forms.Padding(10);
+            this.flpCategorias.Size = new System.Drawing.Size(930, 450);
+            this.flpCategorias.TabIndex = 1;
+            // 
+            // btnNuevaCategoria
+            // 
+            this.btnNuevaCategoria.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnNuevaCategoria.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnNuevaCategoria.Location = new System.Drawing.Point(0, 13);
+            this.btnNuevaCategoria.Name = "btnNuevaCategoria";
+            this.btnNuevaCategoria.Size = new System.Drawing.Size(145, 36);
+            this.btnNuevaCategoria.TabIndex = 0;
+            this.btnNuevaCategoria.Text = "Nueva categoría";
+            this.btnNuevaCategoria.UseVisualStyleBackColor = true;
+            // 
             // frmPrincipal
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(22F, 52F);
@@ -1207,6 +1259,8 @@
             ((System.ComponentModel.ISupportInitialize)(this.picTarjetaProximosCumpleanos)).EndInit();
             this.pnlEncabezadoContenido.ResumeLayout(false);
             this.pnlEncabezadoContenido.PerformLayout();
+            this.pnlVistaCategorias.ResumeLayout(false);
+            this.pnlHerramientasCategorias.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -1294,6 +1348,10 @@
         private System.Windows.Forms.Button btnModificarContacto;
         private System.Windows.Forms.Panel pnlVistaFavoritos;
         private System.Windows.Forms.FlowLayoutPanel flpContactos;
+        private System.Windows.Forms.Panel pnlVistaCategorias;
+        private System.Windows.Forms.FlowLayoutPanel flpCategorias;
+        private System.Windows.Forms.Panel pnlHerramientasCategorias;
+        private System.Windows.Forms.Button btnNuevaCategoria;
     }
 }
 
