@@ -184,6 +184,9 @@ namespace AgendaElectronica2.Presentacion.Controles
             picEliminar.Image =
                 Iconos.Eliminar;
 
+            pnlTarjeta.BorderStyle =
+                BorderStyle.FixedSingle;
+
             ActualizarIconoFavorito();
         }
 

@@ -1,4 +1,7 @@
-﻿using System;
+﻿using AgendaElectronica2.Controladores;
+using AgendaElectronica2.Presentacion.Controles;
+using AgendaElectronica2.Presentacion.Estilos;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -8,8 +11,6 @@ using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using AgendaElectronica2.Controladores;
-using AgendaElectronica2.Presentacion.Estilos;
 
 namespace AgendaElectronica2.Presentacion
 {
@@ -325,7 +326,7 @@ namespace AgendaElectronica2.Presentacion
             lblDescripcionSeccion.Text =
                 "Administra los contactos registrados";
 
-            CargarContactos();
+            CargarTarjetasContactos();
         }
 
         private void txtBuscarContacto_KeyDown(
@@ -599,6 +600,9 @@ namespace AgendaElectronica2.Presentacion
 
             btnModificarContacto.FlatAppearance.BorderSize =
                 0;
+
+            flpContactos.BackColor =
+                Color.White;
         }
 
         private void ActualizarIconoMaximizar()
@@ -773,6 +777,58 @@ namespace AgendaElectronica2.Presentacion
                     "No se pudo eliminar el contacto",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error);
+            }
+        }
+
+        private void CargarTarjetasContactos()
+        {
+            try
+            {
+                flpContactos.SuspendLayout();
+
+                flpContactos.Controls.Clear();
+
+                var contactos =
+                    contactoControlador.Listar();
+
+                foreach (var contacto in contactos)
+                {
+                    ucTarjetaContacto tarjeta =
+                        new ucTarjetaContacto();
+
+                    tarjeta.IdContacto =
+                        contacto.IdContacto;
+
+                    tarjeta.NombreCompleto =
+                        contacto.NombreCompleto;
+
+                    tarjeta.Telefono =
+                        contacto.TelefonoPrincipal;
+
+                    tarjeta.Correo =
+                        contacto.CorreoPrincipal;
+
+                    tarjeta.EmpresaCargo =
+                        contacto.Empresa;
+
+                    tarjeta.EsFavorito =
+                        contacto.EsFavorito;
+
+                    flpContactos.Controls.Add(
+                        tarjeta);
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    ex.Message,
+                    "No se pudieron cargar los contactos",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
+            }
+            finally
+            {
+                flpContactos.ResumeLayout();
             }
         }
     }

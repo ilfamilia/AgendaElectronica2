@@ -29,19 +29,19 @@
         private void InitializeComponent()
         {
             this.pnlTarjeta = new System.Windows.Forms.Panel();
-            this.picFotografia = new System.Windows.Forms.PictureBox();
-            this.lblNombreCompleto = new System.Windows.Forms.Label();
-            this.lblEmpresaCargo = new System.Windows.Forms.Label();
-            this.lblTelefono = new System.Windows.Forms.Label();
-            this.lblCorreo = new System.Windows.Forms.Label();
-            this.picFavorito = new System.Windows.Forms.PictureBox();
-            this.picModificar = new System.Windows.Forms.PictureBox();
             this.picEliminar = new System.Windows.Forms.PictureBox();
+            this.picModificar = new System.Windows.Forms.PictureBox();
+            this.picFavorito = new System.Windows.Forms.PictureBox();
+            this.lblCorreo = new System.Windows.Forms.Label();
+            this.lblTelefono = new System.Windows.Forms.Label();
+            this.lblEmpresaCargo = new System.Windows.Forms.Label();
+            this.lblNombreCompleto = new System.Windows.Forms.Label();
+            this.picFotografia = new System.Windows.Forms.PictureBox();
             this.pnlTarjeta.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.picFotografia)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.picFavorito)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.picModificar)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.picEliminar)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.picModificar)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.picFavorito)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.picFotografia)).BeginInit();
             this.SuspendLayout();
             // 
             // pnlTarjeta
@@ -58,8 +58,83 @@
             this.pnlTarjeta.Location = new System.Drawing.Point(0, 0);
             this.pnlTarjeta.Name = "pnlTarjeta";
             this.pnlTarjeta.Padding = new System.Windows.Forms.Padding(15);
-            this.pnlTarjeta.Size = new System.Drawing.Size(310, 190);
+            this.pnlTarjeta.Size = new System.Drawing.Size(330, 215);
             this.pnlTarjeta.TabIndex = 0;
+            // 
+            // picEliminar
+            // 
+            this.picEliminar.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.picEliminar.Location = new System.Drawing.Point(285, 170);
+            this.picEliminar.Name = "picEliminar";
+            this.picEliminar.Size = new System.Drawing.Size(24, 24);
+            this.picEliminar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.picEliminar.TabIndex = 7;
+            this.picEliminar.TabStop = false;
+            this.picEliminar.Click += new System.EventHandler(this.picEliminar_Click);
+            // 
+            // picModificar
+            // 
+            this.picModificar.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.picModificar.Location = new System.Drawing.Point(245, 170);
+            this.picModificar.Name = "picModificar";
+            this.picModificar.Size = new System.Drawing.Size(24, 24);
+            this.picModificar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.picModificar.TabIndex = 6;
+            this.picModificar.TabStop = false;
+            this.picModificar.Click += new System.EventHandler(this.picModificar_Click);
+            // 
+            // picFavorito
+            // 
+            this.picFavorito.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.picFavorito.Location = new System.Drawing.Point(15, 170);
+            this.picFavorito.Name = "picFavorito";
+            this.picFavorito.Size = new System.Drawing.Size(24, 24);
+            this.picFavorito.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.picFavorito.TabIndex = 5;
+            this.picFavorito.TabStop = false;
+            this.picFavorito.Click += new System.EventHandler(this.picFavorito_Click);
+            // 
+            // lblCorreo
+            // 
+            this.lblCorreo.AutoEllipsis = true;
+            this.lblCorreo.Location = new System.Drawing.Point(15, 122);
+            this.lblCorreo.Name = "lblCorreo";
+            this.lblCorreo.Size = new System.Drawing.Size(285, 26);
+            this.lblCorreo.TabIndex = 4;
+            this.lblCorreo.Text = "Correo no disponible";
+            this.lblCorreo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // lblTelefono
+            // 
+            this.lblTelefono.AutoEllipsis = true;
+            this.lblTelefono.Location = new System.Drawing.Point(15, 92);
+            this.lblTelefono.Name = "lblTelefono";
+            this.lblTelefono.Size = new System.Drawing.Size(285, 26);
+            this.lblTelefono.TabIndex = 3;
+            this.lblTelefono.Text = "Teléfono no disponible";
+            this.lblTelefono.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // lblEmpresaCargo
+            // 
+            this.lblEmpresaCargo.AutoEllipsis = true;
+            this.lblEmpresaCargo.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblEmpresaCargo.Location = new System.Drawing.Point(90, 47);
+            this.lblEmpresaCargo.Name = "lblEmpresaCargo";
+            this.lblEmpresaCargo.Size = new System.Drawing.Size(210, 26);
+            this.lblEmpresaCargo.TabIndex = 2;
+            this.lblEmpresaCargo.Text = "Empresa o cargo";
+            this.lblEmpresaCargo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // lblNombreCompleto
+            // 
+            this.lblNombreCompleto.AutoEllipsis = true;
+            this.lblNombreCompleto.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblNombreCompleto.Location = new System.Drawing.Point(90, 15);
+            this.lblNombreCompleto.Name = "lblNombreCompleto";
+            this.lblNombreCompleto.Size = new System.Drawing.Size(210, 32);
+            this.lblNombreCompleto.TabIndex = 1;
+            this.lblNombreCompleto.Text = "Nombre del contacto";
+            this.lblNombreCompleto.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // picFotografia
             // 
@@ -70,96 +145,20 @@
             this.picFotografia.TabIndex = 0;
             this.picFotografia.TabStop = false;
             // 
-            // lblNombreCompleto
-            // 
-            this.lblNombreCompleto.AutoEllipsis = true;
-            this.lblNombreCompleto.AutoSize = true;
-            this.lblNombreCompleto.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblNombreCompleto.Location = new System.Drawing.Point(90, 15);
-            this.lblNombreCompleto.Name = "lblNombreCompleto";
-            this.lblNombreCompleto.Size = new System.Drawing.Size(465, 60);
-            this.lblNombreCompleto.TabIndex = 1;
-            this.lblNombreCompleto.Text = "Nombre del contacto";
-            // 
-            // lblEmpresaCargo
-            // 
-            this.lblEmpresaCargo.AutoEllipsis = true;
-            this.lblEmpresaCargo.AutoSize = true;
-            this.lblEmpresaCargo.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblEmpresaCargo.Location = new System.Drawing.Point(90, 42);
-            this.lblEmpresaCargo.Name = "lblEmpresaCargo";
-            this.lblEmpresaCargo.Size = new System.Drawing.Size(286, 48);
-            this.lblEmpresaCargo.TabIndex = 2;
-            this.lblEmpresaCargo.Text = "Empresa o cargo";
-            // 
-            // lblTelefono
-            // 
-            this.lblTelefono.AutoEllipsis = true;
-            this.lblTelefono.AutoSize = true;
-            this.lblTelefono.Location = new System.Drawing.Point(15, 88);
-            this.lblTelefono.Name = "lblTelefono";
-            this.lblTelefono.Size = new System.Drawing.Size(339, 37);
-            this.lblTelefono.TabIndex = 3;
-            this.lblTelefono.Text = "Teléfono no disponible";
-            // 
-            // lblCorreo
-            // 
-            this.lblCorreo.AutoEllipsis = true;
-            this.lblCorreo.AutoSize = true;
-            this.lblCorreo.Location = new System.Drawing.Point(15, 112);
-            this.lblCorreo.Name = "lblCorreo";
-            this.lblCorreo.Size = new System.Drawing.Size(313, 37);
-            this.lblCorreo.TabIndex = 4;
-            this.lblCorreo.Text = "Correo no disponible";
-            // 
-            // picFavorito
-            // 
-            this.picFavorito.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.picFavorito.Location = new System.Drawing.Point(15, 150);
-            this.picFavorito.Name = "picFavorito";
-            this.picFavorito.Size = new System.Drawing.Size(24, 24);
-            this.picFavorito.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.picFavorito.TabIndex = 5;
-            this.picFavorito.TabStop = false;
-            this.picFavorito.Click += new System.EventHandler(this.picFavorito_Click);
-            // 
-            // picModificar
-            // 
-            this.picModificar.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.picModificar.Location = new System.Drawing.Point(220, 150);
-            this.picModificar.Name = "picModificar";
-            this.picModificar.Size = new System.Drawing.Size(24, 24);
-            this.picModificar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.picModificar.TabIndex = 6;
-            this.picModificar.TabStop = false;
-            this.picModificar.Click += new System.EventHandler(this.picModificar_Click);
-            // 
-            // picEliminar
-            // 
-            this.picEliminar.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.picEliminar.Location = new System.Drawing.Point(260, 150);
-            this.picEliminar.Name = "picEliminar";
-            this.picEliminar.Size = new System.Drawing.Size(24, 24);
-            this.picEliminar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.picEliminar.TabIndex = 7;
-            this.picEliminar.TabStop = false;
-            this.picEliminar.Click += new System.EventHandler(this.picEliminar_Click);
-            // 
             // ucTarjetaContacto
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(19F, 37F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.BackColor = System.Drawing.Color.White;
             this.Controls.Add(this.pnlTarjeta);
             this.Margin = new System.Windows.Forms.Padding(10);
+            this.MinimumSize = new System.Drawing.Size(330, 215);
             this.Name = "ucTarjetaContacto";
-            this.Size = new System.Drawing.Size(310, 190);
+            this.Size = new System.Drawing.Size(330, 215);
             this.pnlTarjeta.ResumeLayout(false);
-            this.pnlTarjeta.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.picFotografia)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.picFavorito)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.picModificar)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.picEliminar)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.picModificar)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.picFavorito)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.picFotografia)).EndInit();
             this.ResumeLayout(false);
 
         }

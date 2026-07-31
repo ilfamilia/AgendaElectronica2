@@ -108,6 +108,7 @@
             this.btnEliminarContacto = new System.Windows.Forms.Button();
             this.btnModificarContacto = new System.Windows.Forms.Button();
             this.pnlVistaFavoritos = new System.Windows.Forms.Panel();
+            this.flpContactos = new System.Windows.Forms.FlowLayoutPanel();
             this.pnlBarraSuperior.SuspendLayout();
             this.pnlBotonesVentana.SuspendLayout();
             this.pnlCerrar.SuspendLayout();
@@ -565,10 +566,10 @@
             // 
             // pnlContenido
             // 
-            this.pnlContenido.Controls.Add(this.pnlVistaFavoritos);
             this.pnlContenido.Controls.Add(this.pnlVistaContactos);
             this.pnlContenido.Controls.Add(this.pnlVistaInicio);
             this.pnlContenido.Controls.Add(this.pnlEncabezadoContenido);
+            this.pnlContenido.Controls.Add(this.pnlVistaFavoritos);
             this.pnlContenido.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnlContenido.Location = new System.Drawing.Point(220, 70);
             this.pnlContenido.Name = "pnlContenido";
@@ -577,6 +578,7 @@
             // 
             // pnlVistaContactos
             // 
+            this.pnlVistaContactos.Controls.Add(this.flpContactos);
             this.pnlVistaContactos.Controls.Add(this.dgvContactos);
             this.pnlVistaContactos.Controls.Add(this.pnlHerramientasContactos);
             this.pnlVistaContactos.Dock = System.Windows.Forms.DockStyle.Fill;
@@ -614,6 +616,7 @@
             this.dgvContactos.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dgvContactos.Size = new System.Drawing.Size(930, 450);
             this.dgvContactos.TabIndex = 1;
+            this.dgvContactos.Visible = false;
             this.dgvContactos.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvContactos_CellDoubleClick);
             // 
             // colIdContacto
@@ -1104,10 +1107,21 @@
             // pnlVistaFavoritos
             // 
             this.pnlVistaFavoritos.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlVistaFavoritos.Location = new System.Drawing.Point(0, 85);
+            this.pnlVistaFavoritos.Location = new System.Drawing.Point(0, 0);
             this.pnlVistaFavoritos.Name = "pnlVistaFavoritos";
-            this.pnlVistaFavoritos.Size = new System.Drawing.Size(980, 565);
+            this.pnlVistaFavoritos.Size = new System.Drawing.Size(980, 650);
             this.pnlVistaFavoritos.TabIndex = 2;
+            this.pnlVistaFavoritos.Visible = false;
+            // 
+            // flpContactos
+            // 
+            this.flpContactos.AutoScroll = true;
+            this.flpContactos.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.flpContactos.Location = new System.Drawing.Point(25, 90);
+            this.flpContactos.Name = "flpContactos";
+            this.flpContactos.Padding = new System.Windows.Forms.Padding(10);
+            this.flpContactos.Size = new System.Drawing.Size(930, 450);
+            this.flpContactos.TabIndex = 0;
             // 
             // frmPrincipal
             // 
@@ -1271,6 +1285,7 @@
         private System.Windows.Forms.Button btnEliminarContacto;
         private System.Windows.Forms.Button btnModificarContacto;
         private System.Windows.Forms.Panel pnlVistaFavoritos;
+        private System.Windows.Forms.FlowLayoutPanel flpContactos;
     }
 }
 
