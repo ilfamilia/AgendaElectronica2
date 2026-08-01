@@ -25,6 +25,9 @@ namespace AgendaElectronica2.Presentacion
         private readonly ContactoControlador
             contactoControlador;
 
+        private readonly CategoriaControlador
+            categoriaControlador;
+
         private int? idContacto;
 
         public frmContacto()
@@ -42,7 +45,8 @@ namespace AgendaElectronica2.Presentacion
         }
 
         public frmContacto(
-            ContactoControlador contactoControlador)
+            ContactoControlador contactoControlador,
+            CategoriaControlador categoriaControlador)
             : this()
         {
             if (contactoControlador == null)
@@ -51,14 +55,28 @@ namespace AgendaElectronica2.Presentacion
                     nameof(contactoControlador));
             }
 
+            if (categoriaControlador == null)
+            {
+                throw new ArgumentNullException(
+                    nameof(categoriaControlador));
+            }
+
             this.contactoControlador =
                 contactoControlador;
+
+            this.categoriaControlador =
+                categoriaControlador;
+
+            CargarCategorias();
         }
 
         public frmContacto(
             ContactoControlador contactoControlador,
+            CategoriaControlador categoriaControlador,
             int idContacto)
-            : this(contactoControlador)
+            : this(
+                contactoControlador,
+                categoriaControlador)
         {
             if (idContacto <= 0)
             {
@@ -214,6 +232,37 @@ namespace AgendaElectronica2.Presentacion
 
             btnCancelar.FlatAppearance.BorderSize =
                 1;
+        }
+
+        private void CargarCategorias()
+        {
+            try
+            {
+                clbCategorias.Items.Clear();
+
+                var categorias =
+                    categoriaControlador.Listar();
+
+                foreach (var categoria in categorias)
+                {
+                    clbCategorias.Items.Add(
+                        categoria);
+                }
+
+                clbCategorias.DisplayMember =
+                    "Nombre";
+
+                clbCategorias.ValueMember =
+                    "IdCategoria";
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    ex.Message,
+                    "No se pudieron cargar las categorías",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
+            }
         }
 
         private Contacto ConstruirContacto()

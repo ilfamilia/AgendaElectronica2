@@ -297,7 +297,8 @@ namespace AgendaElectronica2.Presentacion
         {
             using (frmContacto formulario =
                 new frmContacto(
-                    contactoControlador))
+                    contactoControlador,
+                    categoriaControlador))
             {
                 if (formulario.ShowDialog() ==
                     DialogResult.OK)
@@ -329,12 +330,13 @@ namespace AgendaElectronica2.Presentacion
         }
 
         private void btnNuevoContacto_Click(
-            object sender,
-            EventArgs e)
+    object sender,
+    EventArgs e)
         {
             using (frmContacto formulario =
                 new frmContacto(
-                    contactoControlador))
+                    contactoControlador,
+                    categoriaControlador))
             {
                 if (formulario.ShowDialog() ==
                     DialogResult.OK)
@@ -1026,10 +1028,11 @@ namespace AgendaElectronica2.Presentacion
                     valorId);
 
             using (frmContacto formulario =
-                new frmContacto(
-                    contactoControlador,
-                    idContacto))
-            {
+                    new frmContacto(
+                        contactoControlador,
+                        categoriaControlador,
+                        idContacto)) 
+            { 
                 if (formulario.ShowDialog() ==
                     DialogResult.OK)
                 {
@@ -1258,6 +1261,9 @@ namespace AgendaElectronica2.Presentacion
                     tarjeta.CantidadContactos =
                         categoria.CantidadContactos;
 
+                    tarjeta.ModificarClick +=
+                        TarjetaCategoria_ModificarClick;
+
                     tarjeta.EliminarClick +=
                         TarjetaCategoria_EliminarClick;
 
@@ -1276,6 +1282,31 @@ namespace AgendaElectronica2.Presentacion
             finally
             {
                 flpCategorias.ResumeLayout();
+            }
+        }
+
+        private void TarjetaCategoria_ModificarClick(
+            object sender,
+            EventArgs e)
+        {
+            ucTarjetaCategoria tarjeta =
+                sender as ucTarjetaCategoria;
+
+            if (tarjeta == null)
+            {
+                return;
+            }
+
+            using (frmCategoria formulario =
+                new frmCategoria(
+                    categoriaControlador,
+                    tarjeta.IdCategoria))
+            {
+                if (formulario.ShowDialog() ==
+                    DialogResult.OK)
+                {
+                    CargarTarjetasCategorias();
+                }
             }
         }
 
@@ -1437,6 +1468,7 @@ namespace AgendaElectronica2.Presentacion
             using (frmContacto formulario =
                 new frmContacto(
                     contactoControlador,
+                    categoriaControlador,
                     tarjeta.IdContacto))
             {
                 if (formulario.ShowDialog() ==

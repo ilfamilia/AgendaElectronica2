@@ -3,6 +3,7 @@ using System.Drawing;
 using System.Runtime.InteropServices;
 using System.Windows.Forms;
 using AgendaElectronica2.Controladores;
+using AgendaElectronica2.Entidades.DTOs;
 using AgendaElectronica2.Entidades.Entidades;
 using AgendaElectronica2.Presentacion.Estilos;
 
@@ -68,6 +69,8 @@ namespace AgendaElectronica2.Presentacion
 
             lblTitulo.Text =
                 "Modificar categoría";
+
+            CargarCategoria();
         }
 
         private void AplicarEstilos()
@@ -232,6 +235,57 @@ namespace AgendaElectronica2.Presentacion
                 txtColorHexadecimal.Text.Trim();
 
             return categoria;
+        }
+
+        private void CargarCategoria()
+        {
+            if (!idCategoria.HasValue)
+            {
+                return;
+            }
+
+            try
+            {
+                CategoriaResumenDto categoriaEncontrada =
+                    categoriaControlador
+                        .Listar()
+                        .Find(
+                            categoria =>
+                                categoria.IdCategoria ==
+                                idCategoria.Value);
+
+                if (categoriaEncontrada == null)
+                {
+                    MessageBox.Show(
+                        "No se encontró la categoría seleccionada.",
+                        "Categoría no encontrada",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Warning);
+
+                    Close();
+
+                    return;
+                }
+
+                txtNombre.Text =
+                    categoriaEncontrada.Nombre;
+
+                txtDescripcion.Text =
+                    categoriaEncontrada.Descripcion;
+
+                txtColorHexadecimal.Text =
+                    categoriaEncontrada.ColorHexadecimal;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    ex.Message,
+                    "No se pudo cargar la categoría",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
+
+                Close();
+            }
         }
     }
 }
