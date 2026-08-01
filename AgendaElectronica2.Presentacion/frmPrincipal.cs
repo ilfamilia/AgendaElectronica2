@@ -459,6 +459,8 @@ namespace AgendaElectronica2.Presentacion
 
             lblDescripcionSeccion.Text =
                 "Administra las categorías de tus contactos";
+
+            CargarTarjetasCategorias();
         }
 
         private void txtBuscarContacto_KeyDown(
@@ -1179,6 +1181,85 @@ namespace AgendaElectronica2.Presentacion
             }
         }
 
+        private void CargarTarjetasCategorias()
+        {
+            try
+            {
+                flpCategorias.SuspendLayout();
+
+                flpCategorias.Controls.Clear();
+
+                var categorias =
+                    categoriaControlador.Listar();
+
+                if (categorias.Count == 0)
+                {
+                    Label lblSinCategorias =
+                        new Label();
+
+                    lblSinCategorias.AutoSize =
+                        true;
+
+                    lblSinCategorias.Font =
+                        new Font(
+                            "Segoe UI",
+                            11F,
+                            FontStyle.Regular);
+
+                    lblSinCategorias.ForeColor =
+                        Color.DimGray;
+
+                    lblSinCategorias.Margin =
+                        new Padding(
+                            20);
+
+                    lblSinCategorias.Text =
+                        "Todavía no tienes categorías registradas.";
+
+                    flpCategorias.Controls.Add(
+                        lblSinCategorias);
+
+                    return;
+                }
+
+                foreach (var categoria in categorias)
+                {
+                    ucTarjetaCategoria tarjeta =
+                        new ucTarjetaCategoria();
+
+                    tarjeta.IdCategoria =
+                        categoria.IdCategoria;
+
+                    tarjeta.NombreCategoria =
+                        categoria.Nombre;
+
+                    tarjeta.DescripcionCategoria =
+                        categoria.Descripcion;
+
+                    tarjeta.ColorHexadecimal =
+                        categoria.ColorHexadecimal;
+
+                    tarjeta.CantidadContactos =
+                        categoria.CantidadContactos;
+
+                    flpCategorias.Controls.Add(
+                        tarjeta);
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    ex.Message,
+                    "No se pudieron cargar las categorías",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
+            }
+            finally
+            {
+                flpCategorias.ResumeLayout();
+            }
+        }
+        
         private void CargarTarjetasFavoritos()
         {
             try

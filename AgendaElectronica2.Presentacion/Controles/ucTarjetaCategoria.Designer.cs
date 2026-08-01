@@ -104,6 +104,7 @@
             this.picModificar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picModificar.TabIndex = 4;
             this.picModificar.TabStop = false;
+            this.picModificar.Click += new System.EventHandler(this.picModificar_Click);
             // 
             // picEliminar
             // 
@@ -115,6 +116,7 @@
             this.picEliminar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picEliminar.TabIndex = 5;
             this.picEliminar.TabStop = false;
+            this.picEliminar.Click += new System.EventHandler(this.picEliminar_Click);
             // 
             // ucTarjetaCategoria
             // 
