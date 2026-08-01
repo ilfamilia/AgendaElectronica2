@@ -48,6 +48,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Controles\ucTarjetaCategoria.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles\ucTarjetaCategoria.Designer.cs">
+      <DependentUpon>ucTarjetaCategoria.cs</DependentUpon>
+    </Compile>
     <Compile Include="Controles\ucTarjetaContacto.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -76,6 +82,9 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Controles\ucTarjetaCategoria.resx">
+      <DependentUpon>ucTarjetaCategoria.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Controles\ucTarjetaContacto.resx">
       <DependentUpon>ucTarjetaContacto.cs</DependentUpon>
     </EmbeddedResource>
