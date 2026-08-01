@@ -62,6 +62,12 @@
     </Compile>
     <Compile Include="Estilos\Iconos.cs" />
     <Compile Include="Estilos\PaletaColores.cs" />
+    <Compile Include="frmCategoria.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCategoria.Designer.cs">
+      <DependentUpon>frmCategoria.cs</DependentUpon>
+    </Compile>
     <Compile Include="frmContacto.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -87,6 +93,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Controles\ucTarjetaContacto.resx">
       <DependentUpon>ucTarjetaContacto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmCategoria.resx">
+      <DependentUpon>frmCategoria.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmContacto.resx">
       <DependentUpon>frmContacto.cs</DependentUpon>

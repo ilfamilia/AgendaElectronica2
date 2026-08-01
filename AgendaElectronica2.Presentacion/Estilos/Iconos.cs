@@ -121,6 +121,15 @@ namespace AgendaElectronica2.Presentacion.Estilos
             }
         }
 
+        public static Image EditarGris
+        {
+            get
+            {
+                return Properties.Resources
+                    .iconoEditarGris;
+            }
+        }
+
         public static Image Eliminar
         {
             get

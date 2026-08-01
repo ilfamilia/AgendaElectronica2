@@ -1242,6 +1242,9 @@ namespace AgendaElectronica2.Presentacion
                     tarjeta.CantidadContactos =
                         categoria.CantidadContactos;
 
+                    tarjeta.EliminarClick +=
+                        TarjetaCategoria_EliminarClick;
+
                     flpCategorias.Controls.Add(
                         tarjeta);
                 }
@@ -1259,7 +1262,55 @@ namespace AgendaElectronica2.Presentacion
                 flpCategorias.ResumeLayout();
             }
         }
-        
+
+        private void TarjetaCategoria_EliminarClick(
+            object sender,
+            EventArgs e)
+        {
+            ucTarjetaCategoria tarjeta =
+                sender as ucTarjetaCategoria;
+
+            if (tarjeta == null)
+            {
+                return;
+            }
+
+            DialogResult respuesta =
+                MessageBox.Show(
+                    "¿Seguro que deseas eliminar esta categoría?",
+                    "Confirmar eliminación",
+                    MessageBoxButtons.YesNo,
+                    MessageBoxIcon.Warning);
+
+            if (respuesta !=
+                DialogResult.Yes)
+            {
+                return;
+            }
+
+            try
+            {
+                categoriaControlador.Eliminar(
+                    tarjeta.IdCategoria);
+
+                MessageBox.Show(
+                    "La categoría se eliminó correctamente.",
+                    "Categoría eliminada",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
+
+                CargarTarjetasCategorias();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    ex.Message,
+                    "No se pudo eliminar la categoría",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
+            }
+        }
+
         private void CargarTarjetasFavoritos()
         {
             try

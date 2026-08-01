@@ -190,7 +190,7 @@ namespace AgendaElectronica2.Presentacion.Controles
                 Iconos.ContactoTurquesa;
 
             picModificar.Image =
-                Iconos.Editar;
+                Iconos.EditarGris;
 
             picEliminar.Image =
                 Iconos.EliminarRojo;

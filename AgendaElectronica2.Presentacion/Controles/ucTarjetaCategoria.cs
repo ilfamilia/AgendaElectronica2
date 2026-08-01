@@ -124,10 +124,10 @@ namespace AgendaElectronica2.Presentacion.Controles
                 Color.DimGray;
 
             picModificar.Image =
-                Iconos.Editar;
+                Iconos.EditarGris;
 
             picEliminar.Image =
-                Iconos.Eliminar;
+                Iconos.EliminarRojo;
 
             pnlTarjeta.BorderStyle =
                 BorderStyle.FixedSingle;
