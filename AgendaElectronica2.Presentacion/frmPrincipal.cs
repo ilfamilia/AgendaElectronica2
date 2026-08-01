@@ -52,6 +52,12 @@ namespace AgendaElectronica2.Presentacion
 
             AplicarEstilos();
 
+            pnlActividadReciente.Paint +=
+                pnlSeccion_Paint;
+
+            pnlBusquedaRapida.Paint +=
+                pnlSeccion_Paint;
+
             MostrarVistaInicio();
 
             ActualizarIconoMaximizar();
@@ -821,6 +827,50 @@ namespace AgendaElectronica2.Presentacion
 
             btnNuevaCategoria.FlatAppearance.BorderSize =
                 0;
+
+            pnlVistaInicio.BackColor =
+                Color.FromArgb(
+                    248,
+                    247,
+                    243);
+
+            pnlActividadReciente.BackColor =
+                Color.White;
+
+            pnlBusquedaRapida.BackColor =
+                Color.White;
+        }
+
+        private void pnlSeccion_Paint(
+            object sender,
+            PaintEventArgs e)
+        {
+            Panel panel =
+                sender as Panel;
+
+            if (panel == null)
+            {
+                return;
+            }
+
+            using (Pen lapizBorde =
+                new Pen(
+                    Color.FromArgb(
+                        220,
+                        220,
+                        220)))
+            {
+                Rectangle rectangulo =
+                    new Rectangle(
+                        0,
+                        0,
+                        panel.Width - 1,
+                        panel.Height - 1);
+
+                e.Graphics.DrawRectangle(
+                    lapizBorde,
+                    rectangulo);
+            }
         }
 
         private void ActualizarIconoMaximizar()
