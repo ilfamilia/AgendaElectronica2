@@ -1,11 +1,12 @@
-﻿using System;
-using System.Drawing;
-using System.Runtime.InteropServices;
-using System.Windows.Forms;
-using AgendaElectronica2.Controladores;
+﻿using AgendaElectronica2.Controladores;
 using AgendaElectronica2.Entidades.DTOs;
 using AgendaElectronica2.Entidades.Entidades;
 using AgendaElectronica2.Presentacion.Estilos;
+using System;
+using System.Drawing;
+using System.Linq;
+using System.Runtime.InteropServices;
+using System.Windows.Forms;
 
 namespace AgendaElectronica2.Presentacion
 {
@@ -159,13 +160,20 @@ namespace AgendaElectronica2.Presentacion
                     contactoControlador.Actualizar(
                         contacto);
 
+                    GuardarCategoriasContacto(
+                        idContacto.Value);
+
                     mensaje =
                         "El contacto se modificó correctamente.";
                 }
                 else
                 {
-                    contactoControlador.Insertar(
-                        contacto);
+                    int nuevoIdContacto =
+                        contactoControlador.Insertar(
+                            contacto);
+
+                    GuardarCategoriasContacto(
+                        nuevoIdContacto);
 
                     mensaje =
                         "El contacto se guardó correctamente.";
@@ -265,6 +273,53 @@ namespace AgendaElectronica2.Presentacion
             }
         }
 
+        private void MarcarCategoriasAsignadas()
+        {
+            if (!idContacto.HasValue)
+            {
+                return;
+            }
+
+            try
+            {
+                var categoriasAsignadas =
+                    categoriaControlador.ListarPorContacto(
+                        idContacto.Value);
+
+                for (int indice = 0;
+                    indice < clbCategorias.Items.Count;
+                    indice++)
+                {
+                    CategoriaResumenDto categoria =
+                        clbCategorias.Items[indice]
+                            as CategoriaResumenDto;
+
+                    if (categoria == null)
+                    {
+                        continue;
+                    }
+
+                    bool estaAsignada =
+                        categoriasAsignadas.Any(
+                            categoriaAsignada =>
+                                categoriaAsignada.IdCategoria ==
+                                categoria.IdCategoria);
+
+                    clbCategorias.SetItemChecked(
+                        indice,
+                        estaAsignada);
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    ex.Message,
+                    "No se pudieron cargar las categorías del contacto",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
+            }
+        }
+
         private Contacto ConstruirContacto()
         {
             Contacto contacto =
@@ -303,6 +358,44 @@ namespace AgendaElectronica2.Presentacion
                     : null;
 
             return contacto;
+        }
+
+        private void GuardarCategoriasContacto(
+               int idContactoGuardado)
+        {
+            var categoriasAsignadas =
+                categoriaControlador.ListarPorContacto(
+                    idContactoGuardado);
+
+            foreach (CategoriaResumenDto categoria
+                in clbCategorias.Items)
+            {
+                bool estaMarcada =
+                    clbCategorias.CheckedItems
+                        .Contains(
+                            categoria);
+
+                bool estabaAsignada =
+                    categoriasAsignadas.Any(
+                        categoriaAsignada =>
+                            categoriaAsignada.IdCategoria ==
+                            categoria.IdCategoria);
+
+                if (estaMarcada &&
+                    !estabaAsignada)
+                {
+                    categoriaControlador.AsignarAContacto(
+                        idContactoGuardado,
+                        categoria.IdCategoria);
+                }
+                else if (!estaMarcada &&
+                    estabaAsignada)
+                {
+                    categoriaControlador.QuitarDeContacto(
+                        idContactoGuardado,
+                        categoria.IdCategoria);
+                }
+            }
         }
 
         private void CargarContacto()
@@ -366,6 +459,8 @@ namespace AgendaElectronica2.Presentacion
                     dtpFechaNacimiento.Checked =
                         false;
                 }
+
+                MarcarCategoriasAsignadas();
             }
             catch (Exception ex)
             {
