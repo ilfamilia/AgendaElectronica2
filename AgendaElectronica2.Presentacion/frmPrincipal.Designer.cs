@@ -1182,6 +1182,7 @@
             this.btnNuevaCategoria.TabIndex = 0;
             this.btnNuevaCategoria.Text = "Nueva categoría";
             this.btnNuevaCategoria.UseVisualStyleBackColor = true;
+            this.btnNuevaCategoria.Click += new System.EventHandler(this.btnNuevaCategoria_Click);
             // 
             // frmPrincipal
             // 

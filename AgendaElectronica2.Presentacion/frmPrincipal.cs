@@ -511,6 +511,22 @@ namespace AgendaElectronica2.Presentacion
             ModificarContactoSeleccionado();
         }
 
+        private void btnNuevaCategoria_Click(
+            object sender,
+            EventArgs e)
+        {
+            using (frmCategoria formulario =
+                new frmCategoria(
+                    categoriaControlador))
+            {
+                if (formulario.ShowDialog() ==
+                    DialogResult.OK)
+                {
+                    CargarTarjetasCategorias();
+                }
+            }
+        }
+
         private void MostrarVistaInicio()
         {
             pnlVistaContactos.Visible =

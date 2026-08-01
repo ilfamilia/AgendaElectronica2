@@ -58,6 +58,7 @@
             this.pnlBarraSuperior.Name = "pnlBarraSuperior";
             this.pnlBarraSuperior.Size = new System.Drawing.Size(520, 60);
             this.pnlBarraSuperior.TabIndex = 0;
+            this.pnlBarraSuperior.MouseDown += new System.Windows.Forms.MouseEventHandler(this.pnlBarraSuperior_MouseDown);
             // 
             // lblTitulo
             // 
@@ -70,6 +71,7 @@
             this.lblTitulo.TabIndex = 0;
             this.lblTitulo.Text = "Nueva categoría";
             this.lblTitulo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblTitulo.MouseDown += new System.Windows.Forms.MouseEventHandler(this.pnlBarraSuperior_MouseDown);
             // 
             // pnlCerrar
             // 
@@ -81,6 +83,9 @@
             this.pnlCerrar.Padding = new System.Windows.Forms.Padding(13, 18, 13, 18);
             this.pnlCerrar.Size = new System.Drawing.Size(50, 60);
             this.pnlCerrar.TabIndex = 1;
+            this.pnlCerrar.Click += new System.EventHandler(this.picCerrar_Click);
+            this.pnlCerrar.MouseEnter += new System.EventHandler(this.pnlCerrar_MouseEnter);
+            this.pnlCerrar.MouseLeave += new System.EventHandler(this.pnlCerrar_MouseLeave);
             // 
             // picCerrar
             // 
@@ -91,6 +96,7 @@
             this.picCerrar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.picCerrar.TabIndex = 0;
             this.picCerrar.TabStop = false;
+            this.picCerrar.Click += new System.EventHandler(this.picCerrar_Click);
             // 
             // pnlContenido
             // 
@@ -187,6 +193,7 @@
             this.btnCancelar.TabIndex = 0;
             this.btnCancelar.Text = "Cancelar";
             this.btnCancelar.UseVisualStyleBackColor = true;
+            this.btnCancelar.Click += new System.EventHandler(this.btnCancelar_Click);
             // 
             // btnGuardar
             // 
@@ -198,6 +205,7 @@
             this.btnGuardar.TabIndex = 1;
             this.btnGuardar.Text = "Guardar";
             this.btnGuardar.UseVisualStyleBackColor = true;
+            this.btnGuardar.Click += new System.EventHandler(this.btnGuardar_Click);
             // 
             // frmCategoria
             // 
