@@ -11,7 +11,6 @@ El objetivo principal del proyecto fue implementar las cuatro operaciones fundam
 
 Además de los requisitos establecidos, se incorporaron funcionalidades adicionales para ofrecer una experiencia más completa y una interfaz con un aspecto más moderno y profesional.
 
----
 
 ## Tecnologías utilizadas
 
@@ -25,7 +24,6 @@ Además de los requisitos establecidos, se incorporaron funcionalidades adiciona
 | Git | Control de versiones |
 | GitHub | Almacenamiento del repositorio |
 
----
 
 ## Arquitectura utilizada
 
@@ -47,7 +45,6 @@ Acceso a datos
 Base de datos
 ```
 
----
 
 ## Estructura del proyecto
 
@@ -62,7 +59,6 @@ AgendaElectronica2
 └── BaseDatos
 ```
 
----
 
 ## Descripción de las capas
 
@@ -78,19 +74,16 @@ Contiene:
 - Menús.
 - Tarjetas de información.
 
----
 
 ### Capa de controladores
 
 Actúa como intermediaria entre la interfaz gráfica y la lógica de negocio.
 
----
 
 ### Capa de lógica de negocio
 
 Implementa las reglas del negocio y las validaciones del sistema.
 
----
 
 ### Capa de acceso a datos
 
@@ -102,13 +95,11 @@ Contiene:
 - Mapeadores.
 - Proveedor de conexión.
 
----
 
 ### Capa de entidades
 
 Contiene las entidades y los objetos de transferencia de datos (DTO).
 
----
 
 ## Entidades principales
 
@@ -119,7 +110,6 @@ Contiene las entidades y los objetos de transferencia de datos (DTO).
 - NotaContacto.
 - ContactoCategoria.
 
----
 
 ## Funcionalidades implementadas
 
@@ -130,14 +120,12 @@ Contiene las entidades y los objetos de transferencia de datos (DTO).
 - Eliminar contactos.
 - Buscar contactos.
 
----
 
 ### Gestión de favoritos
 
 - Marcar contactos como favoritos.
 - Eliminar contactos de la lista de favoritos.
 
----
 
 ### Gestión de categorías
 
@@ -146,7 +134,6 @@ Contiene las entidades y los objetos de transferencia de datos (DTO).
 - Eliminar categorías.
 - Asignar categorías a los contactos.
 
----
 
 ### Dashboard
 
@@ -157,7 +144,6 @@ Contiene las entidades y los objetos de transferencia de datos (DTO).
 - Actividad reciente.
 - Búsqueda rápida.
 
----
 
 ## Base de datos
 
@@ -178,7 +164,6 @@ NotaContacto
 ContactoCategoria
 ```
 
----
 
 ## Procedimientos almacenados
 
@@ -203,7 +188,6 @@ sp_CorreoContacto_Insertar
 sp_NotaContacto_Insertar
 ```
 
----
 
 # Capturas de pantalla
 
@@ -211,37 +195,31 @@ sp_NotaContacto_Insertar
 
 <img src="imagenes/dashboard.png" alt="Panel principal" width="800">
 
----
 
 ## Gestión de contactos
 
 <img src="imagenes/contactos.png" alt="Gestión de contactos" width="800">
 
----
 
 ## Gestión de favoritos
 
 <img src="imagenes/favoritos.png" alt="Gestión de favoritos" width="800">
 
----
 
 ## Gestión de categorías
 
 <img src="imagenes/categorias.png" alt="Gestión de categorías" width="800">
 
----
 
 ## Formulario de contacto
 
 <img src="imagenes/formulario-contacto.png" alt="Formulario de contacto" width="650">
 
----
 
 ## Formulario de categorías
 
 <img src="imagenes/formulario-categoria.png" alt="Formulario de categorías" width="650">
 
----
 
 ## Cómo ejecutar el proyecto
 
@@ -252,7 +230,6 @@ sp_NotaContacto_Insertar
 - .NET Framework 4.8.
 - SQL Server.
 
----
 
 ### Pasos
 
@@ -276,7 +253,6 @@ BaseDatos
 
 6. Ejecutar el proyecto.
 
----
 
 ## Características destacadas
 
@@ -289,7 +265,6 @@ BaseDatos
 - Controles personalizados.
 - Barra de título personalizada.
 
----
 
 ## Autor
 
