@@ -231,6 +231,13 @@ namespace AgendaElectronica2.Presentacion
             }
         }
 
+        private void dgvActividadReciente_SelectionChanged(
+            object sender,
+            EventArgs e)
+        {
+            dgvActividadReciente.ClearSelection();
+        }
+
         private void opcionMenu_MouseEnter(
             object sender,
             EventArgs e)
@@ -746,6 +753,38 @@ namespace AgendaElectronica2.Presentacion
 
             dgvActividadReciente.GridColor =
                 PaletaColores.CremaClaro;
+
+            dgvActividadReciente.ReadOnly =
+                true;
+
+            dgvActividadReciente.MultiSelect =
+                false;
+
+            dgvActividadReciente.RowHeadersVisible =
+                false;
+
+            dgvActividadReciente.AllowUserToAddRows =
+                false;
+
+            dgvActividadReciente.AllowUserToDeleteRows =
+                false;
+
+            dgvActividadReciente.AllowUserToResizeRows =
+                false;
+
+            dgvActividadReciente.AllowUserToResizeColumns =
+                false;
+
+            dgvActividadReciente.SelectionMode =
+                DataGridViewSelectionMode.FullRowSelect;
+
+            colNombreContacto.FillWeight = 30;
+
+            colTipoActividad.FillWeight = 15;
+
+            colDescripcionActividad.FillWeight = 40;
+
+            colFechaActividad.FillWeight = 15;
 
             lblBusquedaRapida.ForeColor =
                 PaletaColores.TurquesaOscuro;

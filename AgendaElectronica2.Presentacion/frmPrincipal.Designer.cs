@@ -883,15 +883,18 @@
             this.dgvActividadReciente.AllowUserToAddRows = false;
             this.dgvActividadReciente.AllowUserToDeleteRows = false;
             this.dgvActividadReciente.AllowUserToResizeRows = false;
+            this.dgvActividadReciente.Columns.AddRange(
+                new System.Windows.Forms.DataGridViewColumn[]
+                {
+                    this.colNombreContacto,
+                    this.colTipoActividad,
+                    this.colDescripcionActividad,
+                    this.colFechaActividad
+                });
             this.dgvActividadReciente.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvActividadReciente.BackgroundColor = System.Drawing.Color.White;
             this.dgvActividadReciente.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.dgvActividadReciente.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvActividadReciente.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
-            this.colNombreContacto,
-            this.colTipoActividad,
-            this.colDescripcionActividad,
-            this.colFechaActividad});
             this.dgvActividadReciente.Location = new System.Drawing.Point(0, 55);
             this.dgvActividadReciente.MultiSelect = false;
             this.dgvActividadReciente.Name = "dgvActividadReciente";
@@ -902,10 +905,11 @@
             this.dgvActividadReciente.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dgvActividadReciente.Size = new System.Drawing.Size(850, 240);
             this.dgvActividadReciente.TabIndex = 1;
+            this.dgvActividadReciente.SelectionChanged += new System.EventHandler(this.dgvActividadReciente_SelectionChanged);
             // 
             // colNombreContacto
             // 
-            this.colNombreContacto.DataPropertyName = "NombreCompleto";
+            this.colNombreContacto.DataPropertyName = "Contacto";
             this.colNombreContacto.FillWeight = 35F;
             this.colNombreContacto.HeaderText = "Contacto";
             this.colNombreContacto.MinimumWidth = 15;
@@ -914,7 +918,7 @@
             // 
             // colTipoActividad
             // 
-            this.colTipoActividad.DataPropertyName = "TipoActividad";
+            this.colTipoActividad.DataPropertyName = "Actividad";
             this.colTipoActividad.FillWeight = 25F;
             this.colTipoActividad.HeaderText = "Actividad";
             this.colTipoActividad.MinimumWidth = 15;
