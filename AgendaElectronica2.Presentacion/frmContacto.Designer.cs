@@ -36,6 +36,8 @@
             this.btnGuardar = new System.Windows.Forms.Button();
             this.btnCancelar = new System.Windows.Forms.Button();
             this.pnlContenido = new System.Windows.Forms.Panel();
+            this.clbCategorias = new System.Windows.Forms.CheckedListBox();
+            this.lblCategorias = new System.Windows.Forms.Label();
             this.chkEsFavorito = new System.Windows.Forms.CheckBox();
             this.txtDireccion = new System.Windows.Forms.TextBox();
             this.lblDireccion = new System.Windows.Forms.Label();
@@ -49,8 +51,6 @@
             this.lblApellidos = new System.Windows.Forms.Label();
             this.txtNombres = new System.Windows.Forms.TextBox();
             this.lblNombres = new System.Windows.Forms.Label();
-            this.lblCategorias = new System.Windows.Forms.Label();
-            this.clbCategorias = new System.Windows.Forms.CheckedListBox();
             this.pnlBarraSuperior.SuspendLayout();
             this.pnlCerrar.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picCerrar)).BeginInit();
@@ -99,15 +99,15 @@
             // 
             // lblTitulo
             // 
-            this.lblTitulo.AutoSize = true;
             this.lblTitulo.BackColor = System.Drawing.Color.Transparent;
             this.lblTitulo.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
             this.lblTitulo.ForeColor = System.Drawing.Color.White;
-            this.lblTitulo.Location = new System.Drawing.Point(20, 16);
+            this.lblTitulo.Location = new System.Drawing.Point(20, 0);
             this.lblTitulo.Name = "lblTitulo";
             this.lblTitulo.Size = new System.Drawing.Size(416, 70);
             this.lblTitulo.TabIndex = 0;
             this.lblTitulo.Text = "Nuevo contacto";
+            this.lblTitulo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.lblTitulo.MouseDown += new System.Windows.Forms.MouseEventHandler(this.pnlBarraSuperior_MouseDown);
             // 
             // pnlBotones
@@ -170,6 +170,27 @@
             this.pnlContenido.Padding = new System.Windows.Forms.Padding(25);
             this.pnlContenido.Size = new System.Drawing.Size(520, 435);
             this.pnlContenido.TabIndex = 2;
+            // 
+            // clbCategorias
+            // 
+            this.clbCategorias.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.clbCategorias.CheckOnClick = true;
+            this.clbCategorias.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.clbCategorias.FormattingEnabled = true;
+            this.clbCategorias.Location = new System.Drawing.Point(25, 415);
+            this.clbCategorias.Name = "clbCategorias";
+            this.clbCategorias.Size = new System.Drawing.Size(440, 110);
+            this.clbCategorias.TabIndex = 14;
+            // 
+            // lblCategorias
+            // 
+            this.lblCategorias.AutoSize = true;
+            this.lblCategorias.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
+            this.lblCategorias.Location = new System.Drawing.Point(25, 390);
+            this.lblCategorias.Name = "lblCategorias";
+            this.lblCategorias.Size = new System.Drawing.Size(216, 52);
+            this.lblCategorias.TabIndex = 13;
+            this.lblCategorias.Text = "Categorías";
             // 
             // chkEsFavorito
             // 
@@ -288,27 +309,6 @@
             this.lblNombres.TabIndex = 0;
             this.lblNombres.Text = "Nombres";
             // 
-            // lblCategorias
-            // 
-            this.lblCategorias.AutoSize = true;
-            this.lblCategorias.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold);
-            this.lblCategorias.Location = new System.Drawing.Point(25, 390);
-            this.lblCategorias.Name = "lblCategorias";
-            this.lblCategorias.Size = new System.Drawing.Size(216, 52);
-            this.lblCategorias.TabIndex = 13;
-            this.lblCategorias.Text = "Categorías";
-            // 
-            // clbCategorias
-            // 
-            this.clbCategorias.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.clbCategorias.CheckOnClick = true;
-            this.clbCategorias.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.clbCategorias.FormattingEnabled = true;
-            this.clbCategorias.Location = new System.Drawing.Point(25, 415);
-            this.clbCategorias.Name = "clbCategorias";
-            this.clbCategorias.Size = new System.Drawing.Size(440, 110);
-            this.clbCategorias.TabIndex = 14;
-            // 
             // frmContacto
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(22F, 52F);
@@ -329,7 +329,6 @@
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "Contacto";
             this.pnlBarraSuperior.ResumeLayout(false);
-            this.pnlBarraSuperior.PerformLayout();
             this.pnlCerrar.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.picCerrar)).EndInit();
             this.pnlBotones.ResumeLayout(false);

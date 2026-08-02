@@ -265,12 +265,11 @@
             // 
             // lblTituloAplicacion
             // 
-            this.lblTituloAplicacion.AutoSize = true;
             this.lblTituloAplicacion.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTituloAplicacion.ForeColor = System.Drawing.Color.White;
-            this.lblTituloAplicacion.Location = new System.Drawing.Point(18, 11);
+            this.lblTituloAplicacion.Location = new System.Drawing.Point(18, 0);
             this.lblTituloAplicacion.Name = "lblTituloAplicacion";
-            this.lblTituloAplicacion.Size = new System.Drawing.Size(464, 65);
+            this.lblTituloAplicacion.Size = new System.Drawing.Size(464, 70);
             this.lblTituloAplicacion.TabIndex = 0;
             this.lblTituloAplicacion.Text = "Agenda Electrónica";
             this.lblTituloAplicacion.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -1179,7 +1178,6 @@
             this.Text = "Agenda Electrónica";
             this.SizeChanged += new System.EventHandler(this.frmPrincipal_SizeChanged);
             this.pnlBarraSuperior.ResumeLayout(false);
-            this.pnlBarraSuperior.PerformLayout();
             this.pnlBotonesVentana.ResumeLayout(false);
             this.pnlCerrar.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.picCerrar)).EndInit();
