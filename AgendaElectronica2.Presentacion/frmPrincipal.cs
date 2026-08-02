@@ -130,7 +130,7 @@ namespace AgendaElectronica2.Presentacion
             if (panel != null)
             {
                 panel.BackColor =
-                    PaletaColores.TurquesaOscuro;
+                    PaletaColores.TurquesaOscuroPlus;
             }
         }
 
@@ -155,7 +155,7 @@ namespace AgendaElectronica2.Presentacion
             EventArgs e)
         {
             pnlMinimizar.BackColor =
-                PaletaColores.TurquesaOscuro;
+                PaletaColores.TurquesaOscuroPlus;
         }
 
         private void picMaximizar_MouseEnter(
@@ -171,7 +171,7 @@ namespace AgendaElectronica2.Presentacion
             EventArgs e)
         {
             pnlMaximizar.BackColor =
-                PaletaColores.TurquesaOscuro;
+                PaletaColores.TurquesaOscuroPlus;
         }
 
         private void picCerrar_MouseEnter(
@@ -187,7 +187,7 @@ namespace AgendaElectronica2.Presentacion
             EventArgs e)
         {
             pnlCerrar.BackColor =
-                PaletaColores.TurquesaOscuro;
+                PaletaColores.TurquesaOscuroPlus;
         }
 
         private void pnlBarraSuperior_MouseDown(
@@ -589,7 +589,7 @@ namespace AgendaElectronica2.Presentacion
                 PaletaColores.CremaClaro;
 
             pnlBarraSuperior.BackColor =
-                PaletaColores.TurquesaOscuro;
+                PaletaColores.TurquesaOscuroPlus;
 
             pnlMenuLateral.BackColor =
                 PaletaColores.TurquesaOscuro;

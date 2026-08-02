@@ -61,7 +61,12 @@
             this.lblNombreMenu = new System.Windows.Forms.Label();
             this.picLogoMenu = new System.Windows.Forms.PictureBox();
             this.pnlContenido = new System.Windows.Forms.Panel();
+            this.pnlVistaCategorias = new System.Windows.Forms.Panel();
+            this.flpCategorias = new System.Windows.Forms.FlowLayoutPanel();
+            this.pnlHerramientasCategorias = new System.Windows.Forms.Panel();
+            this.btnNuevaCategoria = new System.Windows.Forms.Button();
             this.pnlVistaContactos = new System.Windows.Forms.Panel();
+            this.flpContactos = new System.Windows.Forms.FlowLayoutPanel();
             this.dgvContactos = new System.Windows.Forms.DataGridView();
             this.colIdContacto = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colNombreCompleto = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -70,6 +75,8 @@
             this.colEmpresa = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colEsFavorito = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.pnlHerramientasContactos = new System.Windows.Forms.Panel();
+            this.btnModificarContacto = new System.Windows.Forms.Button();
+            this.btnEliminarContacto = new System.Windows.Forms.Button();
             this.btnNuevoContacto = new System.Windows.Forms.Button();
             this.btnBuscarContacto = new System.Windows.Forms.Button();
             this.txtBuscarContacto = new System.Windows.Forms.TextBox();
@@ -105,14 +112,7 @@
             this.pnlEncabezadoContenido = new System.Windows.Forms.Panel();
             this.lblDescripcionSeccion = new System.Windows.Forms.Label();
             this.lblTituloSeccion = new System.Windows.Forms.Label();
-            this.btnEliminarContacto = new System.Windows.Forms.Button();
-            this.btnModificarContacto = new System.Windows.Forms.Button();
             this.pnlVistaFavoritos = new System.Windows.Forms.Panel();
-            this.flpContactos = new System.Windows.Forms.FlowLayoutPanel();
-            this.pnlVistaCategorias = new System.Windows.Forms.Panel();
-            this.pnlHerramientasCategorias = new System.Windows.Forms.Panel();
-            this.flpCategorias = new System.Windows.Forms.FlowLayoutPanel();
-            this.btnNuevaCategoria = new System.Windows.Forms.Button();
             this.pnlBarraSuperior.SuspendLayout();
             this.pnlBotonesVentana.SuspendLayout();
             this.pnlCerrar.SuspendLayout();
@@ -137,6 +137,8 @@
             this.pnlEncabezadoMenu.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picLogoMenu)).BeginInit();
             this.pnlContenido.SuspendLayout();
+            this.pnlVistaCategorias.SuspendLayout();
+            this.pnlHerramientasCategorias.SuspendLayout();
             this.pnlVistaContactos.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvContactos)).BeginInit();
             this.pnlHerramientasContactos.SuspendLayout();
@@ -154,8 +156,6 @@
             this.pnlTarjetaProximosCumpleanos.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picTarjetaProximosCumpleanos)).BeginInit();
             this.pnlEncabezadoContenido.SuspendLayout();
-            this.pnlVistaCategorias.SuspendLayout();
-            this.pnlHerramientasCategorias.SuspendLayout();
             this.SuspendLayout();
             // 
             // pnlBarraSuperior
@@ -592,6 +592,49 @@
             this.pnlContenido.Size = new System.Drawing.Size(980, 650);
             this.pnlContenido.TabIndex = 2;
             // 
+            // pnlVistaCategorias
+            // 
+            this.pnlVistaCategorias.Controls.Add(this.flpCategorias);
+            this.pnlVistaCategorias.Controls.Add(this.pnlHerramientasCategorias);
+            this.pnlVistaCategorias.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlVistaCategorias.Location = new System.Drawing.Point(0, 85);
+            this.pnlVistaCategorias.Name = "pnlVistaCategorias";
+            this.pnlVistaCategorias.Padding = new System.Windows.Forms.Padding(25);
+            this.pnlVistaCategorias.Size = new System.Drawing.Size(980, 565);
+            this.pnlVistaCategorias.TabIndex = 0;
+            this.pnlVistaCategorias.Visible = false;
+            // 
+            // flpCategorias
+            // 
+            this.flpCategorias.AutoScroll = true;
+            this.flpCategorias.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.flpCategorias.Location = new System.Drawing.Point(25, 90);
+            this.flpCategorias.Name = "flpCategorias";
+            this.flpCategorias.Padding = new System.Windows.Forms.Padding(10);
+            this.flpCategorias.Size = new System.Drawing.Size(930, 450);
+            this.flpCategorias.TabIndex = 1;
+            // 
+            // pnlHerramientasCategorias
+            // 
+            this.pnlHerramientasCategorias.Controls.Add(this.btnNuevaCategoria);
+            this.pnlHerramientasCategorias.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlHerramientasCategorias.Location = new System.Drawing.Point(25, 25);
+            this.pnlHerramientasCategorias.Name = "pnlHerramientasCategorias";
+            this.pnlHerramientasCategorias.Size = new System.Drawing.Size(930, 65);
+            this.pnlHerramientasCategorias.TabIndex = 0;
+            // 
+            // btnNuevaCategoria
+            // 
+            this.btnNuevaCategoria.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnNuevaCategoria.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnNuevaCategoria.Location = new System.Drawing.Point(0, 13);
+            this.btnNuevaCategoria.Name = "btnNuevaCategoria";
+            this.btnNuevaCategoria.Size = new System.Drawing.Size(145, 36);
+            this.btnNuevaCategoria.TabIndex = 0;
+            this.btnNuevaCategoria.Text = "Nueva categoría";
+            this.btnNuevaCategoria.UseVisualStyleBackColor = true;
+            this.btnNuevaCategoria.Click += new System.EventHandler(this.btnNuevaCategoria_Click);
+            // 
             // pnlVistaContactos
             // 
             this.pnlVistaContactos.Controls.Add(this.flpContactos);
@@ -604,6 +647,16 @@
             this.pnlVistaContactos.Size = new System.Drawing.Size(980, 565);
             this.pnlVistaContactos.TabIndex = 3;
             this.pnlVistaContactos.Visible = false;
+            // 
+            // flpContactos
+            // 
+            this.flpContactos.AutoScroll = true;
+            this.flpContactos.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.flpContactos.Location = new System.Drawing.Point(25, 90);
+            this.flpContactos.Name = "flpContactos";
+            this.flpContactos.Padding = new System.Windows.Forms.Padding(10);
+            this.flpContactos.Size = new System.Drawing.Size(930, 450);
+            this.flpContactos.TabIndex = 0;
             // 
             // dgvContactos
             // 
@@ -701,6 +754,28 @@
             this.pnlHerramientasContactos.Name = "pnlHerramientasContactos";
             this.pnlHerramientasContactos.Size = new System.Drawing.Size(930, 65);
             this.pnlHerramientasContactos.TabIndex = 0;
+            // 
+            // btnModificarContacto
+            // 
+            this.btnModificarContacto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnModificarContacto.Location = new System.Drawing.Point(805, 30);
+            this.btnModificarContacto.Name = "btnModificarContacto";
+            this.btnModificarContacto.Size = new System.Drawing.Size(110, 38);
+            this.btnModificarContacto.TabIndex = 4;
+            this.btnModificarContacto.Text = "Modificar";
+            this.btnModificarContacto.UseVisualStyleBackColor = true;
+            this.btnModificarContacto.Click += new System.EventHandler(this.btnModificarContacto_Click);
+            // 
+            // btnEliminarContacto
+            // 
+            this.btnEliminarContacto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnEliminarContacto.Location = new System.Drawing.Point(662, 17);
+            this.btnEliminarContacto.Name = "btnEliminarContacto";
+            this.btnEliminarContacto.Size = new System.Drawing.Size(110, 38);
+            this.btnEliminarContacto.TabIndex = 3;
+            this.btnEliminarContacto.Text = "Eliminar";
+            this.btnEliminarContacto.UseVisualStyleBackColor = true;
+            this.btnEliminarContacto.Click += new System.EventHandler(this.btnEliminarContacto_Click);
             // 
             // btnNuevoContacto
             // 
@@ -1100,28 +1175,6 @@
             this.lblTituloSeccion.TabIndex = 0;
             this.lblTituloSeccion.Text = "Inicio";
             // 
-            // btnEliminarContacto
-            // 
-            this.btnEliminarContacto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnEliminarContacto.Location = new System.Drawing.Point(662, 17);
-            this.btnEliminarContacto.Name = "btnEliminarContacto";
-            this.btnEliminarContacto.Size = new System.Drawing.Size(110, 38);
-            this.btnEliminarContacto.TabIndex = 3;
-            this.btnEliminarContacto.Text = "Eliminar";
-            this.btnEliminarContacto.UseVisualStyleBackColor = true;
-            this.btnEliminarContacto.Click += new System.EventHandler(this.btnEliminarContacto_Click);
-            // 
-            // btnModificarContacto
-            // 
-            this.btnModificarContacto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnModificarContacto.Location = new System.Drawing.Point(805, 30);
-            this.btnModificarContacto.Name = "btnModificarContacto";
-            this.btnModificarContacto.Size = new System.Drawing.Size(110, 38);
-            this.btnModificarContacto.TabIndex = 4;
-            this.btnModificarContacto.Text = "Modificar";
-            this.btnModificarContacto.UseVisualStyleBackColor = true;
-            this.btnModificarContacto.Click += new System.EventHandler(this.btnModificarContacto_Click);
-            // 
             // pnlVistaFavoritos
             // 
             this.pnlVistaFavoritos.Dock = System.Windows.Forms.DockStyle.Fill;
@@ -1130,59 +1183,6 @@
             this.pnlVistaFavoritos.Size = new System.Drawing.Size(980, 650);
             this.pnlVistaFavoritos.TabIndex = 2;
             this.pnlVistaFavoritos.Visible = false;
-            // 
-            // flpContactos
-            // 
-            this.flpContactos.AutoScroll = true;
-            this.flpContactos.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.flpContactos.Location = new System.Drawing.Point(25, 90);
-            this.flpContactos.Name = "flpContactos";
-            this.flpContactos.Padding = new System.Windows.Forms.Padding(10);
-            this.flpContactos.Size = new System.Drawing.Size(930, 450);
-            this.flpContactos.TabIndex = 0;
-            // 
-            // pnlVistaCategorias
-            // 
-            this.pnlVistaCategorias.Controls.Add(this.flpCategorias);
-            this.pnlVistaCategorias.Controls.Add(this.pnlHerramientasCategorias);
-            this.pnlVistaCategorias.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlVistaCategorias.Location = new System.Drawing.Point(0, 85);
-            this.pnlVistaCategorias.Name = "pnlVistaCategorias";
-            this.pnlVistaCategorias.Padding = new System.Windows.Forms.Padding(25);
-            this.pnlVistaCategorias.Size = new System.Drawing.Size(980, 565);
-            this.pnlVistaCategorias.TabIndex = 0;
-            this.pnlVistaCategorias.Visible = false;
-            // 
-            // pnlHerramientasCategorias
-            // 
-            this.pnlHerramientasCategorias.Controls.Add(this.btnNuevaCategoria);
-            this.pnlHerramientasCategorias.Dock = System.Windows.Forms.DockStyle.Top;
-            this.pnlHerramientasCategorias.Location = new System.Drawing.Point(25, 25);
-            this.pnlHerramientasCategorias.Name = "pnlHerramientasCategorias";
-            this.pnlHerramientasCategorias.Size = new System.Drawing.Size(930, 65);
-            this.pnlHerramientasCategorias.TabIndex = 0;
-            // 
-            // flpCategorias
-            // 
-            this.flpCategorias.AutoScroll = true;
-            this.flpCategorias.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.flpCategorias.Location = new System.Drawing.Point(25, 90);
-            this.flpCategorias.Name = "flpCategorias";
-            this.flpCategorias.Padding = new System.Windows.Forms.Padding(10);
-            this.flpCategorias.Size = new System.Drawing.Size(930, 450);
-            this.flpCategorias.TabIndex = 1;
-            // 
-            // btnNuevaCategoria
-            // 
-            this.btnNuevaCategoria.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnNuevaCategoria.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnNuevaCategoria.Location = new System.Drawing.Point(0, 13);
-            this.btnNuevaCategoria.Name = "btnNuevaCategoria";
-            this.btnNuevaCategoria.Size = new System.Drawing.Size(145, 36);
-            this.btnNuevaCategoria.TabIndex = 0;
-            this.btnNuevaCategoria.Text = "Nueva categoría";
-            this.btnNuevaCategoria.UseVisualStyleBackColor = true;
-            this.btnNuevaCategoria.Click += new System.EventHandler(this.btnNuevaCategoria_Click);
             // 
             // frmPrincipal
             // 
@@ -1235,6 +1235,8 @@
             this.pnlEncabezadoMenu.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picLogoMenu)).EndInit();
             this.pnlContenido.ResumeLayout(false);
+            this.pnlVistaCategorias.ResumeLayout(false);
+            this.pnlHerramientasCategorias.ResumeLayout(false);
             this.pnlVistaContactos.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.dgvContactos)).EndInit();
             this.pnlHerramientasContactos.ResumeLayout(false);
@@ -1260,8 +1262,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.picTarjetaProximosCumpleanos)).EndInit();
             this.pnlEncabezadoContenido.ResumeLayout(false);
             this.pnlEncabezadoContenido.PerformLayout();
-            this.pnlVistaCategorias.ResumeLayout(false);
-            this.pnlHerramientasCategorias.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
