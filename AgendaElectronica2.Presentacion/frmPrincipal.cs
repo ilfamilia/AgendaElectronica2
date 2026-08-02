@@ -905,24 +905,6 @@ namespace AgendaElectronica2.Presentacion
             dgvContactos.GridColor =
                 PaletaColores.CremaClaro;
 
-            btnEliminarContacto.BackColor =
-                PaletaColores.Terracota;
-
-            btnEliminarContacto.ForeColor =
-                Color.White;
-
-            btnEliminarContacto.FlatAppearance.BorderSize =
-                0;
-
-            btnModificarContacto.BackColor =
-                PaletaColores.TurquesaClaro;
-
-            btnModificarContacto.ForeColor =
-                Color.White;
-
-            btnModificarContacto.FlatAppearance.BorderSize =
-                0;
-
             flpContactos.BackColor =
                 Color.White;
 
@@ -934,6 +916,20 @@ namespace AgendaElectronica2.Presentacion
 
             btnNuevaCategoria.FlatAppearance.BorderSize =
                 0;
+
+            pnlVistaInicio.AutoScroll =
+                true;
+
+            pnlVistaInicio.HorizontalScroll.Enabled =
+                false;
+
+            pnlVistaInicio.HorizontalScroll.Visible =
+                false;
+
+            pnlVistaInicio.AutoScrollMinSize =
+                new Size(
+                    0,
+                    595);
         }
 
         private void ActualizarIconoMaximizar()

@@ -29,15 +29,15 @@
         private void InitializeComponent()
         {
             this.pnlTarjeta = new System.Windows.Forms.Panel();
-            this.pnlIndicadorColor = new System.Windows.Forms.Panel();
-            this.lblNombreCategoria = new System.Windows.Forms.Label();
-            this.lblDescripcionCategoria = new System.Windows.Forms.Label();
-            this.lblCantidadContactos = new System.Windows.Forms.Label();
-            this.picModificar = new System.Windows.Forms.PictureBox();
             this.picEliminar = new System.Windows.Forms.PictureBox();
+            this.picModificar = new System.Windows.Forms.PictureBox();
+            this.lblCantidadContactos = new System.Windows.Forms.Label();
+            this.lblDescripcionCategoria = new System.Windows.Forms.Label();
+            this.lblNombreCategoria = new System.Windows.Forms.Label();
+            this.pnlIndicadorColor = new System.Windows.Forms.Panel();
             this.pnlTarjeta.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.picModificar)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.picEliminar)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.picModificar)).BeginInit();
             this.SuspendLayout();
             // 
             // pnlTarjeta
@@ -52,16 +52,52 @@
             this.pnlTarjeta.Location = new System.Drawing.Point(0, 0);
             this.pnlTarjeta.Name = "pnlTarjeta";
             this.pnlTarjeta.Padding = new System.Windows.Forms.Padding(15);
-            this.pnlTarjeta.Size = new System.Drawing.Size(330, 170);
+            this.pnlTarjeta.Size = new System.Drawing.Size(420, 170);
             this.pnlTarjeta.TabIndex = 0;
             // 
-            // pnlIndicadorColor
+            // picEliminar
             // 
-            this.pnlIndicadorColor.BackColor = System.Drawing.Color.Turquoise;
-            this.pnlIndicadorColor.Location = new System.Drawing.Point(15, 18);
-            this.pnlIndicadorColor.Name = "pnlIndicadorColor";
-            this.pnlIndicadorColor.Size = new System.Drawing.Size(12, 55);
-            this.pnlIndicadorColor.TabIndex = 0;
+            this.picEliminar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.picEliminar.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.picEliminar.Location = new System.Drawing.Point(370, 125);
+            this.picEliminar.Name = "picEliminar";
+            this.picEliminar.Size = new System.Drawing.Size(24, 24);
+            this.picEliminar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.picEliminar.TabIndex = 5;
+            this.picEliminar.TabStop = false;
+            this.picEliminar.Click += new System.EventHandler(this.picEliminar_Click);
+            // 
+            // picModificar
+            // 
+            this.picModificar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.picModificar.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.picModificar.Location = new System.Drawing.Point(330, 125);
+            this.picModificar.Name = "picModificar";
+            this.picModificar.Size = new System.Drawing.Size(24, 24);
+            this.picModificar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.picModificar.TabIndex = 4;
+            this.picModificar.TabStop = false;
+            this.picModificar.Click += new System.EventHandler(this.picModificar_Click);
+            // 
+            // lblCantidadContactos
+            // 
+            this.lblCantidadContactos.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCantidadContactos.Location = new System.Drawing.Point(42, 105);
+            this.lblCantidadContactos.Name = "lblCantidadContactos";
+            this.lblCantidadContactos.Size = new System.Drawing.Size(150, 26);
+            this.lblCantidadContactos.TabIndex = 3;
+            this.lblCantidadContactos.Text = "0 contactos";
+            this.lblCantidadContactos.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // lblDescripcionCategoria
+            // 
+            this.lblDescripcionCategoria.AutoEllipsis = true;
+            this.lblDescripcionCategoria.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblDescripcionCategoria.Location = new System.Drawing.Point(42, 47);
+            this.lblDescripcionCategoria.Name = "lblDescripcionCategoria";
+            this.lblDescripcionCategoria.Size = new System.Drawing.Size(250, 42);
+            this.lblDescripcionCategoria.TabIndex = 2;
+            this.lblDescripcionCategoria.Text = "Descripción de la categoría";
             // 
             // lblNombreCategoria
             // 
@@ -74,49 +110,13 @@
             this.lblNombreCategoria.Text = "Nombre de la categoría";
             this.lblNombreCategoria.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
-            // lblDescripcionCategoria
+            // pnlIndicadorColor
             // 
-            this.lblDescripcionCategoria.AutoEllipsis = true;
-            this.lblDescripcionCategoria.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblDescripcionCategoria.Location = new System.Drawing.Point(42, 47);
-            this.lblDescripcionCategoria.Name = "lblDescripcionCategoria";
-            this.lblDescripcionCategoria.Size = new System.Drawing.Size(250, 42);
-            this.lblDescripcionCategoria.TabIndex = 2;
-            this.lblDescripcionCategoria.Text = "Descripción de la categoría";
-            // 
-            // lblCantidadContactos
-            // 
-            this.lblCantidadContactos.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCantidadContactos.Location = new System.Drawing.Point(42, 105);
-            this.lblCantidadContactos.Name = "lblCantidadContactos";
-            this.lblCantidadContactos.Size = new System.Drawing.Size(150, 26);
-            this.lblCantidadContactos.TabIndex = 3;
-            this.lblCantidadContactos.Text = "0 contactos";
-            this.lblCantidadContactos.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            // 
-            // picModificar
-            // 
-            this.picModificar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.picModificar.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.picModificar.Location = new System.Drawing.Point(240, 125);
-            this.picModificar.Name = "picModificar";
-            this.picModificar.Size = new System.Drawing.Size(24, 24);
-            this.picModificar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.picModificar.TabIndex = 4;
-            this.picModificar.TabStop = false;
-            this.picModificar.Click += new System.EventHandler(this.picModificar_Click);
-            // 
-            // picEliminar
-            // 
-            this.picEliminar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.picEliminar.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.picEliminar.Location = new System.Drawing.Point(280, 125);
-            this.picEliminar.Name = "picEliminar";
-            this.picEliminar.Size = new System.Drawing.Size(24, 24);
-            this.picEliminar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.picEliminar.TabIndex = 5;
-            this.picEliminar.TabStop = false;
-            this.picEliminar.Click += new System.EventHandler(this.picEliminar_Click);
+            this.pnlIndicadorColor.BackColor = System.Drawing.Color.Turquoise;
+            this.pnlIndicadorColor.Location = new System.Drawing.Point(15, 18);
+            this.pnlIndicadorColor.Name = "pnlIndicadorColor";
+            this.pnlIndicadorColor.Size = new System.Drawing.Size(12, 55);
+            this.pnlIndicadorColor.TabIndex = 0;
             // 
             // ucTarjetaCategoria
             // 
@@ -125,10 +125,10 @@
             this.Controls.Add(this.pnlTarjeta);
             this.Margin = new System.Windows.Forms.Padding(10);
             this.Name = "ucTarjetaCategoria";
-            this.Size = new System.Drawing.Size(330, 170);
+            this.Size = new System.Drawing.Size(420, 170);
             this.pnlTarjeta.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.picModificar)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.picEliminar)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.picModificar)).EndInit();
             this.ResumeLayout(false);
 
         }

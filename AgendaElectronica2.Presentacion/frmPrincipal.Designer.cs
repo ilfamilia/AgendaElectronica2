@@ -75,8 +75,6 @@
             this.colEmpresa = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colEsFavorito = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.pnlHerramientasContactos = new System.Windows.Forms.Panel();
-            this.btnModificarContacto = new System.Windows.Forms.Button();
-            this.btnEliminarContacto = new System.Windows.Forms.Button();
             this.btnNuevoContacto = new System.Windows.Forms.Button();
             this.btnBuscarContacto = new System.Windows.Forms.Button();
             this.txtBuscarContacto = new System.Windows.Forms.TextBox();
@@ -744,8 +742,6 @@
             // 
             // pnlHerramientasContactos
             // 
-            this.pnlHerramientasContactos.Controls.Add(this.btnModificarContacto);
-            this.pnlHerramientasContactos.Controls.Add(this.btnEliminarContacto);
             this.pnlHerramientasContactos.Controls.Add(this.btnNuevoContacto);
             this.pnlHerramientasContactos.Controls.Add(this.btnBuscarContacto);
             this.pnlHerramientasContactos.Controls.Add(this.txtBuscarContacto);
@@ -754,28 +750,6 @@
             this.pnlHerramientasContactos.Name = "pnlHerramientasContactos";
             this.pnlHerramientasContactos.Size = new System.Drawing.Size(930, 65);
             this.pnlHerramientasContactos.TabIndex = 0;
-            // 
-            // btnModificarContacto
-            // 
-            this.btnModificarContacto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnModificarContacto.Location = new System.Drawing.Point(805, 30);
-            this.btnModificarContacto.Name = "btnModificarContacto";
-            this.btnModificarContacto.Size = new System.Drawing.Size(110, 38);
-            this.btnModificarContacto.TabIndex = 4;
-            this.btnModificarContacto.Text = "Modificar";
-            this.btnModificarContacto.UseVisualStyleBackColor = true;
-            this.btnModificarContacto.Click += new System.EventHandler(this.btnModificarContacto_Click);
-            // 
-            // btnEliminarContacto
-            // 
-            this.btnEliminarContacto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnEliminarContacto.Location = new System.Drawing.Point(662, 17);
-            this.btnEliminarContacto.Name = "btnEliminarContacto";
-            this.btnEliminarContacto.Size = new System.Drawing.Size(110, 38);
-            this.btnEliminarContacto.TabIndex = 3;
-            this.btnEliminarContacto.Text = "Eliminar";
-            this.btnEliminarContacto.UseVisualStyleBackColor = true;
-            this.btnEliminarContacto.Click += new System.EventHandler(this.btnEliminarContacto_Click);
             // 
             // btnNuevoContacto
             // 
@@ -883,18 +857,15 @@
             this.dgvActividadReciente.AllowUserToAddRows = false;
             this.dgvActividadReciente.AllowUserToDeleteRows = false;
             this.dgvActividadReciente.AllowUserToResizeRows = false;
-            this.dgvActividadReciente.Columns.AddRange(
-                new System.Windows.Forms.DataGridViewColumn[]
-                {
-                    this.colNombreContacto,
-                    this.colTipoActividad,
-                    this.colDescripcionActividad,
-                    this.colFechaActividad
-                });
             this.dgvActividadReciente.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvActividadReciente.BackgroundColor = System.Drawing.Color.White;
             this.dgvActividadReciente.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.dgvActividadReciente.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvActividadReciente.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.colNombreContacto,
+            this.colTipoActividad,
+            this.colDescripcionActividad,
+            this.colFechaActividad});
             this.dgvActividadReciente.Location = new System.Drawing.Point(0, 55);
             this.dgvActividadReciente.MultiSelect = false;
             this.dgvActividadReciente.Name = "dgvActividadReciente";
@@ -1349,8 +1320,6 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn colCorreoPrincipal;
         private System.Windows.Forms.DataGridViewTextBoxColumn colEmpresa;
         private System.Windows.Forms.DataGridViewTextBoxColumn colEsFavorito;
-        private System.Windows.Forms.Button btnEliminarContacto;
-        private System.Windows.Forms.Button btnModificarContacto;
         private System.Windows.Forms.Panel pnlVistaFavoritos;
         private System.Windows.Forms.FlowLayoutPanel flpContactos;
         private System.Windows.Forms.Panel pnlVistaCategorias;

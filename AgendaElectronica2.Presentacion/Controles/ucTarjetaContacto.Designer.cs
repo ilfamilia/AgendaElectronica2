@@ -58,14 +58,14 @@
             this.pnlTarjeta.Location = new System.Drawing.Point(0, 0);
             this.pnlTarjeta.Name = "pnlTarjeta";
             this.pnlTarjeta.Padding = new System.Windows.Forms.Padding(15);
-            this.pnlTarjeta.Size = new System.Drawing.Size(330, 215);
+            this.pnlTarjeta.Size = new System.Drawing.Size(420, 215);
             this.pnlTarjeta.TabIndex = 0;
             // 
             // picEliminar
             // 
             this.picEliminar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
             this.picEliminar.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.picEliminar.Location = new System.Drawing.Point(280, 172);
+            this.picEliminar.Location = new System.Drawing.Point(370, 172);
             this.picEliminar.Name = "picEliminar";
             this.picEliminar.Size = new System.Drawing.Size(24, 24);
             this.picEliminar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -77,7 +77,7 @@
             // 
             this.picModificar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
             this.picModificar.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.picModificar.Location = new System.Drawing.Point(240, 172);
+            this.picModificar.Location = new System.Drawing.Point(330, 172);
             this.picModificar.Name = "picModificar";
             this.picModificar.Size = new System.Drawing.Size(24, 24);
             this.picModificar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -155,7 +155,7 @@
             this.Margin = new System.Windows.Forms.Padding(10);
             this.MinimumSize = new System.Drawing.Size(330, 215);
             this.Name = "ucTarjetaContacto";
-            this.Size = new System.Drawing.Size(330, 215);
+            this.Size = new System.Drawing.Size(420, 215);
             this.pnlTarjeta.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.picEliminar)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.picModificar)).EndInit();
