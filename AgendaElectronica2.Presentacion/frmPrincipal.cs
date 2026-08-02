@@ -67,6 +67,51 @@ namespace AgendaElectronica2.Presentacion
             int wParam,
             int lParam);
 
+        [StructLayout(LayoutKind.Sequential)]
+        private struct POINT
+        {
+            public int X;
+            public int Y;
+        }
+
+        [StructLayout(LayoutKind.Sequential)]
+        private struct MINMAXINFO
+        {
+            public POINT ptReserved;
+            public POINT ptMaxSize;
+            public POINT ptMaxPosition;
+            public POINT ptMinTrackSize;
+            public POINT ptMaxTrackSize;
+        }
+
+        [StructLayout(LayoutKind.Sequential)]
+        private struct RECT
+        {
+            public int Left;
+            public int Top;
+            public int Right;
+            public int Bottom;
+        }
+
+        [StructLayout(LayoutKind.Sequential)]
+        private struct MONITORINFO
+        {
+            public int cbSize;
+            public RECT rcMonitor;
+            public RECT rcWork;
+            public int dwFlags;
+        }
+
+        [DllImport("user32.dll")]
+        private static extern IntPtr MonitorFromWindow(
+            IntPtr hWnd,
+            uint dwFlags);
+
+        [DllImport("user32.dll")]
+        private static extern bool GetMonitorInfo(
+            IntPtr hMonitor,
+            ref MONITORINFO lpmi);
+
         private void picMinimizar_Click(
             object sender,
             EventArgs e)
@@ -1646,6 +1691,77 @@ namespace AgendaElectronica2.Presentacion
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error);
             }
+        }
+
+        protected override void WndProc(
+            ref Message mensaje)
+        {
+            const int WM_GETMINMAXINFO = 0x0024;
+
+            if (mensaje.Msg == WM_GETMINMAXINFO)
+            {
+                AjustarTamanoMaximo(
+                    mensaje.HWnd,
+                    mensaje.LParam);
+            }
+
+            base.WndProc(
+                ref mensaje);
+        }
+
+        private void AjustarTamanoMaximo(
+            IntPtr identificadorVentana,
+            IntPtr lParam)
+        {
+            const uint MONITOR_DEFAULTTONEAREST = 0x00000002;
+
+            IntPtr monitor =
+                MonitorFromWindow(
+                    identificadorVentana,
+                    MONITOR_DEFAULTTONEAREST);
+
+            if (monitor == IntPtr.Zero)
+            {
+                return;
+            }
+
+            MONITORINFO informacionMonitor =
+                new MONITORINFO();
+
+            informacionMonitor.cbSize =
+                Marshal.SizeOf(
+                    typeof(MONITORINFO));
+
+            GetMonitorInfo(
+                monitor,
+                ref informacionMonitor);
+
+            RECT areaTrabajo =
+                informacionMonitor.rcWork;
+
+            MINMAXINFO informacion =
+                (MINMAXINFO)Marshal.PtrToStructure(
+                    lParam,
+                    typeof(MINMAXINFO));
+
+            informacion.ptMaxPosition.X =
+                areaTrabajo.Left;
+
+            informacion.ptMaxPosition.Y =
+                areaTrabajo.Top;
+
+            informacion.ptMaxSize.X =
+                areaTrabajo.Right -
+                areaTrabajo.Left;
+
+            informacion.ptMaxSize.Y =
+                areaTrabajo.Bottom -
+                areaTrabajo.Top;
+
+            Marshal.StructureToPtr(
+                informacion,
+                lParam,
+                true);
         }
     }
 }
