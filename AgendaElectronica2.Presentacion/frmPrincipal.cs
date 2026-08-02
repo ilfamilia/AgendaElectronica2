@@ -548,6 +548,8 @@ namespace AgendaElectronica2.Presentacion
             txtBusquedaRapida.Clear();
 
             CargarContadoresDashboard();
+
+            CargarActividadReciente();
         }
 
         private void CargarContadoresDashboard()
@@ -578,6 +580,33 @@ namespace AgendaElectronica2.Presentacion
                 MessageBox.Show(
                     ex.Message,
                     "No se pudieron cargar los contadores",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
+            }
+        }
+
+        private void CargarActividadReciente()
+        {
+            try
+            {
+                List<ActividadRecienteDto> actividades =
+                    contactoControlador
+                        .ListarActividadReciente();
+
+                dgvActividadReciente.DataSource =
+                    null;
+
+                dgvActividadReciente.DataSource =
+                    actividades;
+
+                colFechaActividad.DefaultCellStyle
+                    .Format = "dd/MM/yyyy";
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    ex.Message,
+                    "No se pudo cargar la actividad reciente",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error);
             }

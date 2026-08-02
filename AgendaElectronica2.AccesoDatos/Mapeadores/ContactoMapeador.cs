@@ -139,5 +139,33 @@ namespace AgendaElectronica2.AccesoDatos.Mapeadores
                         lector["ContactosCreadosMesActual"])
             };
         }
+
+        public static ActividadRecienteDto MapearActividadReciente(
+            SqlDataReader lector)
+        {
+            if (lector == null)
+            {
+                throw new ArgumentNullException(
+                    nameof(lector));
+            }
+
+            return new ActividadRecienteDto
+            {
+                IdContacto = Convert.ToInt32(
+                    lector["IdContacto"]),
+
+                Contacto = Convert.ToString(
+                    lector["Contacto"]),
+
+                Actividad = Convert.ToString(
+                    lector["Actividad"]),
+
+                Descripcion = Convert.ToString(
+                    lector["Descripcion"]),
+
+                Fecha = Convert.ToDateTime(
+                    lector["Fecha"])
+            };
+        }
     }
 }

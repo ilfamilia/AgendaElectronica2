@@ -41,6 +41,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="DTOs\ActividadRecienteDto.cs" />
     <Compile Include="DTOs\CategoriaAsignadaDto.cs" />
     <Compile Include="DTOs\CategoriaResumenDto.cs" />
     <Compile Include="DTOs\ContactoDetalleDto.cs" />

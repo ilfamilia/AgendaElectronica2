@@ -92,5 +92,13 @@ namespace AgendaElectronica2.Controladores
         {
             return contactoServicio.ObtenerContadores();
         }
+
+        public List<ActividadRecienteDto> ListarActividadReciente(
+            int cantidadRegistros = 5)
+        {
+            return contactoServicio
+                .ListarActividadReciente(
+                    cantidadRegistros);
+        }
     }
 }

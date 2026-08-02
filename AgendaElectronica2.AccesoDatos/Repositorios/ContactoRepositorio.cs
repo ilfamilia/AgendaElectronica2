@@ -399,6 +399,46 @@ namespace AgendaElectronica2.AccesoDatos.Repositorios
             }
         }
 
+        public List<ActividadRecienteDto> ListarActividadReciente(
+            int cantidadRegistros = 5)
+        {
+            using (SqlConnection conexion =
+                proveedorConexion.CrearConexion())
+            {
+                using (SqlCommand comando = new SqlCommand(
+                    "dbo.sp_Contacto_ListarActividadReciente",
+                    conexion))
+                {
+                    comando.CommandType =
+                        CommandType.StoredProcedure;
+
+                    comando.Parameters.Add(
+                        "@CantidadRegistros",
+                        SqlDbType.Int).Value =
+                        cantidadRegistros;
+
+                    conexion.Open();
+
+                    using (SqlDataReader lector =
+                        comando.ExecuteReader())
+                    {
+                        List<ActividadRecienteDto> actividades =
+                            new List<ActividadRecienteDto>();
+
+                        while (lector.Read())
+                        {
+                            actividades.Add(
+                                ContactoMapeador
+                                    .MapearActividadReciente(
+                                        lector));
+                        }
+
+                        return actividades;
+                    }
+                }
+            }
+        }
+
         private static void AgregarParametrosListado(
             SqlCommand comando,
             int? idCategoria,

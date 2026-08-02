@@ -23,6 +23,23 @@ namespace AgendaElectronica2.Presentacion
             int wParam,
             int lParam);
 
+        protected override CreateParams CreateParams
+        {
+            get
+            {
+                const int CS_DROPSHADOW =
+                    0x00020000;
+
+                CreateParams parametros =
+                    base.CreateParams;
+
+                parametros.ClassStyle |=
+                    CS_DROPSHADOW;
+
+                return parametros;
+            }
+        }
+
         private readonly ContactoControlador
             contactoControlador;
 
@@ -203,7 +220,14 @@ namespace AgendaElectronica2.Presentacion
         private void AplicarEstilos()
         {
             BackColor =
-                Color.White;
+                Color.FromArgb(
+                170,
+                170,
+                170);
+
+            Padding =
+                new Padding(
+                    1);
 
             pnlBarraSuperior.BackColor =
                 PaletaColores.TurquesaOscuro;

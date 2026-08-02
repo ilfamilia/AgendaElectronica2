@@ -125,5 +125,21 @@ namespace AgendaElectronica2.LogicaNegocio.Servicios
         {
             return contactoRepositorio.ObtenerContadores();
         }
+
+        public List<ActividadRecienteDto> ListarActividadReciente(
+            int cantidadRegistros = 5)
+        {
+            if (cantidadRegistros <= 0 ||
+                cantidadRegistros > 20)
+            {
+                throw new ArgumentOutOfRangeException(
+                    nameof(cantidadRegistros),
+                    "La cantidad de registros debe estar entre 1 y 20.");
+            }
+
+            return contactoRepositorio
+                .ListarActividadReciente(
+                    cantidadRegistros);
+        }
     }
 }
