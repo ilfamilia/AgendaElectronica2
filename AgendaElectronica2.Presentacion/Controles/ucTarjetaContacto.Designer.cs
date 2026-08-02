@@ -88,7 +88,7 @@
             // picFavorito
             // 
             this.picFavorito.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.picFavorito.Location = new System.Drawing.Point(285, 18);
+            this.picFavorito.Location = new System.Drawing.Point(370, 18);
             this.picFavorito.Name = "picFavorito";
             this.picFavorito.Size = new System.Drawing.Size(24, 24);
             this.picFavorito.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
