@@ -213,12 +213,12 @@ sp_NotaContacto_Insertar
 
 ## Formulario de contacto
 
-<img src="imagenes/formulario-contacto.png" alt="Formulario de contacto" width="650">
+<img src="imagenes/formulario-contacto.png" alt="Formulario de contacto" width="400">
 
 
 ## Formulario de categorías
 
-<img src="imagenes/formulario-categoria.png" alt="Formulario de categorías" width="650">
+<img src="imagenes/formulario-categoria.png" alt="Formulario de categorías" width="400">
 
 
 ## Cómo ejecutar el proyecto
